@@ -253,8 +253,8 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
 - Real-world range (EScooterwale estimate): 155–165 km
-- Top speed: 125 km/h
-- Charging time: 4.8 hrs
+- Top speed: 130 km/h
+- Charging time: 4 hrs
 - Kerb weight: 113 kg
 - Boot space: 34 L
 - Ground clearance: 160 mm
@@ -441,7 +441,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,24,190 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3109/month
 - Battery: 2.3 kWh
-- Claimed range (IDC): 114 km
+- Claimed range (IDC): 94 km
 - Real-world range (EScooterwale estimate): 70–82 km
 - Top speed: 68 km/h
 - Charging time: 2.4 hrs
@@ -612,7 +612,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,47,530 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3713/month
 - Battery: 3.4 kWh
-- Claimed range (IDC): 146 km
+- Claimed range (IDC): 142 km
 - Real-world range (EScooterwale estimate): 105–120 km
 - Top speed: 80 km/h
 - Charging time: 3 hrs
@@ -1011,7 +1011,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,42,200 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3575/month
 - Battery: 3.1 kWh
-- Claimed range (IDC): 123 km
+- Claimed range (IDC): 121 km
 - Real-world range (EScooterwale estimate): 91–103 km
 - Top speed: 82 km/h
 - Charging time: 3.5 hrs
@@ -1406,9 +1406,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Suzuki e-Access 3.07 kWh
 - URL: https://www.escooterwale.in/scooters/suzuki-e-access-3point07-kwh
-- Ex-showroom price: ₹1,75,200
-- Estimated on-road price from: ₹1,82,350 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4614/month
+- Ex-showroom price: ₹1,88,490
+- Estimated on-road price from: ₹1,95,880 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4964/month
 - Battery: 3.072 kWh
 - Claimed range (IDC): 95 km
 - Real-world range (EScooterwale estimate): 70–80 km

@@ -1,21 +1,25 @@
 {
  "missing": {
   "bgauss-c12-maxr-3point8-kwh": {
-   "n": 4,
-   "last": "2026-11-23"
+   "n": 5,
+   "last": "2026-11-30"
   },
   "bgauss-oowah-ex-2point3-kwh": {
-   "n": 4,
-   "last": "2026-11-23"
+   "n": 5,
+   "last": "2026-11-30"
   },
   "hero-vida-vx2-go-fb-3point1-kwh": {
-   "n": 4,
-   "last": "2026-11-23"
+   "n": 5,
+   "last": "2026-11-30"
+  },
+  "okaya-ev-faast-f4-4point4-kwh": {
+   "n": 1,
+   "last": "2026-11-30"
   }
  },
  "candidates": {
-  "bgauss|ARAI Certified Range|2.7": 4,
-  "bgauss|ARAI Certified Range|3.8": 4,
-  "bgauss|ARAI Certified Range|3": 4
+  "bgauss|ARAI Certified Range|2.7": 5,
+  "bgauss|ARAI Certified Range|3.8": 5,
+  "bgauss|ARAI Certified Range|3": 5
  }
 }
