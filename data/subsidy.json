@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "central": {
   "name": "PM E-DRIVE",
   "ratePerKwh": 2500,
@@ -33,6 +33,11 @@
    {
     "title": "PIB backgrounder on PM E-DRIVE, 1 Oct 2026",
     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10062_20261001_19244601.pdf",
+    "official": true
+   },
+   {
+    "title": "PIB factsheet on PM E-DRIVE (updated 29 Nov 2026)",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151062",
     "official": true
    }
   ]
