@@ -1,7 +1,7 @@
 # EScooterwale — full electric scooter dataset for India
 
 Source: https://www.escooterwale.in
-Last updated: 2026-11-25
+Last updated: 2026-11-30
 Models: 78 | Brands: 17
 
 Prices are ex-showroom in Indian rupees unless stated. "Claimed range (IDC)" is the
@@ -253,8 +253,8 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
 - Real-world range (EScooterwale estimate): 155–165 km
-- Top speed: 130 km/h
-- Charging time: 4 hrs
+- Top speed: 125 km/h
+- Charging time: 4.8 hrs
 - Kerb weight: 113 kg
 - Boot space: 34 L
 - Ground clearance: 160 mm
@@ -437,11 +437,11 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### TVS Motor iQube 2.3 kWh
 - URL: https://www.escooterwale.in/scooters/tvs-motor-iqube-2point2-kwh
-- Ex-showroom price: ₹1,16,560
-- Estimated on-road price from: ₹1,22,660 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹3069/month
+- Ex-showroom price: ₹1,18,060
+- Estimated on-road price from: ₹1,24,190 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹3109/month
 - Battery: 2.3 kWh
-- Claimed range (IDC): 94 km
+- Claimed range (IDC): 114 km
 - Real-world range (EScooterwale estimate): 70–82 km
 - Top speed: 68 km/h
 - Charging time: 2.4 hrs
@@ -456,9 +456,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### TVS Motor iQube 3.5 kWh
 - URL: https://www.escooterwale.in/scooters/tvs-motor-iqube-s-3point5-kwh
-- Ex-showroom price: ₹1,43,586
-- Estimated on-road price from: ₹1,50,170 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹3781/month
+- Ex-showroom price: ₹1,45,086
+- Estimated on-road price from: ₹1,51,700 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹3821/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 145 km
 - Real-world range (EScooterwale estimate): 100–118 km
@@ -612,7 +612,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,47,530 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3713/month
 - Battery: 3.4 kWh
-- Claimed range (IDC): 142 km
+- Claimed range (IDC): 146 km
 - Real-world range (EScooterwale estimate): 105–120 km
 - Top speed: 80 km/h
 - Charging time: 3 hrs
@@ -653,7 +653,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Claimed range (IDC): 125 km
 - Real-world range (EScooterwale estimate): 93–105 km
 - Top speed: 65 km/h
-- Charging time: 3.3 hrs
+- Charging time: 5 hrs
 - Kerb weight: 104 kg
 - Boot space: 22 L
 - Ground clearance: 156 mm
@@ -691,9 +691,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Claimed range (IDC): 136 km
 - Real-world range (EScooterwale estimate): 78–90 km
 - Top speed: 93 km/h
-- Charging time: 2.5 hrs
-- Kerb weight: 108 kg
-- Boot space: 24 L
+- Charging time: 4 hrs
+- Kerb weight: 126.4 kg
+- Boot space: 22 L
 - Ground clearance: 170 mm
 - Seat height: 765 mm
 - ScootScore: 7.2/10 (Range 4.5, Features 7, Value 7, Ride 7, Service 8)
@@ -805,7 +805,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Claimed range (IDC): 151 km
 - Real-world range (EScooterwale estimate): 112–127 km
 - Top speed: 60 km/h
-- Charging time: 5 hrs
+- Charging time: 4 hrs
 - Kerb weight: 108 kg
 - Boot space: 18 L
 - Ground clearance: 155 mm
@@ -1011,7 +1011,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,42,200 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3575/month
 - Battery: 3.1 kWh
-- Claimed range (IDC): 121 km
+- Claimed range (IDC): 123 km
 - Real-world range (EScooterwale estimate): 91–103 km
 - Top speed: 82 km/h
 - Charging time: 3.5 hrs
@@ -1026,9 +1026,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### TVS Motor iQube S 4.7 kWh
 - URL: https://www.escooterwale.in/scooters/tvs-motor-iqube-s-4point7-kwh
-- Ex-showroom price: ₹1,61,490
-- Estimated on-road price from: ₹1,68,400 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4253/month
+- Ex-showroom price: ₹1,64,990
+- Estimated on-road price from: ₹1,71,960 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4345/month
 - Battery: 4.7 kWh
 - Claimed range (IDC): 175 km
 - Real-world range (EScooterwale estimate): 130–147 km
@@ -1039,7 +1039,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Ground clearance: 157 mm
 - Seat height: 770 mm
 - ScootScore: 7.2/10 (Range 8, Features 6, Value 4.5, Ride 8, Service 9.5)
-- Verdict: Claimed range is 175 km from a 4.7 kWh battery, at ₹161,490 ex-showroom. Top speed is 82 km/h. Charging to 80% takes about 3.3 hours at home.
+- Verdict: Claimed range is 175 km from a 4.7 kWh battery, at ₹164,990 ex-showroom. Top speed is 82 km/h. Charging to 80% takes about 3.3 hours at home.
 - Best for: Long daily commutes; Riders who carry a lot under the seat
 - Avoid if: You want our own range test before buying
 
@@ -1406,9 +1406,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Suzuki e-Access 3.07 kWh
 - URL: https://www.escooterwale.in/scooters/suzuki-e-access-3point07-kwh
-- Ex-showroom price: ₹1,88,490
-- Estimated on-road price from: ₹1,95,880 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4964/month
+- Ex-showroom price: ₹1,75,200
+- Estimated on-road price from: ₹1,82,350 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4614/month
 - Battery: 3.072 kWh
 - Claimed range (IDC): 95 km
 - Real-world range (EScooterwale estimate): 70–80 km
@@ -1419,7 +1419,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Ground clearance: 160 mm
 - Seat height: 765 mm
 - ScootScore: 6/10 (Range 4.3, Features 6, Value 4.5, Ride 7, Service 8)
-- Verdict: Claimed range is 95 km from a 3.072 kWh battery, at ₹188,490 ex-showroom. Top speed is 71 km/h. Charging to 80% takes about 4.5 hours at home.
+- Verdict: Claimed range is 95 km from a 3.072 kWh battery, at ₹175,200 ex-showroom. Top speed is 71 km/h. Charging to 80% takes about 4.5 hours at home.
 - Best for: Short daily trips in town; Buyers who want a big brand service network
 - Avoid if: You ride more than 60 km a day; You want the most range for your money
 
@@ -1528,7 +1528,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Real-world range (EScooterwale estimate): 73–82 km
 - Top speed: 55 km/h
 - Charging time: Not published
-- Kerb weight: Not published
+- Kerb weight: 100 kg
 - Boot space: Not published
 - Ground clearance: Not published
 - Seat height: Not published
@@ -1548,7 +1548,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Top speed: 66 km/h
 - Charging time: Not published
 - Kerb weight: 123 kg
-- Boot space: Not published
+- Boot space: 42 L
 - Ground clearance: Not published
 - Seat height: Not published
 - ScootScore: 6.5/10 (Range 6.5, Features 6, Value 7.3, Ride 7, Service 5.5)
@@ -1622,7 +1622,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Claimed range (IDC): 130 km
 - Real-world range (EScooterwale estimate): 96–109 km
 - Top speed: 85 km/h
-- Charging time: Not published
+- Charging time: 3 hrs
 - Kerb weight: 98 kg
 - Boot space: Not published
 - Ground clearance: 175 mm
@@ -1641,7 +1641,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Claimed range (IDC): 250 km
 - Real-world range (EScooterwale estimate): 185–210 km
 - Top speed: 85 km/h
-- Charging time: Not published
+- Charging time: 6 hrs
 - Kerb weight: Not published
 - Boot space: Not published
 - Ground clearance: Not published
