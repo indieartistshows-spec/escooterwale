@@ -233,3 +233,13 @@
 .h2h-row{display:flex;flex-wrap:wrap;gap:8px}
 .h2h-link{display:inline-block;font-size:13px;font-weight:600;color:var(--ink);background:var(--surf);border:1px solid var(--border);border-radius:999px;padding:6px 12px;text-decoration:none}
 .h2h-link:hover{border-color:var(--g);color:var(--g-dim)}
+
+/* Spacing pass (1 Dec 2026): on phones the sticky buy bar wraps to two rows, so the
+   price, the buy button and the on-road price button never sit on top of each other */
+@media(max-width:600px){
+  #stickyBuyBar{flex-wrap:wrap;row-gap:10px;column-gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+  .sbar-info{flex:1 1 auto}
+  .sbar-btn{padding:11px 16px}
+  #stickyBuyBar .sw-onroad-btn{flex:1 1 100%;margin:0;justify-content:center}
+  .page-wrap{padding-bottom:140px}
+}

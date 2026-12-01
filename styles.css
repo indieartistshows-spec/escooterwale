@@ -993,3 +993,58 @@ body.sw-pop-open{overflow:hidden}
 .sw-city-prices p{font-size:14px;color:var(--ink-3);margin:0 0 10px}
 .sw-answer a,.sw-price-glance a,.sw-u1l .sw-more a,.sw-city-prices a{color:var(--g-dim);text-decoration:underline;text-underline-offset:2px}
 .sw-tops .sw-top a{text-decoration:none}
+
+/* ============================================================
+   Spacing pass (1 Dec 2026): every block keeps clear room from
+   its neighbours on phones and desktop. Found with a Playwright
+   audit of overlaps and gaps under 8px across every page type.
+   ============================================================ */
+/* scooter cards: one per row on phones, so specs and buttons are never squeezed or cut */
+@media(max-width:640px){
+ #brandModelsGrid,#cityPicksGrid,.listings-grid,
+ .grid-2:has(> .scooter-card),.grid-3:has(> .scooter-card),.grid-4:has(> .scooter-card){grid-template-columns:1fr!important;gap:16px}
+}
+.sc-specs-grid{gap:8px;margin:8px 0}
+.sc-spec-item{padding:8px 6px}
+.sc-spec-key{margin-top:4px;line-height:1.3;overflow-wrap:anywhere}
+.sc-actions{gap:10px;padding-top:12px}
+.scooter-card .sw-onroad-btn{margin:10px 0 0}
+/* lead form: room between the last field and the submit button, and under it */
+.cl-fields{gap:14px}
+.cl-form form > .btn,#clSubmit{margin-top:16px}
+.cl-consent{margin-top:12px}
+.cl-sub{margin-bottom:16px}
+/* brand buy button: the redirect note gets its own line instead of squeezing the label */
+.btn-brand{flex-wrap:wrap;row-gap:4px}
+.btn-brand #buyBrandText{white-space:nowrap}
+.btn-brand-note{flex-basis:100%;text-align:center}
+/* price tables: more air in cells, and the last column no longer touches the edge */
+.lu-t th,.lu-t td{padding-left:10px;padding-right:10px}
+.lu-t th:last-child,.lu-t td:last-child{padding-right:14px}
+.lu-t th:first-child,.lu-t td:first-child{padding-left:4px}
+/* stacked comparison pills and chips */
+body .popular-cmps{gap:10px}
+.h2h-row{gap:10px}
+/* compare call-out (trending and others) */
+.compare-callout-text h2{line-height:1.3;margin-bottom:10px}
+.compare-callout-text p{margin:0}
+@media(max-width:768px){.compare-callout{gap:20px!important}.compare-callout-right{gap:12px!important}}
+/* home savings calculator note */
+.calc-note{font-size:12px;line-height:1.6;color:var(--ink-3);margin:14px 0 0}
+/* wide tables in guides and launches scroll sideways instead of being cut off */
+@media(max-width:768px){
+ .subsidy-table,.city-price-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .subsidy-table th,.subsidy-table td{min-width:92px}
+}
+/* card buttons fill their half of the row, so "Full review" and "Buy" never touch or overlap */
+.sc-actions > a{min-width:0;display:block}
+.sc-actions .btn{width:100%;justify-content:center}
+.sc-spec-val{white-space:normal;line-height:1.25}
+/* rows of chips and pills: at least 8 to 10px between rows */
+.presets-row,.brand-quick-jump,.city-selector{gap:10px!important}
+.hero-tags{row-gap:8px}
+#citySelLbl{margin-bottom:10px}
+/* a second button under a buy button gets its own space */
+.verdict-card .sw-onroad-btn,.cmp-hero-col .sw-onroad-btn{margin-top:12px}
+.compare-callout{gap:20px}
+.compare-callout-right{gap:12px}
