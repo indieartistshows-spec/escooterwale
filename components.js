@@ -446,7 +446,7 @@ function mostViewedHTML(n=5){
   const list=mv.map(m=>SCOOTERS_DB.find(s=>s.id===m.id&&!s.discontinued)).filter(Boolean).slice(0,n);
   if(!list.length) return '';
   const lp=(location.pathname.match(/^\/(hi|mr|ta|te|kn|gu|bn|or)(?=\/|$)/)||[''])[0];
-  return `<div class="mv-strip"><div class="mv-hd"><div><div class="eyebrow">Most viewed this week</div><div class="mv-sub">What buyers opened most on EScooterwale last week</div></div></div>
+  return `<div class="mv-strip"><div class="mv-hd"><div><div class="eyebrow">Most viewed last week</div><div class="mv-sub">What buyers opened most on EScooterwale last week</div></div></div>
     <div class="mv-row">${list.map((s,i)=>`<a class="mv-card" href="${lp}/scooters/${s.id}"><span class="mv-rank">${i+1}</span><img src="${s.cardImg||s.heroImg}" alt="${s.fullName||s.name}" loading="lazy" width="120" height="120"/><span class="mv-brand" translate="no">${s.shortBrand||s.brand}</span><span class="mv-name" translate="no">${s.name}</span><span class="mv-price">${s.priceDisplay||''}</span></a>`).join('')}</div></div>`;
 }
 function initMostViewed(){ document.querySelectorAll('[data-most-viewed]').forEach(el=>{ if(!el.innerHTML.trim()) el.innerHTML=mostViewedHTML(+el.dataset.mostViewed||5); }); }

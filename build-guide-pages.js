@@ -530,7 +530,7 @@ const popular = (() => {
 })();
 const priceGlanceHTML = (h = 'h2') => `<section class="sw-price-glance">
   <${h}>Electric scooter price list today</${h}>
-  <p class="sw-upd">Prices updated <strong>${UPDATED}</strong>. The ${popular.length} most viewed scooters this week, cheapest first.</p>
+  <p class="sw-upd">Prices updated <strong>${UPDATED}</strong>. The ${popular.length} most viewed scooters last week, cheapest first.</p>
   <div class="lu-scroll"><table class="lu-t"><thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from</th><th>Real range</th><th>EMI from</th></tr></thead><tbody>
 ${popular.map(s => `    <tr><td><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></td><td class="amt">${inr(s.nationalPrice || s.price)}</td><td>${inr(s.onRoad)}</td><td>${sp(s.realRange)}</td><td>${inr(s.emiFrom)}/mo</td></tr>`).join('\n')}
   </tbody></table></div>
