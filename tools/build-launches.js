@@ -22,7 +22,8 @@ const upcomingHTML = !UP.items.length ? '' : `<h2>Upcoming electric scooters in 
   <p>Scooters announced for India that are not delivering yet, with the timing the brand or a reputable report gives. Checked ${fmt(UP.checked)}.</p>
   <div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Scooter</th><th>Expected</th><th>Price</th><th>What we know</th><th>Source</th></tr></thead><tbody>
   ${UP.items.map(u => `<tr><td><strong><span translate="no">${u.brand} ${u.model}</span></strong><br><small>${u.status}</small></td><td>${u.expected}</td><td>${u.price}</td><td>${u.specs}</td><td><a href="${u.url}" target="_blank" rel="noopener" data-out="article">${u.confidence}</a></td></tr>`).join('\n  ')}
-  </tbody></table></div>`;
+  </tbody></table></div>
+  <p>More on each: ${(() => { try { return JSON.parse(fs.readFileSync('data/upcoming-pages.json', 'utf8')).pages.map(p => `<a href="/upcoming-${p.slug}">${p.name}</a>`).join(', '); } catch (e) { return ''; } })()}.</p>`;
 // WebP copies made by tools/build-banners.js, used when present
 const wp = (f, w) => { const o = f.replace(/\.jpg$/, w ? `-${w}.webp` : '.webp'); return o !== f && fs.existsSync('.' + o) ? o : null; };
 const fold = (f, k) => {

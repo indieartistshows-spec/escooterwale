@@ -97,7 +97,7 @@ inject('listings.html', [ORG, WEBSITE,
         item: {
           '@type': 'Product',
           '@id': `${BASE}/scooters/${s.id}`,
-          name: `${s.brand} ${s.name}`,
+          name: s.fullName,
           url: `${BASE}/scooters/${s.id}`,
           image: `${BASE}${s.cardImg}`,
           brand: { '@type': 'Brand', name: s.brand },
@@ -123,7 +123,7 @@ inject('listings.html', [ORG, WEBSITE,
           },
           review: {
             '@type': 'Review',
-            name: `${s.brand} ${s.name} ScootScore review`,
+            name: `${s.fullName} ScootScore review`,
             reviewBody: s.verdict,
             author: { '@type': 'Organization', name: 'EScooterwale' },
             reviewRating: {

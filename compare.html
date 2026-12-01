@@ -442,7 +442,7 @@ function updateSEO(a,b){
 }
 
 function populatePickers(){
-  const opts=SCOOTERS_DB.map(s=>`<option value="${s.id}">${s.brand} ${s.name}</option>`).join('');
+  const opts=SCOOTERS_DB.map(s=>`<option value="${s.id}">${s.fullName}</option>`).join('');
   document.getElementById('pickA').innerHTML=opts;
   document.getElementById('pickB').innerHTML=opts;
 }

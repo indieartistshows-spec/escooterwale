@@ -18,13 +18,15 @@ const crypto = require('crypto');
 const TAB = 'Leads', TEST_TAB = 'Tests';
 // one tab per form, next to the master "Leads" tab
 const FORM_TABS = { quiz: 'Match quiz', home: 'Homepage form', city: 'City page form', scooter: 'Scooter page form',
-  guide: 'Guide page form', best: 'Best page form', onroad: 'On-road price button' };
+  guide: 'Guide page form', best: 'Best page form', onroad: 'On-road price button',
+  brand: 'Brand page form', listings: 'All scooters page form' };
 const formKey = f => (FORM_TABS[f] ? f : 'quiz');
 const formTab = (f, test) => (test ? TEST_TAB + ': ' : '') + FORM_TABS[formKey(f)];
 // which form an existing master row came from, read from the stage note in "Other answers" (column O)
 const STAGE_FORM = { 'homepage form': 'home', 'city page form': 'city', 'scooter page form': 'scooter',
-  'guide page form': 'guide', 'best page form': 'best', 'on-road price button': 'onroad' };
-const STAGE_OF = { city: 'city page form', scooter: 'scooter page form', home: 'homepage form', guide: 'guide page form', best: 'best page form', onroad: 'on-road price button' };
+  'guide page form': 'guide', 'best page form': 'best', 'on-road price button': 'onroad',
+  'brand page form': 'brand', 'all scooters page form': 'listings' };
+const STAGE_OF = { city: 'city page form', scooter: 'scooter page form', home: 'homepage form', guide: 'guide page form', best: 'best page form', onroad: 'on-road price button', brand: 'brand page form', listings: 'all scooters page form' };
 const rowForm = r => { try { return STAGE_FORM[JSON.parse(r[14] || '{}').stage] || 'quiz'; } catch (e) { return 'quiz'; } };
 const HEADER = ['Submitted (IST)', 'Name', 'Mobile', 'Email', 'Pincode', 'City', 'State', 'Shortlist', 'Skipped (reason)',
   'Budget', 'Daily km', 'Riders', 'Charging', 'Priority', 'Other answers', 'Consent', 'Consent text', 'Language',
@@ -159,7 +161,7 @@ module.exports = async (req, res) => {
   if (!/^[6-9]\d{9}$/.test(mobile)) bad.push('mobile');
   if (email && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) bad.push('email'); // optional
   // the city, scooter and homepage forms ask only for name and mobile; the quiz also asks for a pincode
-  const cityForm = ['city', 'scooter', 'home', 'guide', 'best', 'onroad'].includes(b.form);
+  const cityForm = ['city', 'scooter', 'home', 'guide', 'best', 'onroad', 'brand', 'listings'].includes(b.form);
   if (!(cityForm && !pincode) && !/^[1-9]\d{5}$/.test(pincode)) bad.push('pincode');
   if (b.consent !== true) bad.push('consent');
   if (bad.length) return res.status(400).json({ ok: false, error: 'invalid', fields: bad });

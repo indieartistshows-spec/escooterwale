@@ -717,6 +717,8 @@ function swLeadBoxHTML(kind, popup){
 function swMountLeadBox(){
   const m=document.getElementById('swLeadMount');
   if(m&&!m.querySelector('#clForm')&&!document.getElementById('clForm')) m.innerHTML='<div class="lead-box-wrap">'+swLeadBoxHTML(m.dataset.leadKind||'guide')+'</div>';
+  // a brand page passes its brand on to the lead
+  const sec=m&&m.querySelector('[data-lead-form]'); if(sec&&m.dataset.leadBrand) sec.dataset.leadBrand=m.dataset.leadBrand;
 }
 /* "Get the best on-road price" button beside every link out to a brand site (GA, Nov 2026: 138 clicks
    to brand sites in 19 days, each one a buyer who left without asking us for a price). Opens the

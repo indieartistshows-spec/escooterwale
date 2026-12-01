@@ -153,6 +153,8 @@
 
 <div class="container" style="padding:32px 20px 64px">
   <div id="brandPriceMount"></div>
+  <!-- on-road price lead box near the top (GA, Nov 2026: brand pages had 505 visits and 3 leads) -->
+  <div id="swLeadMount" data-lead-kind="brand"></div>
   <div class="grid-2 brand-top-grid" style="gap:24px;margin-bottom:32px;align-items:start">
     <div>
       <div class="brand-about-card">
@@ -278,10 +280,14 @@ document.getElementById('brandModelsGrid').innerHTML=models.length
 
 // Price list with top and cheapest model, and the FAQ (search intent: "<brand> price", "top model price")
 document.getElementById('brandPriceMount').innerHTML=brandPriceHTML(brand,models);
+// the lead box sits right after the price list, and the on-road prices by city follow it
+{ const lm=document.getElementById('swLeadMount'); if(lm){ lm.dataset.leadBrand=bid;
+    const onr=document.querySelector('#brandPriceMount .sw-city-onroad'), old=document.getElementById('brandOnroadOut');
+    if(onr){ if(old) old.remove(); onr.id='brandOnroadOut'; lm.after(onr); } } }
 { const fq=brandFaqItems(brand,models); document.getElementById('brandFaqMount').innerHTML=seoFaqHTML(fq,`${brand.shortName||brand.name} electric scooter: common questions`); seoInjectFaq(fq); }
 { const VS={'ola-electric':'ola','ather-energy':'ather','tvs-motor':'tvs','bajaj-chetak':'chetak','hero-vida':'vida'}, NM={ola:'Ola',ather:'Ather',tvs:'TVS iQube',chetak:'Bajaj Chetak',vida:'Hero Vida'}, ORD=['ola','ather','tvs','chetak','vida'];
   const me=VS[brand.id];
-  if(me){ const links=ORD.filter(x=>x!==me).map(x=>{const [a,b]=ORD.indexOf(me)<ORD.indexOf(x)?[me,x]:[x,me];return `<a class="sw-top" href="/${a}-vs-${b}" style="text-decoration:none"><b>${NM[me]} vs ${NM[x]}</b></a>`;}).join('');
+  if(me&&!document.getElementById('brandVs')){ const links=ORD.filter(x=>x!==me).map(x=>{const [a,b]=ORD.indexOf(me)<ORD.indexOf(x)?[me,x]:[x,me];return `<a class="sw-top" href="/${a}-vs-${b}" style="text-decoration:none"><b>${NM[me]} vs ${NM[x]}</b></a>`;}).join('');
     document.getElementById('brandFaqMount').insertAdjacentHTML('beforebegin',`<section class="seo-faq" id="brandVs"><h2>Compare ${NM[me]} with other brands</h2><div class="sw-tops">${links}</div></section>`); } }
 
 // Other brands — use brandLogoHTML

@@ -39,8 +39,13 @@
   // many people on a translated page searched in English letters, and an all-script title gets skipped
   // (Search Console, Nov 2026: translated pages had half the CTR of English ones at better positions)
   const SUF = /\s*\|\s*EScooterwale\s*$/i;
-  function pageTitle(en, translated) {
+  // Dec 2026 test (Search Console, Nov 2026): Marathi, Tamil, Telugu, Bengali and Odia pages clicked at only
+  // 0.11% to 0.37% and outranked our own English pages for English searches. Those five get titles in their
+  // own script only; Hindi, Gujarati and Kannada keep the English subject in front.
+  const NATIVE_TITLE = { mr: 1, ta: 1, te: 1, bn: 1, or: 1 };
+  function pageTitle(en, translated, lang) {
     if (translated == null) return translated;
+    if (lang && NATIVE_TITLE[lang]) return translated;
     const enHead = norm(en).replace(SUF, '').split(/: | \| |\? /)[0].trim();
     const t = norm(translated).replace(SUF, '').trim();
     if (!enHead || !t || t.toLowerCase().startsWith(enHead.toLowerCase()) || enHead.length < 8) return translated;

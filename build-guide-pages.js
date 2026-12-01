@@ -7,6 +7,8 @@ const { page, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor,
         ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB } = G;
 
 const byPrice = [...SCOOTERS_DB].sort((a, b) => a.price - b.price);
+// month the prices were last checked (data/site-config.json dataUpdated), e.g. "November 2026"
+const MONTH_YEAR = (d => d.toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' }))(new Date((JSON.parse(require('fs').readFileSync('data/site-config.json', 'utf8')).dataUpdated || new Date().toISOString().slice(0, 10)) + 'T00:00:00Z'));
 const fullSpeed = byPrice.filter(s => (parseFloat(s.speed) || 0) > 25);
 const rows = byPrice.map(s => ({ s, k: kwh(s), f: exFactory(s), sub: subsidyFor(s) }));
 const ineligible = rows.filter(r => !r.sub.eligible);
@@ -572,7 +574,7 @@ const band = (label, lo, hi) => {
   const cheapest = list[0], best = [...list].sort((a, b) => b.score - a.score)[0];
   return `  <h3>${label} <span style="font-weight:500;color:var(--ink-3);font-size:15px">(${list.length} models)</span></h3>
   <p>Cheapest is the <a href="/scooters/${cheapest.id}">${cheapest.brand} ${cheapest.name}</a> at ${inr(cheapest.price)}. Highest ScootScore in this band is the <a href="/scooters/${best.id}">${best.brand} ${best.name}</a> at ${best.score}/10, ${inr(best.price)}.</p>
-  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.brand} ${s.name}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
+  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
 };
 
 page({
@@ -580,7 +582,9 @@ page({
   canon: '/electric-scooter-price',
   // search terms that bring people here (Search Console, Oct 2026): ev scooter price, electric scooty price,
   // electric scooter price in india, electric two wheeler price, cheapest / lowest price, charging scooty price
-  title: `Electric Scooter Price List India 2026: All ${SCOOTERS_DB.length} EV Scooty Prices | EScooterwale`,
+  // Dec 2026 (Search Console: "electric scooter price" and "electric scooty price" at position 9 with 0.4% clicks):
+  // the month, the model count and the starting price in the title
+  title: `Electric Scooter Price List ${MONTH_YEAR}: All ${SCOOTERS_DB.length} Models from ${inr(byPrice[0].price)} | EScooterwale`,
   desc: `Electric scooter (EV scooty) price list for India: all ${SCOOTERS_DB.length} models from ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom, with on-road price for your city, EMI, real range and subsidy. Updated every week.`,
   eyebrow: 'Price List',
   crumb: 'Electric scooter prices',
@@ -602,7 +606,7 @@ page({
         '@type': 'ListItem', position: i + 1,
         item: {
           '@type': 'Product',
-          name: `${s.brand} ${s.name}`,
+          name: s.fullName,
           url: `${BASE}/scooters/${s.id}`,
           image: `${BASE}${s.cardImg}`,
           brand: { '@type': 'Brand', name: s.brand },
@@ -900,6 +904,12 @@ ${chemRows}
 { const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
   const html = `<div class="container">${priceGlanceHTML()}${under1LakhHTML()}${cityOnroadHTML()}</div>`;
   const h1 = h0.replace(/<div id="swHomePrices">[\s\S]*?<\/div><!--\/swHomePrices-->|<div id="swHomePrices"><\/div>/, `<div id="swHomePrices">${html}</div><!--/swHomePrices-->`);
+  if (h1 !== h0) fs.writeFileSync(f, h1); }
+
+// homepage title: the month and the starting price follow the data every build
+{ const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+  const t = `Electric Scooter & Scooty Price in India (${MONTH_YEAR}): From ${inr(byPrice[0].price)}`;
+  const h1 = h0.replace(/<title>[^<]*<\/title>/, `<title>${t.replace(/&/g, '&amp;')}</title>`).replace(/(<meta property="og:title" content=")[^"]*"/, `$1${t.replace(/&/g, '&amp;')}"`);
   if (h1 !== h0) fs.writeFileSync(f, h1); }
 
 // homepage description: the cheapest price and model count follow the data every build

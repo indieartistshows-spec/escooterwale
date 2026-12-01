@@ -252,15 +252,28 @@ function hydratePage(id){
   document.getElementById('pgTitle').textContent=_seo.title;
   document.getElementById('pgDesc').setAttribute('content',_seo.desc);
   document.getElementById('pgCanon').setAttribute('href',`https://www.escooterwale.in${(location.pathname.match(/^\/(hi|mr|ta|te|kn|gu|bn|or)(?=\/|$)/)||[''])[0]}/scooters/${id}`);
-  document.getElementById('pgSchema').textContent = JSON.stringify({
-    "@context":"https://schema.org","@type":"Product",
-    "name":s.fullName,"brand":{"@type":"Brand","name":s.brand},
-    "image":[s.heroImg,s.cardImg].filter(Boolean).map(u=>new URL(u,'https://www.escooterwale.in').href.replace(/\?.*$/,'')).filter((u,i,a)=>a.indexOf(u)===i),
-    "url":`https://www.escooterwale.in/scooters/${s.id}`,
-    "description":s.tagline,
-    "offers":{"@type":"Offer","price":s.price,"priceCurrency":"INR","availability":"https://schema.org/InStock","url":s.brandUrl},
-    "review":{"@type":"Review","author":{"@type":"Organization","name":"EScooterwale"},"reviewRating":{"@type":"Rating","ratingValue":s.score,"bestRating":10,"worstRating":0},"name":"ScootScore"}
-  });
+  // Product + editorial review (Google product and review snippets). Pros and cons come from the
+  // page's own "Best for" and "Avoid if" lists; the date is the week the data was last checked.
+  { const BASE='https://www.escooterwale.in', upd=(typeof SW_CONFIG!=='undefined'&&/^\d{4}-\d{2}-\d{2}$/.test(SW_CONFIG.dataUpdated||''))?SW_CONFIG.dataUpdated:null;
+    const until=upd?(d=>{d.setUTCMonth(d.getUTCMonth()+2,0);return d.toISOString().slice(0,10);})(new Date(upd+'T00:00:00Z')):null;
+    const notes=a=>(Array.isArray(a)&&a.length)?{"@type":"ItemList","itemListElement":a.map((t,i)=>({"@type":"ListItem","position":i+1,"name":t}))}:undefined;
+    const prop=(n,v)=>v&&!/not published/i.test(v)?{"@type":"PropertyValue","name":n,"value":v}:null;
+    const product={
+      "@context":"https://schema.org","@type":"Product",
+      "name":s.fullName,"brand":{"@type":"Brand","name":s.brand},"category":"Electric scooter",
+      "image":[s.heroImg,s.cardImg].filter(Boolean).map(u=>new URL(u,BASE).href.replace(/\?.*$/,'')).filter((u,i,a)=>a.indexOf(u)===i),
+      "url":`${BASE}/scooters/${s.id}`,
+      "description":s.verdict||s.tagline,
+      "additionalProperty":[prop('Battery capacity',s.battery),prop('Claimed range (IDC)',s.range),prop('Real-world range',s.realRange),prop('Top speed',s.speed),prop('Charging time',s.charging),prop('Boot space',s.bootSpace),prop('Kerb weight',s.weight)].filter(Boolean),
+      "offers":Object.assign({"@type":"Offer","price":s.nationalPrice||s.price,"priceCurrency":"INR","itemCondition":"https://schema.org/NewCondition",
+        "availability":s.discontinued?"https://schema.org/Discontinued":"https://schema.org/InStock","url":`${BASE}/scooters/${s.id}`,
+        "seller":{"@type":"Organization","name":s.brand}},until?{"priceValidUntil":until}:{}),
+      "review":Object.assign({"@type":"Review","name":`${s.fullName} ScootScore review`,"author":{"@type":"Organization","name":"EScooterwale","url":BASE},
+        "reviewRating":{"@type":"Rating","ratingValue":s.score,"bestRating":10,"worstRating":0},
+        "reviewBody":s.verdict||s.tagline},upd?{"datePublished":upd}:{},notes(s.bestFor)?{"positiveNotes":notes(s.bestFor)}:{},notes(s.avoidIf)?{"negativeNotes":notes(s.avoidIf)}:{})
+    };
+    document.getElementById('pgSchema').textContent = JSON.stringify(product);
+  }
 
   // Header
   document.getElementById('bcBrand').textContent=s.brand;

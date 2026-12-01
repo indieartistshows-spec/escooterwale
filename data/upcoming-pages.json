@@ -1,0 +1,152 @@
+{
+ "_note": "One page per upcoming or newly launched model (built by tools/build-upcoming.js into /upcoming-<slug>). Facts only from the sources listed on each page; 'official' marks the brand's own page. Checked dates are when the sources were last read. Update facts in place; never remove a page.",
+ "checked": "2026-12-01",
+ "pages": [
+  {
+   "slug": "ola-s1-z",
+   "brandId": "ola-electric",
+   "name": "Ola S1 Z",
+   "title": "Ola S1 Z Price ₹79,999: Range, Specs and Delivery Date | EScooterwale",
+   "desc": "Ola S1 Z price is ₹79,999 for the 3.1 kWh and ₹99,999 for the 5.1 kWh, both introductory. 179 km and 301 km claimed range, 70 km/h, Ola's own LFP cell. Ola's site now says deliveries from April 2027.",
+   "h1": "Ola S1 Z: price, range and when deliveries start",
+   "standfirst": "Ola's cheapest full-speed scooter runs on its own LFP Bharat Cell. Here is what Ola has confirmed, what is only reported, and the Ola scooters you can buy today.",
+   "answer": "The Ola S1 Z costs ₹79,999 with a 3.1 kWh battery and ₹99,999 with a 5.1 kWh battery. Both are introductory prices, and Ola does not say which city they apply to. Claimed range is 179 km and 301 km, and both reach 70 km/h. You can reserve one for ₹999.",
+   "tableHead": ["Variant", "Price (introductory)", "Claimed range (IDC)", "Top speed", "Home charging, 0 to 80%"],
+   "table": [
+    ["S1 Z 3.1 kWh", "₹79,999", "179 km", "70 km/h", "5 h 42 min"],
+    ["S1 Z 5.1 kWh", "₹99,999", "301 km", "70 km/h", "6 h 16 min"]
+   ],
+   "sections": [
+    {
+     "h2": "When do deliveries start?",
+     "paras": [
+      "Ola's own S1 Z page now shows April 2027 for both variants. At the launch on 28 August 2026, reports said the 3.1 kWh would deliver from December 2026 and the 5.1 kWh from March 2027.",
+      "A report on 22 November 2026 said a charger shortage had delayed thousands of orders. We have found no report of deliveries starting yet."
+     ]
+    },
+    {
+     "h2": "What you get",
+     "list": [
+      "Ola's 46-series LFP Bharat Cell, made at its Tamil Nadu plant (reported)",
+      "4 kW peak motor; 0 to 40 km/h in 4.6 seconds (3.1 kWh) and 4.9 seconds (5.1 kWh)",
+      "MoveOS 5 with over-the-air updates, cruise control, Eco and Normal modes, geo and time fencing, and GPS tracking",
+      "Warranty of 3 years or 40,000 km, extendable to 8 years or 70,000 km",
+      "Ola's first model sold through dealer-run stores (reported)"
+     ]
+    }
+   ],
+   "buyNow": { "title": "Ola scooters you can buy today", "brandId": "ola-electric" },
+   "sources": [
+    { "title": "Ola Electric: S1 Z", "url": "https://www.olaelectric.com/s1-z", "official": true },
+    { "title": "Autocar Professional: Ola Electric Launches S1Z Scooter with In-House LFP Battery Technology (28 Aug 2026)", "url": "https://www.autocarpro.in/news/ola-electric-launches-s1z-scooter-with-in-house-lfp-battery-technology-134321" },
+    { "title": "DriveSpark: Ola Electric S1Z Launched At Rs 79,999 With In-House LFP Battery and 301km Range (28 Aug 2026)", "url": "https://www.drivespark.com/two-wheelers/2026/ola-electric-s1z-launched-at-rs-79999-range-specs-features-images-088071.html" },
+    { "title": "DriveSpark: Ola S1Z booking guide and delivery updates (22 Nov 2026)", "url": "https://telugu.drivespark.com/two-wheelers/2026/ola-s1z-booking-guide-dealer-network-changes-delivery-updates-2026-011-40747.html" }
+   ]
+  },
+  {
+   "slug": "ather-konarc-z",
+   "brandId": "ather-energy",
+   "name": "Ather Konarc Z",
+   "title": "Ather Konarc Z Launch Date 2027: Range, Features, Price | EScooterwale",
+   "desc": "Ather Konarc Z 125 and Z 161 are due April to June 2027 with 125 km and 161 km claimed range and 80 km/h. Prices are not announced. The Konarc S is on sale now from ₹99,999.",
+   "h1": "Ather Konarc Z: launch date, range and what it adds over the Konarc S",
+   "standfirst": "Ather showed the Konarc Z alongside the Konarc S at its Community Day on 29 August 2026. Here is what has been announced, and the Konarc models you can buy today.",
+   "answer": "The Ather Konarc Z comes in two versions, Z 125 and Z 161, with 125 km and 161 km claimed range. Both are expected between April and June 2027. Ather says the Z reaches 80 km/h, against 70 km/h for the Konarc S. Battery sizes and prices are not announced yet. A 200 km Konarc S is planned for July to September 2027.",
+   "tableHead": ["Model", "Claimed range (IDC)", "Top speed", "Expected", "Price"],
+   "table": [
+    ["Konarc Z 125", "125 km", "80 km/h", "April to June 2027", "Not announced"],
+    ["Konarc Z 161", "161 km", "80 km/h", "April to June 2027", "Not announced"],
+    ["Konarc S 200", "200 km", "Not announced", "July to September 2027", "Not announced"]
+   ],
+   "sections": [
+    {
+     "h2": "What the Konarc Z adds",
+     "list": [
+      "AEBS electronic braking",
+      "MagicKey, which opens the boot from the app; on the Z 161 it works with AutoPop to open the boot on its own",
+      "Google Maps and WhatsApp on the dashboard",
+      "Cricket scores on the screen while parked",
+      "Four colours"
+     ],
+     "paras": ["These details come from launch reports that quote Ather. Ather has not published a Konarc Z page yet."]
+    }
+   ],
+   "buyNow": { "title": "Konarc models you can buy today", "idPrefix": "ather-energy-konarc" },
+   "sources": [
+    { "title": "Autocar India: Ather Konarc launched from Rs 1 lakh, up to 200km IDC range (29 Aug 2026)", "url": "https://www.autocarindia.com/bike-news/ather-konarc-launched-from-rs-1-lakh-up-to-200km-idc-range-440608" },
+    { "title": "DriveSpark: Ather Konarc Launched At Rs 99,999, 200km Range, 1350W Combined Charging, Magic Key and More (29 Aug 2026)", "url": "https://www.drivespark.com/two-wheelers/2026/ather-konarc-launched-at-rs-99999-specs-range-variants-features-images-088075.html" }
+   ]
+  },
+  {
+   "slug": "honda-qc3",
+   "brandId": "honda",
+   "name": "Honda QC3",
+   "title": "Honda QC3 Price ₹1.35 Lakh: Range, Specs and Launch Cities | EScooterwale",
+   "desc": "Honda QC3 costs ₹1,35,000 ex-showroom Delhi, with a 3 kWh battery, 145 km claimed range and a 32 litre boot. Sold first in Delhi, Agra, Cuttack, Surat and Kollam. Booking ₹5,000.",
+   "h1": "Honda QC3: price, range and where you can buy it",
+   "standfirst": "Honda's second electric scooter for India has a bigger battery and boot than the QC1. It went on sale on 22 September 2026 in five cities first.",
+   "answer": "The Honda QC3 costs ₹1,35,000 ex-showroom Delhi. It has a 3 kWh battery and 145 km claimed range, charges to 80% in 2 hours 40 minutes, and has a 32 litre boot. Bookings cost ₹5,000. Honda will publish the full specifications, including top speed, in October to December 2026, with deliveries soon after.",
+   "tableHead": ["Item", "Honda QC3"],
+   "table": [
+    ["Ex-showroom price (Delhi)", "₹1,35,000"],
+    ["Battery", "3 kWh"],
+    ["Claimed range (IDC)", "145 km"],
+    ["Charging", "0 to 80% in 2 h 40 min, full in about 4 hours"],
+    ["Boot space", "32 L"],
+    ["Top speed", "Not published yet"],
+    ["Booking amount", "₹5,000"]
+   ],
+   "sections": [
+    {
+     "h2": "Where you can buy it",
+     "paras": ["Sales start in Delhi, Agra, Cuttack, Surat and Kollam, followed by a phased rollout across India. You can book on Honda's website or at a Honda RedWing dealer. Honda says deliveries follow shortly after the full specifications are published."]
+    },
+    {
+     "h2": "What you get",
+     "list": [
+      "5-inch TFT screen with turn-by-turn navigation (Honda RoadSync)",
+      "Hub motor and front disc brake",
+      "32 litre boot, up from 26 litres on the QC1",
+      "Four colours"
+     ]
+    }
+   ],
+   "buyNow": { "title": "Similar scooters you can buy today", "priceNear": 135000, "include": ["honda-qc1-1point5-kwh"] },
+   "sources": [
+    { "title": "Honda Motorcycle and Scooter India: QC3", "url": "https://www.honda2wheelersindia.com/e2w/products/qc3", "official": true },
+    { "title": "Autocar India: Honda QC3 launched at Rs 1.35 lakh (22 Sep 2026)", "url": "https://www.autocarindia.com/bike-news/honda-qc3-launched-at-rs-135-lakh-440828" }
+   ]
+  },
+  {
+   "slug": "vinfast-scooters",
+   "brandId": null,
+   "name": "VinFast Evo, Kyo and Kinet",
+   "title": "VinFast Electric Scooters India Launch 2027: Evo, Kyo, Kinet | EScooterwale",
+   "desc": "VinFast plans three made-in-India electric scooters for 2027: Evo (165 km, about ₹1 lakh expected), Kyo (about 160 km) and Kinet (145 km, 90 km/h, about ₹1.5 lakh expected). Specs are Vietnam figures for now.",
+   "h1": "VinFast electric scooters for India: Evo, Kyo and Kinet",
+   "standfirst": "VinFast, which already sells cars in India, plans to make and sell three electric scooters here in 2027. Here is what has been reported so far.",
+   "answer": "VinFast plans to launch three locally made electric scooters in India in 2027: the Evo, the Kyo and the Kinet. Reports expect the Evo at about ₹1 lakh and the Kinet at about ₹1.5 lakh. The figures below are for the Vietnamese models; VinFast says the India versions will be changed for India and may get new names.",
+   "tableHead": ["Model", "Battery", "Claimed range", "Top speed", "Expected India price"],
+   "table": [
+    ["VinFast Evo", "1.5 kWh LFP, plus an optional second 1.5 kWh", "165 km", "70 km/h", "About ₹1 lakh (reported)"],
+    ["VinFast Kyo", "3 kWh", "About 160 km", "70 km/h (one report)", "Not reported"],
+    ["VinFast Kinet", "3 kWh", "145 km", "90 km/h", "About ₹1.5 lakh (reported)"]
+   ],
+   "sections": [
+    {
+     "h2": "When will they launch?",
+     "paras": [
+      "Autocar India reports that the three scooters will be made in India and launch in 2027. BikeDekho expects March 2027 or later. No factory location has been named.",
+      "VinFast's India scooter business has spoken of battery swapping and a target of 300 showrooms in 100 cities by the end of 2027 (reported). In October 2026 VinFast India said it had signed letters of intent with its first 50 plus e-motorcycle dealers across 15 states and 34 cities."
+     ]
+    }
+   ],
+   "buyNow": { "title": "Scooters at these prices you can buy today", "priceNear": 100000, "priceNear2": 150000 },
+   "sources": [
+    { "title": "Autocar India: Three made-for-India Vinfast e-scooters launching next year (23 Nov 2026)", "url": "https://www.autocarindia.com/bike-news/three-made-for-india-vinfast-e-scooters-launching-next-year-441355" },
+    { "title": "BikeDekho: Three VinFast Electric Scooters Could Launch In India Soon (17 Nov 2026)", "url": "https://www.bikedekho.com/news/category-upcoming-bikes/three-vinfast-electric-scooters-could-launch-in-india-soon-heres-what-to-expect-20687" },
+    { "title": "VinFast India press release: letters of intent with first 50+ e-motorcycle dealers (9 Oct 2026)", "url": "https://www.outlookbusiness.com/spotlight/pr-wire/vinfast-india-signs-letters-of-intent-with-first-50-e-motorcycle-dealers-expanding-network-to-15-states-and-34-cities" }
+   ]
+  }
+ ]
+}

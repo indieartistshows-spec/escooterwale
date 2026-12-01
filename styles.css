@@ -1043,8 +1043,28 @@ body .popular-cmps{gap:10px}
 /* rows of chips and pills: at least 8 to 10px between rows */
 .presets-row,.brand-quick-jump,.city-selector{gap:10px!important}
 .hero-tags{row-gap:8px}
-#citySelLbl{margin-bottom:10px}
+#citySelLbl{margin-bottom:10px!important}
 /* a second button under a buy button gets its own space */
 .verdict-card .sw-onroad-btn,.cmp-hero-col .sw-onroad-btn{margin-top:12px}
 .compare-callout{gap:20px}
 .compare-callout-right{gap:12px}
+/* city page notes (Dec 2026): a scheme ending soon, and the Hindi page link */
+#cityNotes:empty{display:none}
+#cityNotes{padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.city-note{display:block;border-radius:12px;padding:12px 16px;font-size:14px;line-height:1.55}
+.city-note-warn{background:#fff7e6;border:1px solid #f5c26b;color:#6b4300}
+.city-note-warn a{color:#6b4300;text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.city-note-lang{background:var(--g-tint);border:1px solid var(--g-mid);color:var(--g-dim);font-weight:700;text-decoration:none}
+.city-note-lang:hover{border-color:var(--g)}
+html:not([lang="en"]) [data-en-only]{display:none!important}
+/* lead box inside a guide's text (Dec 2026, now after the first section): guide text styles must not reach it */
+.guide-content .lead-box-wrap{margin:28px 0 36px}
+.guide-content .lead-box h2.cl-h{font-size:20px;line-height:1.3;margin:6px 0 6px;padding:0;border:0}
+.guide-content .lead-box p.cl-sub{font-size:13.5px;line-height:1.5;margin:0 0 16px;color:var(--ink-3)}
+.guide-content .lead-box p.cl-consent{font-size:12px;line-height:1.5;margin:12px 0 0;color:var(--ink-3)}
+.guide-content .lead-box p.cl-err{font-size:13px;margin:8px 0 0;color:#b42318}
+.guide-content .lead-box a.btn-primary,.guide-content .lead-box a.btn-primary:hover{color:#fff;text-decoration:none}
+/* brand page: on-road prices by city, moved below the lead box, keep the price list's card look */
+#brandOnroadOut{margin:0 0 28px;padding:16px 18px;border:1px solid var(--g-mid,#bbf0d6);background:var(--g-tint,#edfbf4);border-radius:var(--r-lg,16px);font-size:15px;line-height:1.65;color:var(--ink-2)}
+#brandOnroadOut p a{color:var(--g-dim);text-decoration:underline;text-underline-offset:2px}
+.brand-page-lead,#swLeadMount[data-lead-kind="brand"]{margin-bottom:8px}

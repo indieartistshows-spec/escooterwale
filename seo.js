@@ -28,7 +28,8 @@
       const where = s.headlinePriceCity ? ` in ${cityName()}` : '';
       return {
         // price searches dominate (Search Console, Oct 2026): price and on-road price up front
-        title: `${s.fullName} Price ${s.priceDisplay}: Real Range ${YEAR} | EScooterwale`, // short: Google shows about 60 characters
+        // Dec 2026 (Search Console: brand and model searches click at 0.28%): the price as people say it, then on-road
+        title: `${s.fullName} Price ${lakh(s.price)}: On-Road Price ${YEAR} | EScooterwale`, // short: Google shows about 60 characters
         desc: `${s.fullName} costs ${s.priceDisplay} ex-showroom${where}. See the on-road price in your city, real range of ${span(s.realRange)} (${s.range} claimed), EMI, subsidy and who should skip it.`
       };
     },
@@ -41,7 +42,7 @@
       const name = { 'bajaj-chetak': 'Bajaj Chetak', 'hero-vida': 'Hero Vida' }[b.id] || short;
       const sorted = models.slice().sort((x, y) => x.price - y.price), top = sorted[sorted.length - 1];
       return {
-        title: models.length > 1 ? `${name} Electric Scooter Price ${YEAR}: All ${models.length} Models | EScooterwale` : `${name} ${top.name.replace(/\s*[\d.]+\s*kWh$/i, '')} Price ${YEAR}: ${inr(lo)} | EScooterwale`,
+        title: models.length > 1 ? `${name} Electric Scooter Price ${YEAR}: ${models.length} Models from ${lakh(lo)} | EScooterwale` : `${name} ${top.name.replace(/\s*[\d.]+\s*kWh$/i, '')} Price ${YEAR}: ${inr(lo)} | EScooterwale`,
         desc: models.length > 1 ? `${name} electric scooter price list: all ${models.length} models from ${inr(lo)} to ${inr(hi)} ex-showroom. Top model ${top.name} at ${inr(top.price)}, on-road prices, real range and ScootScore for each.` : `${name} ${top.name} price ${inr(lo)} ex-showroom. On-road price, real range, ScootScore and subsidy.`
       };
     },
@@ -50,7 +51,8 @@
       const o = opts || {};
       return {
         // searched as "electric scooter price hyderabad", "scooty price in kolkata", "ev scooter price in ahmedabad"
-        title: `Electric Scooter Price in ${c.name} ${YEAR}: On-Road Prices | EScooterwale`,
+        // Dec 2026: the starting on-road price in the title (city pages bring the most leads)
+        title: o.minOn ? `Electric Scooter Price in ${c.name} ${YEAR}: On-Road from ${inr(o.minOn)} | EScooterwale` : `Electric Scooter Price in ${c.name} ${YEAR}: On-Road Prices | EScooterwale`,
         desc: `EV scooter and scooty prices in ${c.name}: ${o.count || 41} models${o.minOn ? ' from ' + inr(o.minOn) + ' on-road' : ''}, plus ${o.state || c.state} subsidy and road tax${o.taxLine ? ' (' + o.taxLine + ')' : ''}. Showrooms near you and real range.`
       };
     },

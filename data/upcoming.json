@@ -1,32 +1,32 @@
 {
  "_note": "Electric scooters announced for India but not yet delivering, shown on /launches. Only brand statements or reputable outlets; speculative reports are left out. Remove nothing: when a model launches, set status to Launched.",
- "checked": "2026-11-19",
+ "checked": "2026-12-01",
  "items": [
   {
    "brand": "Ola Electric",
    "brandId": "ola-electric",
    "model": "S1 Z 3.1 kWh",
    "status": "Launched, deliveries pending",
-   "expected": "Deliveries from December 2026",
+   "expected": "Deliveries from April 2027 (Ola's site)",
    "price": "₹79,999",
-   "specs": "3.1 kWh LFP battery, 179 km claimed range",
+   "specs": "3.1 kWh LFP battery, 179 km claimed range, 70 km/h",
    "confidence": "Confirmed by Ola",
-   "url": "https://www.autocarpro.in/news/ola-electric-launches-s1z-scooter-with-in-house-lfp-battery-technology-134321",
-   "title": "Ola Electric Launches S1Z Scooter with In-House LFP Battery Technology (Autocar Professional)",
-   "date": "2026-08-28"
+   "url": "https://www.olaelectric.com/s1-z",
+   "title": "Ola Electric: S1 Z (official page)",
+   "date": "2026-12-01"
   },
   {
    "brand": "Ola Electric",
    "brandId": "ola-electric",
    "model": "S1 Z 5.1 kWh",
    "status": "Launched, deliveries pending",
-   "expected": "Deliveries from March 2027",
+   "expected": "Deliveries from April 2027 (Ola's site)",
    "price": "₹99,999",
-   "specs": "5.1 kWh LFP battery, up to 301 km claimed range",
+   "specs": "5.1 kWh LFP battery, up to 301 km claimed range, 70 km/h",
    "confidence": "Confirmed by Ola",
-   "url": "https://www.autocarpro.in/news/ola-electric-launches-s1z-scooter-with-in-house-lfp-battery-technology-134321",
-   "title": "Ola Electric Launches S1Z Scooter with In-House LFP Battery Technology (Autocar Professional)",
-   "date": "2026-08-28"
+   "url": "https://www.olaelectric.com/s1-z",
+   "title": "Ola Electric: S1 Z (official page)",
+   "date": "2026-12-01"
   },
   {
    "brand": "Ather",

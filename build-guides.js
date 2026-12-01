@@ -29,6 +29,13 @@ function subsidyFor(s) {
   };
 }
 
+// the on-road price lead box sits after the guide's first section, not at the foot of the page
+// (GA, Nov 2026: guides had 687 visits and 5 leads; city pages with the box near the top convert at 3.9%)
+const LEAD_MOUNT = '<div id="swLeadMount" data-lead-kind="guide"></div>';
+function leadAfterFirstSection(body) {
+  const first = body.indexOf('<h2'), second = first < 0 ? -1 : body.indexOf('<h2', first + 3);
+  return second < 0 ? body + '\n' + LEAD_MOUNT : body.slice(0, second) + LEAD_MOUNT + '\n' + body.slice(second);
+}
 function page({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, crumb, body, sidebar, schema }) {
   // the shell already closes </head>; drop it so we can inject schema first
   const openHead = SHELL.replace(/<\/head>\s*$/, '')
@@ -67,8 +74,7 @@ function page({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, cru
 <div class="guide-layout">
 
 <article class="guide-content">
-${body}
-<div id="swLeadMount" data-lead-kind="guide"></div>
+${leadAfterFirstSection(body)}
 </article>
 
 <aside class="guide-sidebar">

@@ -315,7 +315,7 @@ document.getElementById('emiCompareList').innerHTML=SCOOTERS_DB.map(s=>{
   return `<div class="emi-scooter-row">
     <div class="emi-sc-img"><img src="${s.cardImg}" alt="${s.name}" loading="lazy" onerror="this.parentElement.style.background='var(--surf-3)'"/></div>
     <div class="emi-sc-info">
-      <div class="emi-sc-name">${s.brand} ${s.name}</div>
+      <div class="emi-sc-name">${s.fullName||(s.brand+" "+s.name)}</div>
       <div class="emi-sc-price">${s.priceDisplay} ex-showroom</div>
     </div>
     <div>

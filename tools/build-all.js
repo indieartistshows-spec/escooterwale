@@ -29,6 +29,7 @@ function serve(port) {
   run('node build-guide-pages.js');
   run('node tools/build-brand-vs.js'); // ola-vs-ather and the other brand pairs
   run('node tools/build-launches.js');
+  run('node tools/build-upcoming.js'); // one page per upcoming model (data/upcoming-pages.json)
   run('node build-schema.js');
   run('node build-llms.js');
   const srv = serve(8877);
