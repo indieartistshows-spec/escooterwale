@@ -225,6 +225,14 @@ tr.me td{font-weight:500}
 .lowd{font-weight:500}
 @media (max-width:860px){.asof{width:auto;flex-basis:100%}}
 @media (max-width:640px){.top-in{padding:10px 16px}.top .tag{font-size:16px}main{padding:16px 16px 48px}.card{padding:16px}.dp{width:100%}.dp-btn{width:100%}.ctl{flex:1 1 100%}.ctl select{width:100%}}
+
+.card.empty{padding:14px 24px;margin-bottom:12px}
+.card.empty h2{font-size:14px;color:var(--ink-3);margin:0 0 8px}
+.need{display:flex;gap:8px;flex-wrap:wrap}
+.need button{border:1px dashed var(--line);background:var(--bg);color:var(--ink-3);border-radius:4px;padding:5px 12px;font-size:13px;cursor:pointer}
+.need button:hover{border-color:var(--g);color:var(--g-dim)}
+.grid2 .card.empty{margin-bottom:0}
+.ctl select.unset{color:var(--ink-3);border-color:var(--g)}
 </style>
 </head>
 <body>
@@ -277,7 +285,7 @@ const clearSession = () => idb('readwrite', s => s.delete('session')).catch(() =
 
 /* ---------- state ---------- */
 let RAW = null, ME = null, A = null, L = null;
-const st = { range: null, compare: true, brand: -1, city: '', sort: { brands: ['share', -1], cities: ['market', -1] }, showAllCities: false };
+const st = { range: null, compare: true, brand: -1, city: null, sort: { brands: ['share', -1], cities: ['market', -1] }, showAllCities: false };
 
 async function fetchData() {
   const r = await fetch('/api/brand-manager', { cache: 'no-store' });
@@ -323,7 +331,7 @@ async function start(acc, key) {
   try { A = await openSealed(RAW.analytics, acc.id, key); } catch (e) { A = null; errs.push('analytics'); }
   try { L = await openSealed(RAW.leads, acc.id, key); } catch (e) { L = null; errs.push('leads'); }
   if (!A) { app.innerHTML = `<div class="card"><h2>Your data is being prepared</h2><p class="sub">The first daily update for your account has not run yet. It runs every morning at 4:00 IST. Please check back after that.</p></div>`; showWho(); return; }
-  st.brand = A.brands.findIndex(b => b.id === acc.brandId);
+  st.brand = -1; st.city = null;
   st.dataErrors = errs;
   showWho(); render();
 }
@@ -523,23 +531,32 @@ function render() {
   hideTip();
   if (!st.range || st.range.to > A.to || st.range.from < A.from) { const ps = presets(), p = ps.find(x => x.id === '30') || ps[0]; st.range = { from: p.from, to: p.to, id: p.id, name: p.name }; }
   const w = { ...st.range, label: rangeLabel(st.range) }, pw = st.compare ? prevRange(st.range) : null, TB = buckets(st.range);
-  const a = agg(w, st.city), p = pw ? agg(pw, st.city) : null;
+  const CITY = st.city || '', cityOpts = (() => { const all = agg(w, ''); return Object.values(all.M.cities).filter(c => c.market > 0 && c.name !== 'Unknown').sort((x, y) => y.market - x.market).slice(0, 80); })();
+  const controls = `<div class="controls">
+   <div class="ctl">${pickerHTML(st.range, pw)}</div>
+   <div class="ctl"><select id="city" aria-label="City"${st.city === null ? ' class="unset"' : ''}>${st.city === null ? '<option value="" disabled selected>Select city</option>' : ''}<option value="__all"${st.city === '' ? ' selected' : ''}>All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
+   <div class="ctl"><select id="brand" aria-label="Brand"${st.brand < 0 ? ' class="unset"' : ''}>${st.brand < 0 ? '<option value="" disabled selected>Select brand</option>' : ''}${A.brands.map((b, i) => ({ b, i })).sort((x, y) => x.b.name.localeCompare(y.b.name)).map(({ b, i }) => `<option value="${i}"${i === st.brand ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>
+   <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday). Updated daily at 4:00 IST.</div>
+  </div>`;
+  if (st.city === null || st.brand < 0) {
+    const need = [st.city === null ? ['city', 'Select City'] : null, st.brand < 0 ? ['brand', 'Select Brand'] : null].filter(Boolean);
+    const TITLES = ['Interest versus sales versus leads', 'Your share over time', 'All brands', 'Cities', 'Your models', 'Compared against', 'Leads', 'Google search'];
+    const card = t => `<section class="card empty"><h2>${t}</h2><div class="need">${need.map(([id, txt]) => `<button type="button" data-need="${id}">${txt}</button>`).join('')}</div></section>`;
+    app.innerHTML = controls + card(TITLES[0]) + card(TITLES[1]) + card(TITLES[2]) + card(TITLES[3]) + `<div class="grid2">${card(TITLES[4])}${card(TITLES[5])}</div><div class="grid2" style="margin-top:16px">${card(TITLES[6])}${card(TITLES[7])}</div>`;
+    wire();
+    return;
+  }
+  const a = agg(w, CITY), p = pw ? agg(pw, CITY) : null;
   const me = st.brand, meB = A.brands[me] || { name: 'Your brand', id: '' }, mine = a.B[me] || {};
   const sal = salesFor(w), psal = pw ? salesFor(pw) : null;
   const share = (x, t) => t ? x / t : 0;
   const sh = { i: share(mine.views, a.M.views), l: share(mine.picks, a.M.picks), s: sal && sal.units[meB.id] != null ? sal.units[meB.id] / sal.total : null };
   const psh = p ? { i: share(p.B[me].views, p.M.views), l: share(p.B[me].picks, p.M.picks), s: psal && psal.units[meB.id] != null ? psal.units[meB.id] / psal.total : null } : null;
-  const cityOpts = (() => { const all = agg(w, ''); return Object.values(all.M.cities).filter(c => c.market > 0 && c.name !== 'Unknown').sort((x, y) => y.market - x.market).slice(0, 80); })();
   const cityName = st.city ? (cityOpts.find(c => ckey(c.name) === st.city) || { name: st.city }).name : '';
   const where = st.city ? `in ${cityName}` : 'across India';
   const errs = st.dataErrors || [];
 
-  let h = `<div class="controls">
-   <div class="ctl">${pickerHTML(st.range, pw)}</div>
-   <div class="ctl"><select id="city" aria-label="City"><option value="">All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
-   ${ME.role === 'admin' ? `<div class="ctl"><select id="brand" aria-label="Brand in focus">${A.brands.map((b, i) => `<option value="${i}"${i === me ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>` : ''}
-   <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday). Updated daily at 4:00 IST.</div>
-  </div>`;
+  let h = controls;
   if (errs.length) h += `<div class="note" style="margin:-8px 0 18px">${errs.some(e => /^leads/.test(e)) ? 'Lead counts could not be read just now, so leads show as zero. Try again in a few minutes.' : 'Some data could not be loaded just now. Try again in a few minutes.'}</div>`;
 
   // 1. Interest vs sales vs leads
@@ -633,15 +650,18 @@ function render() {
   app.innerHTML = h;
 
   // charts after layout
-  const rev = TB.list, per = rev.map(x => agg(x, st.city));
+  const rev = TB.list, per = rev.map(x => agg(x, CITY));
   lines($('#trend'), rev.map(x => x.short), [
     { name: 'Share of interest', c: 1, vals: per.map(q => q.M.views ? q.B[me].views / q.M.views : null) },
     { name: 'Share of leads', c: 3, vals: per.map(q => L && q.M.picks ? q.B[me].picks / q.M.picks : null) }
   ], rev.map(x => x.label));
 
-  // controls
+  wire();
+}
+function wire() {
   $('#dpBtn').addEventListener('click', () => { if ($('#dpPop').hidden) openPicker(); else $('#dpPop').hidden = true; });
-  $('#city').addEventListener('change', e => { st.city = e.target.value; render(); });
+  $('#city').addEventListener('change', e => { st.city = e.target.value === '__all' ? '' : e.target.value; render(); });
+  app.querySelectorAll('[data-need]').forEach(b => b.addEventListener('click', () => { const sel = $('#' + b.dataset.need); sel.focus(); try { sel.showPicker(); } catch (e) { /* older browsers: focus is enough */ } }));
   const bs = $('#brand'); if (bs) bs.addEventListener('change', e => { st.brand = +e.target.value; render(); });
   const mc = $('#moreCities'); if (mc) mc.addEventListener('click', () => { st.showAllCities = !st.showAllCities; render(); });
   app.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => {
