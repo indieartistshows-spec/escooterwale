@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Brand Manager | EScooterwale</title>
+<title>Brand Metrics | EScooterwale</title>
 <!-- Brand manager page: not linked from the site, not in the sitemap, not translated, noindex.
      Data comes sealed from /api/brand-manager and is opened here with the account's password (WebCrypto).
      See automation/lib/bm-crypto.js, automation/brand-manager.js and api/brand-manager.js. -->
@@ -233,6 +233,15 @@ tr.me td{font-weight:500}
 .need button:hover{border-color:var(--g);color:var(--g-dim)}
 .grid2 .card.empty{margin-bottom:0}
 .ctl select.unset{color:var(--ink-3);border-color:var(--g)}
+
+.hero{margin:8px 0 20px}
+.ht{font-size:32px;font-weight:500;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;color:var(--ink)}
+.hd{font-size:15px;line-height:1.55;color:var(--ink-3);max-width:760px;margin:0}
+.login .ht{font-size:28px}
+.login .hd{font-size:14px}
+.login .hl{font-size:14px;font-weight:500;color:var(--ink);margin:16px 0 4px}
+@media (max-width:640px){.ht{font-size:26px}.login .ht{font-size:24px}.hd{font-size:14px}}
+.top .who[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -283,6 +292,9 @@ const saveSession = (id, key) => idb('readwrite', s => s.put({ id, key, exp: Dat
 const loadSession = () => idb('readonly', s => s.get('session')).catch(() => null);
 const clearSession = () => idb('readwrite', s => s.delete('session')).catch(() => {});
 
+const HERO_T = 'Brand Metrics';
+const HERO_D = 'See how electric scooter buyers in India respond to your brand on EScooterwale: your share of interest, your share of sales on EScooterwale and your share of VAHAN registrations, city by city, next to every other brand.';
+const hero = () => `<div class="hero"><h1 class="ht">${HERO_T}</h1><p class="hd">${HERO_D}</p></div>`;
 /* ---------- state ---------- */
 let RAW = null, ME = null, A = null, L = null;
 const st = { range: null, compare: true, brand: -1, city: null, sort: { brands: ['share', -1], cities: ['market', -1] }, showAllCities: false };
@@ -296,8 +308,9 @@ async function fetchData() {
 function loginView(msg) {
   $('#who').hidden = true;
   app.innerHTML = `<div class="card login">
-   <h1>Brand manager</h1>
-   <p class="sub">See how buyers look at your scooters on EScooterwale, city by city, next to every other brand.</p>
+   <h1 class="ht">${HERO_T}</h1>
+   <p class="hd">${HERO_D}</p>
+   <p class="hl">Log in to explore Brand Metrics.</p>
    <form id="lf" autocomplete="on">
     <label for="lu">Login</label><input type="text" id="lu" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
     <label for="lp">Password</label><input type="password" id="lp" name="password" autocomplete="current-password" required>
@@ -542,7 +555,7 @@ function render() {
     const need = [st.city === null ? ['city', 'Select City'] : null, st.brand < 0 ? ['brand', 'Select Brand'] : null].filter(Boolean);
     const TITLES = ['Interest versus sales versus leads', 'Your share over time', 'All brands', 'Cities', 'Your models', 'Compared against', 'Leads', 'Google search'];
     const card = t => `<section class="card empty"><h2>${t}</h2><div class="need">${need.map(([id, txt]) => `<button type="button" data-need="${id}">${txt}</button>`).join('')}</div></section>`;
-    app.innerHTML = controls + card(TITLES[0]) + card(TITLES[1]) + card(TITLES[2]) + card(TITLES[3]) + `<div class="grid2">${card(TITLES[4])}${card(TITLES[5])}</div><div class="grid2" style="margin-top:16px">${card(TITLES[6])}${card(TITLES[7])}</div>`;
+    app.innerHTML = hero() + controls + card(TITLES[0]) + card(TITLES[1]) + card(TITLES[2]) + card(TITLES[3]) + `<div class="grid2">${card(TITLES[4])}${card(TITLES[5])}</div><div class="grid2" style="margin-top:16px">${card(TITLES[6])}${card(TITLES[7])}</div>`;
     wire();
     return;
   }
@@ -647,7 +660,7 @@ function render() {
 
 
 
-  app.innerHTML = h;
+  app.innerHTML = hero() + h;
 
   // charts after layout
   const rev = TB.list, per = rev.map(x => agg(x, CITY));
@@ -674,7 +687,7 @@ let rt, lastW = window.innerWidth; window.addEventListener('resize', () => { if 
 
 /* ---------- boot ---------- */
 (async () => {
-  if (!window.crypto || !crypto.subtle || !window.DecompressionStream) { app.innerHTML = '<div class="card login"><h1>Brand manager</h1><p class="sub">This browser is too old for this page. Please use a recent Chrome, Edge, Safari or Firefox.</p></div>'; return; }
+  if (!window.crypto || !crypto.subtle || !window.DecompressionStream) { app.innerHTML = '<div class="card login"><h1 class="ht">Brand Metrics</h1><p class="sub">This browser is too old for this page. Please use a recent Chrome, Edge, Safari or Firefox.</p></div>'; return; }
   try {
     const s = await loadSession();
     if (s && s.exp > Date.now() && s.key) {
