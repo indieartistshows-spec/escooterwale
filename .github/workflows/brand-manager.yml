@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: brand-manager
@@ -39,3 +40,25 @@ jobs:
           git commit -q -m "Brand manager data $(TZ=Asia/Kolkata date -d yesterday +%F)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 10; done
           exit 1
+
+      # a daily note as a comment on one "Brand Pulse daily update" issue, so GitHub emails it
+      # (to make it quiet later: delete this step, or keep only the failure part with if: failure())
+      - name: Daily notification
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          R="${{ github.repository }}"; T="Brand Pulse daily update"
+          N=$(gh api "repos/$R/issues?state=open&per_page=100" --jq "map(select(.title==\"$T\" and (.pull_request|not)))[0].number // empty")
+          if [ -z "$N" ]; then
+            N=$(gh api "repos/$R/issues" -f title="$T" -f body="One comment here every morning after the 04:00 IST Brand Pulse update. Subscribe to this issue to get them by email." --jq .number)
+          fi
+          if [ "$OUTCOME" = "success" ] && [ -f automation/out/brand-pulse-note.md ]; then
+            BODY="$(cat automation/out/brand-pulse-note.md)"
+          else
+            BODY="Brand Pulse did **not** update this morning. The page still shows the previous data. Details: $RUN_URL"
+          fi
+          gh api "repos/$R/issues/$N/comments" -f body="$BODY" --jq .html_url
+
