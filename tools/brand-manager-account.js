@@ -18,13 +18,13 @@ const AL = 'abcdefghjkmnpqrstuvwxyz23456789';
 const password = () => Array.from({ length: 4 }, () => Array.from({ length: 5 }, () => AL[crypto.randomInt(AL.length)]).join('')).join('-');
 const save = () => { fs.mkdirSync('data/brand-manager', { recursive: true }); fs.writeFileSync(F, JSON.stringify(doc, null, 1) + '\n'); };
 
-const [cmd, login, brandId, role] = process.argv.slice(2);
+const [cmd, login0, brandId, role, given] = process.argv.slice(2), login = String(login0 || '').toLowerCase();
 if (cmd === 'list') { for (const a of doc.accounts) console.log(a.id, a.brandId, a.role, a.added); process.exit(0); }
-if (!/^[a-z0-9-]{3,40}$/.test(login || '')) { console.error('login: 3 to 40 lowercase letters, digits or dashes'); process.exit(1); }
+if (!/^[a-z0-9._@+-]{3,80}$/.test(login || '')) { console.error('login: 3 to 80 lowercase letters, digits, dashes or an email address'); process.exit(1); }
 if (cmd === 'add') {
   if (doc.accounts.some(a => a.id === login)) { console.error('already exists, use reset'); process.exit(1); }
   const b = brands.find(x => x.id === brandId); if (!b) { console.error('unknown brandId; one of: ' + brands.map(x => x.id).join(', ')); process.exit(1); }
-  const pw = password();
+  const pw = given || password();
   doc.accounts.push(makeAccount({ id: login, brandId, name: b.name, role: role === 'admin' ? 'admin' : 'brand', added: new Date().toISOString().slice(0, 10) }, pw));
   save(); console.log(`Added ${login} (${b.name}). Password: ${pw}`);
 } else if (cmd === 'reset') {

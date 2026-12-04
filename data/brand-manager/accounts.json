@@ -19,21 +19,22 @@
    "priv": "NO2S0dzYZHUkFseZEW4sDwOGIw1d9FJUo4aY5l+gyVk73KDsAv47jFfhx87znrWA9FD1ZsHPJQnK6ySw7D9KsFTlDt1D6FFXJB2BcQlfdxYaBRuLgRPe12D/nQbGjZxxBbjUKT+w5MskSS3lJFyUGyjzRCIEmHh6JYtCKrdPaqu2GxGHLLPlfV9ls9gVo5GYG4zqOsChNsJUBw=="
   },
   {
-   "id": "escooterwale",
+   "id": "indieartistshows@gmail.com",
    "brandId": "ampere",
    "name": "EScooterwale",
    "role": "admin",
    "added": "2026-12-04",
+   "reset": "2026-12-04",
    "pub": {
     "kty": "EC",
     "crv": "P-256",
-    "x": "PC7wrgVQuulXTimLwbskf9mUBuKZXsGAC3tAZi-s77I",
-    "y": "_edpf_oVZsbkEyAClfKpIV36X668JRtLrTVhfkgi0KE"
+    "x": "vpSDK5R5Iwq_CWvjaxOMBvldj8LM8dg5SI-D3gZz0GQ",
+    "y": "3j9rk2mQEbCJqEkreIQNfNs-_fUXddXS1tCnQiwNU2Q"
    },
-   "salt": "feHw9PLPzoqL0z5M4d9/rg==",
+   "salt": "+IQm4jebYA5tyPjhAZr2Ww==",
    "iter": 310000,
-   "iv": "HIY0+q64Nvfkhem9",
-   "priv": "bQWgbpRo2GWpngenyoBLPm9JvbKtO6+XTJXmcpV+NQO8awXQhLOKs/DapmSk4odCSajvd9F+sPYU5oow+E+GoO/PqpDizm51CG/zmoNOZ2j1MQO4oZFx9BiV+BdDOq25aTK5E4hElzW7z+4r9CnphnrvRAbDfE1FMIe1bB6Nmj7hLB4fI1RL0nAp16C3oypRN6MgG3f2scCNVQ=="
+   "iv": "249HngnV9JSB1Tbi",
+   "priv": "xA+lKfSaiA8W1/acLidTInQ32h/gQBV2gTWRKTzLkOAVeSsnQ3zVeSXE0IYVd5IshoaeRn+KF28ARlHF9kRFt3k2z042G+lpOmhe+SZdGxir/wQlsZSlEzTML2JWAIuTKt3+6VhqcPhK9WJyldCy4th4gNUnP1q6ec7SBAIyjNQKQFh4OWCMNaO8do5ZIma0ObPYG8T9jH7t0g=="
   }
  ]
 }
