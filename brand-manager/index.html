@@ -561,14 +561,14 @@ function render() {
 
   // 1. Interest vs sales vs leads
   const sayParts = [`${esc(meB.name)} got <strong>${P(sh.i)}</strong> of scooter views on EScooterwale ${where}`];
-  if (sh.s != null) sayParts.push(`<strong>${P(sh.s)}</strong> of electric two-wheeler registrations in ${esc(sal.m.label)} (all India)`);
-  sayParts.push(`and <strong>${P(sh.l)}</strong> of the brand picks in our leads`);
+  sayParts.push(`${sh.s != null ? '' : 'and '}<strong>${P(sh.l)}</strong> of the brand picks in our leads`);
+  if (sh.s != null) sayParts.push(`and <strong>${P(sh.s)}</strong> of electric two-wheeler registrations in ${esc(sal.m.label)} (all India)`);
   h += `<section class="card"><h1>Interest versus sales versus leads</h1>
-   <p class="sub">${esc(w.label)}, ${esc(where)}. Interest is your share of scooter page views on EScooterwale; sales is your share of VAHAN registrations; leads is your share of the brands that buyers picked when they asked us for a price.</p>
+   <p class="sub">${esc(w.label)}, ${esc(where)}. Interest is your share of scooter page views on EScooterwale; sales on EScooterwale is your share of the brands that buyers picked when they asked us for a price; sales on VAHAN is your share of registrations.</p>
    <div class="tiles">
-    <div class="tile"><div class="k"><i style="background:var(--s1)"></i>Share of interest</div><div class="v">${P(sh.i)}</div><div class="d">${N(mine.views)} of ${N(a.M.views)} scooter views${a.rankViews[me] ? `, rank ${a.rankViews[me]}` : ''} ${psh ? chg(sh.i, psh.i, true) : ''}</div></div>
-    <div class="tile"><div class="k"><i style="background:var(--s2)"></i>Share of sales</div><div class="v">${sh.s == null ? 'n/a' : P(sh.s)}</div><div class="d">${sal ? (sh.s == null ? `Not in the VAHAN list for ${esc(sal.m.label)}` : `${N(sal.units[meB.id])} of ${N(sal.total)} registrations, rank ${sal.rank[meB.id]}, ${esc(sal.m.label)}${sal.exact ? '' : ' (latest month out)'}`) : 'No VAHAN month yet'} ${psh && psh.s != null && sh.s != null && psal && psal.m.month !== sal.m.month ? chg(sh.s, psh.s, true) : ''}</div></div>
-    <div class="tile"><div class="k"><i style="background:var(--s3)"></i>Share of leads</div><div class="v">${L ? P(sh.l) : 'n/a'}</div><div class="d">${L ? `${N(mine.picks)} of ${N(a.M.leads)} leads picked ${esc(meB.name)}${a.rankPicks[me] ? `, rank ${a.rankPicks[me]}` : ''}` : 'Lead counts not available'} ${psh && L ? chg(sh.l, psh.l, true) : ''}</div></div>
+    <div class="tile"><div class="k"><i style="background:var(--s1)"></i>Share of interest (EScooterwale)</div><div class="v">${P(sh.i)}</div><div class="d">${N(mine.views)} of ${N(a.M.views)} scooter views${a.rankViews[me] ? `, rank ${a.rankViews[me]}` : ''} ${psh ? chg(sh.i, psh.i, true) : ''}</div></div>
+    <div class="tile"><div class="k"><i style="background:var(--s3)"></i>Share of sales (EScooterwale)</div><div class="v">${L ? P(sh.l) : 'n/a'}</div><div class="d">${L ? `${N(mine.picks)} of ${N(a.M.leads)} leads picked ${esc(meB.name)}${a.rankPicks[me] ? `, rank ${a.rankPicks[me]}` : ''}` : 'Lead counts not available'} ${psh && L ? chg(sh.l, psh.l, true) : ''}</div></div>
+    <div class="tile"><div class="k"><i style="background:var(--s2)"></i>Share of sales (VAHAN)</div><div class="v">${sh.s == null ? 'n/a' : P(sh.s)}</div><div class="d">${sal ? (sh.s == null ? `Not in the VAHAN list for ${esc(sal.m.label)}` : `${N(sal.units[meB.id])} of ${N(sal.total)} registrations, rank ${sal.rank[meB.id]}, ${esc(sal.m.label)}${sal.exact ? '' : ' (latest month out)'}`) : 'No VAHAN month yet'} ${psh && psh.s != null && sh.s != null && psal && psal.m.month !== sal.m.month ? chg(sh.s, psh.s, true) : ''}</div></div>
    </div>
    <p class="say">${sayParts.join(', ')}.</p>
    ${a.M.leads && a.M.leads < 20 ? `<div class="note">Only ${N(a.M.leads)} leads in these dates${st.city ? ' and city' : ''}, so the leads share can swing a lot.</div>` : ''}
@@ -579,7 +579,7 @@ function render() {
 
   // 2. Trend
   h += `<section class="card"><h2>Your share ${TB.unit === 'day' ? 'day by day' : TB.unit === 'week' ? 'week by week' : 'month by month'}</h2><p class="sub">${esc(meB.name)}, ${esc(where)}, ${esc(w.label)}.${TB.unit === 'day' ? ' Single days are small numbers and jump around; a longer range smooths them out.' : TB.unit === 'week' ? ' Weeks start on Monday; the first and last can be part weeks.' : ''}</p>
-   <div class="legend"><span><i class="ln" style="background:var(--s1)"></i>Share of interest</span><span><i class="ln" style="background:var(--s3)"></i>Share of leads</span></div>
+   <div class="legend"><span><i class="ln" style="background:var(--s1)"></i>Share of interest (EScooterwale)</span><span><i class="ln" style="background:var(--s3)"></i>Share of sales (EScooterwale)</span></div>
    <div class="chart" id="trend"></div></section>`;
 
   // 3. All brands
@@ -652,8 +652,8 @@ function render() {
   // charts after layout
   const rev = TB.list, per = rev.map(x => agg(x, CITY));
   lines($('#trend'), rev.map(x => x.short), [
-    { name: 'Share of interest', c: 1, vals: per.map(q => q.M.views ? q.B[me].views / q.M.views : null) },
-    { name: 'Share of leads', c: 3, vals: per.map(q => L && q.M.picks ? q.B[me].picks / q.M.picks : null) }
+    { name: 'Share of interest (EScooterwale)', c: 1, vals: per.map(q => q.M.views ? q.B[me].views / q.M.views : null) },
+    { name: 'Share of sales (EScooterwale)', c: 3, vals: per.map(q => L && q.M.picks ? q.B[me].picks / q.M.picks : null) }
   ], rev.map(x => x.label));
 
   wire();
