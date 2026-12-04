@@ -69,6 +69,23 @@
    "iter": 310000,
    "iv": "b8O+LSDBUVY+J0/x",
    "priv": "YPsAA7UjG6NJ1JzUc/3HntNhuDF+Lc9m9+kPUPu5Sd/nyuyElDOHxylfey/N4DI4PqLGHn2OCHco76pd/DzXYT/VlsH0n/Q6ypXVmDNvwoVIoODxqM6nGJKgeoTf1y+ahUHQuplINbubkbWOVv7snjsc0SEW2rv510kMT6606mzp0Kicr7DkKm2p+i55uPiR48YLFC2FNLq9/g=="
+  },
+  {
+   "id": "contact@escooterwale.in",
+   "brandId": "ampere",
+   "name": "EScooterwale",
+   "role": "admin",
+   "added": "2026-12-04",
+   "pub": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "QRL3KAzBaAf2PJCraRVZn_pMbkoR8vKUE68ZZN87IxU",
+    "y": "KmJ6tbHPfUKEViEVzapsKFHUERNcDaADpwVLTsEQJPY"
+   },
+   "salt": "hYN9f0oT4zly7aB2xHfVnw==",
+   "iter": 310000,
+   "iv": "p6SK6tRvlrMXXEjZ",
+   "priv": "Q94x3+9hSeySHOJ8/TRpgyKWNnQIxTJZzfW7LEIq3i3bsQsMipmBMfzOPhrSCH0QdDw6SR/sIBKrIbXr6MXFFvsaGcAWJuweIocRQLjIGZXXqGg2be8FlbphkHdvqvZpqYBX4v558K5B2dXcdlroa4uXjbxUPfmB0Qn9whaAcvwkhbPXOp4htV4U25grup7W5PI+/CyuPbL+/g=="
   }
  ]
 }
