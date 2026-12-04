@@ -59,7 +59,7 @@
       ]
     },
     {
-      "source": "/brand-manager(.*)",
+      "source": "/brand-pulse(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
@@ -92,6 +92,10 @@
     {
       "source": "/emi",
       "destination": "/emi.html"
+    },
+    {
+      "source": "/brand-pulse-signin",
+      "destination": "/brand-pulse/index.html"
     }
   ],
   "redirects": [
@@ -362,6 +366,11 @@
       "source": "/news/best-ev-scooters-india-2026.html",
       "destination": "/best",
       "permanent": true
+    },
+    {
+      "source": "/brand-manager",
+      "destination": "/brand-pulse-signin",
+      "permanent": false
     }
   ]
 }

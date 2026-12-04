@@ -10,7 +10,7 @@
    Safe to run more than once. Usage: node tools/optimize-html.js */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
-const SKIP = new Set(['node_modules', '.git', 'automation', 'i18n', 'tools', '.github', 'images', 'data', 'brand-manager']);
+const SKIP = new Set(['node_modules', '.git', 'automation', 'i18n', 'tools', '.github', 'images', 'data', 'brand-pulse']);
 
 // fonts are self-hosted (see @font-face at the top of styles.css). They are not preloaded on
 // purpose: on slow mobile a preload competes with the hero banner and costs about 0.4 s of LCP.

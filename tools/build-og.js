@@ -11,7 +11,7 @@ const { spawn, execSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..'); process.chdir(ROOT);
 const BASE = 'https://www.escooterwale.in', OUT = 'images/og', PORT = 8879, MAX_AGE = 6 * 864e5;
 const LANGS = ['hi', 'mr', 'ta', 'te', 'kn', 'gu', 'bn', 'or'];
-const SKIP_DIR = new Set(['node_modules', 'images', 'reports', 'shots', 'shots-tmp', 'automation', 'tools', 'i18n', 'fonts', 'data', 'api', '.git', '.cache', '.github', 'brand-manager']);
+const SKIP_DIR = new Set(['node_modules', 'images', 'reports', 'shots', 'shots-tmp', 'automation', 'tools', 'i18n', 'fonts', 'data', 'api', '.git', '.cache', '.github', 'brand-pulse']);
 const FORCE = process.argv.includes('--force'), TAGS_ONLY = process.argv.includes('--tags-only');
 
 function pages(dir = '.', out = []) {

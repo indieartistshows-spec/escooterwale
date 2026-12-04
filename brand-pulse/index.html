@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Brand Metrics | EScooterwale</title>
-<!-- Brand manager page: not linked from the site, not in the sitemap, not translated, noindex.
+<title>Brand Pulse | EScooterwale</title>
+<!-- Brand Pulse (/brand-pulse, sign in at /brand-pulse-signin, same file): not linked from the site, not in the sitemap, not translated, noindex.
      Data comes sealed from /api/brand-manager and is opened here with the account's password (WebCrypto).
      See automation/lib/bm-crypto.js, automation/brand-manager.js and api/brand-manager.js. -->
 <style>
@@ -247,7 +247,7 @@ tr.me td{font-weight:500}
 <body>
 <header class="top"><div class="top-in">
  <div class="logo"><img src="/images/escooterwale_logo-72.webp" alt="" width="30" height="30"><span>EScooter<span class="a">wale</span></span></div>
- <span class="sep" aria-hidden="true"></span><span class="tag">Brand manager</span>
+ <span class="sep" aria-hidden="true"></span><span class="tag">Brand Pulse</span>
  <div class="who" id="who" hidden><span id="whoName"></span><button type="button" id="signOut">Sign out</button></div>
 </div></header>
 <main id="app"><div class="loading">Loading…</div></main>
@@ -305,7 +305,10 @@ async function fetchData() {
   return r.json();
 }
 
+// one page, two addresses: /brand-pulse-signin while signed out, /brand-pulse once signed in
+const go = p => { try { if (location.pathname !== p) history.replaceState(null, '', p + location.search); } catch (e) { /* preview frames */ } };
 function loginView(msg) {
+  go('/brand-pulse-signin');
   $('#who').hidden = true;
   app.innerHTML = `<div class="card login">
    <h1 class="ht">${HERO_T}</h1>
@@ -338,7 +341,7 @@ function loginView(msg) {
 }
 
 async function start(acc, key) {
-  ME = acc;
+  ME = acc; go('/brand-pulse');
   app.innerHTML = '<div class="loading">Opening your data…</div>';
   const errs = [...(RAW.errors || [])];
   try { A = await openSealed(RAW.analytics, acc.id, key); } catch (e) { A = null; errs.push('analytics'); }
