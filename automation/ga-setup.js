@@ -6,7 +6,9 @@
    Writes reports/ga-setup.json. Run from .github/workflows/ga-setup.yml. */
 const fs = require('fs'), crypto = require('crypto');
 
-const KEY_EVENTS = ['quiz_start', 'quiz_complete', 'lead_submitted', 'brand_click'];
+// homepage banners: banner1_click, banner2_click ... one per banner slot (data/banners.json), as key events
+const BANNERS = Math.min(10, (JSON.parse(fs.readFileSync('data/banners.json', 'utf8')).slides || []).length);
+const KEY_EVENTS = ['quiz_start', 'quiz_complete', 'lead_submitted', 'brand_click', ...Array.from({ length: BANNERS }, (_, i) => `banner${i + 1}_click`)];
 const DIMENSIONS = [
   ['brand', 'Brand', 'Scooter brand of the page, card or outbound link'],
   ['model', 'Model', 'Scooter model id'],
@@ -29,6 +31,7 @@ const DIMENSIONS = [
   ['priority', 'Quiz priorities', 'What matters most, from the quiz'],
   ['licence', 'Quiz licence', 'Has a two-wheeler licence or not'],
   ['stage', 'Lead stage', 'lead_submitted: contact or final (quiz), city_form, scooter_form or home_form (page forms)'],
+  ['banner_position', 'Banner slot', 'Homepage banner slot (1 = first) on banner<N>_view and banner<N>_click'],
   ['icon_name', 'Icon name', 'icon_click: match-fab (floating button), match-city, match-scooter or match-home (lead box)']
 ];
 
