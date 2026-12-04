@@ -54,12 +54,62 @@ h2{font-size:19px;line-height:1.3;margin-bottom:4px}
 /* controls */
 .controls{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin-bottom:22px}
 .ctl{display:flex;flex-direction:column;gap:6px;min-width:0}
-.ctl span{font-size:12px;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.04em}
+.ctl>span{font-size:12px;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.04em}
 .ctl select{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:100%;min-width:150px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
 .seg button{border:0;background:transparent;padding:9px 14px;cursor:pointer;font-weight:600;color:var(--ink-3)}
 .seg button[aria-pressed=true]{background:var(--g);color:#fff}
 .asof{margin-left:auto;font-size:13px;color:var(--ink-3);text-align:right}
+/* date range picker, in the style of ad dashboards */
+.dp{position:relative}
+.dp-btn{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;text-align:left;min-width:280px;max-width:100%}
+.dp-btn:hover{border-color:var(--ink-4)}
+.dp-btn svg{flex:0 0 auto;color:var(--ink-3)}
+.dp-btn .t{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.dp-btn .t b{font-size:12px;color:var(--ink-3);font-weight:700}
+.dp-btn .t span{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp-btn .t em{font-style:normal;font-size:12px;color:var(--ink-3)}
+.dp-btn .car{margin-left:auto;color:var(--ink-3)}
+.dp-pop{position:absolute;top:calc(100% + 8px);left:0;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.18);display:flex;width:max-content;max-width:calc(100vw - 32px)}
+.dp-pop[hidden]{display:none}
+.dp-pre{border-right:1px solid var(--line-2);padding:10px 0;min-width:170px;display:flex;flex-direction:column}
+.dp-pre button{border:0;background:none;text-align:left;padding:8px 18px;cursor:pointer;font-size:14px;color:var(--ink-2)}
+.dp-pre button:hover{background:var(--hover)}
+.dp-pre button[aria-pressed=true]{color:var(--g-dim);font-weight:700;background:var(--g-tint)}
+.dp-main{padding:14px 18px;display:flex;flex-direction:column;gap:12px}
+.dp-fields{display:flex;align-items:center;gap:8px;font-size:14px;flex-wrap:wrap}
+.dp-fields .f{border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-width:118px;font-variant-numeric:tabular-nums}
+.dp-fields .f.on{border-color:var(--g);box-shadow:0 0 0 1px var(--g)}
+.dp-cals{display:flex;gap:24px}
+.dp-cal{width:252px}
+.dp-cal .hd{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14px;margin-bottom:6px;height:30px}
+.dp-cal .hd button{border:0;background:none;cursor:pointer;width:30px;height:30px;border-radius:8px;font-size:18px;color:var(--ink-2)}
+.dp-cal .hd button:hover:not(:disabled){background:var(--hover)}
+.dp-cal .hd button:disabled{opacity:.25;cursor:default}
+.dp-cal .hd .sp{width:30px}
+.dp-cal .hd .mob{display:none}
+.dp-grid{display:grid;grid-template-columns:repeat(7,36px);row-gap:2px}
+.dp-grid .dw{font-size:11px;color:var(--ink-4);text-align:center;height:24px;line-height:24px;font-weight:700}
+.dp-grid button{height:34px;border:0;background:none;cursor:pointer;font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums}
+.dp-grid button:disabled{color:var(--ink-4);opacity:.45;cursor:default}
+.dp-grid button.in{background:var(--g-tint)}
+.dp-grid button.s,.dp-grid button.e{background:var(--g);color:#fff;font-weight:700}
+.dp-grid button.s{border-radius:17px 0 0 17px}.dp-grid button.e{border-radius:0 17px 17px 0}.dp-grid button.s.e{border-radius:17px}
+.dp-grid button:not(:disabled):not(.s):not(.e):hover{outline:1px solid var(--g);outline-offset:-1px;border-radius:17px}
+.dp-grid button.today{text-decoration:underline}
+.dp-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line-2);padding-top:12px;font-size:13px;color:var(--ink-3)}
+.dp-foot label{display:flex;align-items:center;gap:6px;color:var(--ink-2);font-size:14px}
+.dp-foot .act{margin-left:auto;display:flex;gap:8px}
+.dp-foot .act button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:600}
+.dp-foot .act .ok{background:var(--g);border-color:var(--g);color:#fff}
+@media (max-width:640px){
+ .dp-btn{min-width:0;width:100%}
+ .dp-pop{position:fixed;left:8px;right:8px;top:auto;bottom:8px;max-height:calc(100vh - 16px);overflow:auto;flex-direction:column;width:auto;max-width:none}
+ .dp-pre{flex-direction:row;flex-wrap:wrap;gap:6px;border-right:0;border-bottom:1px solid var(--line-2);padding:12px}
+ .dp-pre button{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px}
+ .dp-cals .dp-cal:first-child{display:none}.dp-cal .hd .mob{display:block}.dp-cal .hd .dsk{display:none}
+ .dp-cal{width:100%}.dp-grid{grid-template-columns:repeat(7,1fr)}
+}
 /* headline tiles */
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 8px}
 .tile{border:1px solid var(--line);border-radius:12px;padding:16px;position:relative}
@@ -159,7 +209,7 @@ const clearSession = () => idb('readwrite', s => s.delete('session')).catch(() =
 
 /* ---------- state ---------- */
 let RAW = null, ME = null, A = null, L = null;
-const st = { mode: 'week', win: 0, brand: -1, city: '', sort: { brands: ['views', -1], cities: ['market', -1] }, showAllCities: false };
+const st = { range: null, compare: true, brand: -1, city: '', sort: { brands: ['views', -1], cities: ['market', -1] }, showAllCities: false };
 
 async function fetchData() {
   const r = await fetch('/api/brand-manager', { cache: 'no-store' });
@@ -212,25 +262,93 @@ async function start(acc, key) {
 function showWho() { $('#who').hidden = false; $('#whoName').textContent = ME.role === 'admin' ? 'EScooterwale team' : ME.name; }
 $('#signOut').addEventListener('click', async () => { await clearSession(); ME = A = L = null; loginView(); });
 
-/* ---------- windows: weeks (Mon to Sun) and months, always ending yesterday ---------- */
-function windows(mode) {
-  const to = A.to, out = [], end = new Date(to + 'T00:00:00Z');
-  const iso = d => d.toISOString().slice(0, 10);
-  if (mode === 'week') {
-    const dow = (end.getUTCDay() + 6) % 7;
-    for (let i = 0; i < 13; i++) {
-      const s = new Date(end.getTime() - (dow + 7 * i) * 864e5), e = new Date(s.getTime() + 6 * 864e5), eTo = e > end ? end : e;
-      const from = iso(s), t = iso(eTo), partial = e > end;
-      out.push({ from, to: t, partial, label: `${dd(from)} to ${ddy(t)}${partial ? ' (so far)' : ''}`, short: dd(from) });
-    }
-  } else {
-    const [y, m] = to.split('-').map(Number);
-    for (let i = 0; i < 4; i++) {
-      const s = new Date(Date.UTC(y, m - 1 - i, 1)), e = new Date(Date.UTC(y, m - i, 0)), eTo = e > end ? end : e, partial = e > end;
-      out.push({ from: iso(s), to: iso(eTo), partial, month: iso(s).slice(0, 7), label: `${MONL[s.getUTCMonth()]} ${s.getUTCFullYear()}${partial ? ` (1 to ${eTo.getUTCDate()}, so far)` : ''}`, short: MON[s.getUTCMonth()] });
-    }
+/* ---------- date ranges, like the pickers in ad dashboards: presets or any custom range, never past yesterday ---------- */
+const D = s => new Date(s + 'T00:00:00Z'), ISO = d => d.toISOString().slice(0, 10);
+const add = (s, n) => ISO(new Date(D(s).getTime() + n * 864e5));
+const days = (a, b) => Math.round((D(b) - D(a)) / 864e5) + 1;
+const clampR = (f, t) => ({ from: f < A.from ? A.from : f, to: t > A.to ? A.to : t });
+const rangeLabel = r => r.from === r.to ? ddy(r.from) : (r.from.slice(0, 4) === r.to.slice(0, 4) ? `${dd(r.from)} to ${ddy(r.to)}` : `${ddy(r.from)} to ${ddy(r.to)}`);
+function presets() {
+  const y = A.to, today = add(y, 1), dow = (D(today).getUTCDay() + 6) % 7, mon = add(today, -dow);
+  const [yy, mm] = today.split('-').map(Number), m1 = ISO(new Date(Date.UTC(yy, mm - 1, 1))), pm1 = ISO(new Date(Date.UTC(yy, mm - 2, 1))), pmE = add(m1, -1);
+  const list = [
+    ['yesterday', 'Yesterday', y, y],
+    ['7', 'Last 7 days', add(y, -6), y],
+    ['14', 'Last 14 days', add(y, -13), y],
+    ['30', 'Last 30 days', add(y, -29), y],
+    ['thisweek', 'This week (Mon to yesterday)', mon, y],
+    ['lastweek', 'Last week (Mon to Sun)', add(mon, -7), add(mon, -1)],
+    ['thismonth', 'This month', m1, y],
+    ['lastmonth', 'Last month', pm1, pmE],
+    ['90', 'Last 90 days', add(y, -89), y]
+  ];
+  return list.filter(p => p[2] <= p[3] && p[3] <= y).map(([id, name, f, t]) => ({ id, name, ...clampR(f, t) }));
+}
+// the period before, same number of days
+function prevRange(r) { const n = days(r.from, r.to), t = add(r.from, -1), f = add(t, -(n - 1)); return f < A.from ? null : { from: f, to: t, label: rangeLabel({ from: f, to: t }) }; }
+// points for the trend: days up to 31 days, else Monday weeks, else months
+function buckets(r) {
+  const n = days(r.from, r.to), out = [];
+  if (n <= 31) { for (let d = r.from; d <= r.to; d = add(d, 1)) out.push({ from: d, to: d, short: dd(d), label: ddy(d) }); return { unit: 'day', list: out }; }
+  if (n <= 120) {
+    let s = add(r.from, -((D(r.from).getUTCDay() + 6) % 7));
+    for (; s <= r.to; s = add(s, 7)) { const f = s < r.from ? r.from : s, e = add(s, 6) > r.to ? r.to : add(s, 6); out.push({ from: f, to: e, short: dd(f), label: rangeLabel({ from: f, to: e }) }); }
+    return { unit: 'week', list: out };
   }
-  return out.filter(w => w.from >= A.from || (w.to >= A.from));
+  let [yy, mm] = r.from.split('-').map(Number);
+  for (; ; mm++) { const s = ISO(new Date(Date.UTC(yy, mm - 1, 1))); if (s > r.to) break; const e = ISO(new Date(Date.UTC(yy, mm, 0))); const f = s < r.from ? r.from : s, t = e > r.to ? r.to : e; out.push({ from: f, to: t, short: MON[D(s).getUTCMonth()], label: rangeLabel({ from: f, to: t }) }); }
+  return { unit: 'month', list: out };
+}
+
+const CAL_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>';
+function pickerHTML(r, cmp) {
+  return `<div class="dp" id="dp">
+   <button type="button" class="dp-btn" id="dpBtn" aria-haspopup="dialog" aria-expanded="false">${CAL_ICON}<span class="t"><b>${esc(r.name || 'Custom')}</b><span>${esc(rangeLabel(r))}</span>${cmp ? `<em>Compared with ${esc(cmp.label)}</em>` : ''}</span><span class="car">▾</span></button>
+   <div class="dp-pop" id="dpPop" role="dialog" aria-label="Choose dates" hidden></div></div>`;
+}
+// the open picker: its own draft state until Apply
+function openPicker() {
+  const pop = $('#dpPop'), btn = $('#dpBtn'), P0 = presets();
+  const dr = { from: st.range.from, to: st.range.to, preset: st.range.id, pick: null, compare: st.compare };
+  let view = (() => { const [y, m] = dr.to.split('-').map(Number); return { y, m: m - 1 }; })(); // right-hand month
+  const monthHTML = (y, m, nav) => {
+    const first = new Date(Date.UTC(y, m, 1)), lead = (first.getUTCDay() + 6) % 7, n = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    const lo = A.from.slice(0, 7), hi = A.to.slice(0, 7), key = ISO(first).slice(0, 7);
+    let g = ['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(x => `<span class="dw">${x}</span>`).join('') + '<span></span>'.repeat(lead);
+    for (let d = 1; d <= n; d++) {
+      const s = ISO(new Date(Date.UTC(y, m, d))), off = s < A.from || s > A.to;
+      const f = dr.from, t = dr.pick ? dr.from : dr.to;
+      const cls = [s === f ? 's' : '', s === t ? 'e' : '', s > f && s < t ? 'in' : '', s === add(A.to, 1) ? 'today' : ''].filter(Boolean).join(' ');
+      g += `<button type="button" data-d="${s}" class="${cls}"${off ? ' disabled' : ''} aria-label="${ddy(s)}">${d}</button>`;
+    }
+    return `<div class="dp-cal"><div class="hd">${nav === 'l' ? `<button type="button" data-nav="-1" aria-label="Earlier month"${key <= lo ? ' disabled' : ''}>‹</button>` : `<span class="sp dsk"></span><button type="button" class="mob" data-nav="-1" aria-label="Earlier month"${key <= lo ? ' disabled' : ''}>‹</button>`}<span>${MONL[m]} ${y}</span>${nav === 'r' ? `<button type="button" data-nav="1" aria-label="Later month"${key >= hi ? ' disabled' : ''}>›</button>` : '<span class="sp"></span>'}</div><div class="dp-grid">${g}</div></div>`;
+  };
+  const draw = () => {
+    const ly = view.m === 0 ? view.y - 1 : view.y, lm = (view.m + 11) % 12;
+    const cmp = dr.compare ? prevRange({ from: dr.from, to: dr.pick ? dr.from : dr.to }) : null;
+    pop.innerHTML = `<div class="dp-pre">${P0.map(p => `<button type="button" data-p="${p.id}" aria-pressed="${dr.preset === p.id}">${esc(p.name)}</button>`).join('')}<button type="button" data-p="custom" aria-pressed="${dr.preset === 'custom'}">Custom</button></div>
+     <div class="dp-main">
+      <div class="dp-fields"><span class="f${!dr.pick ? ' on' : ''}">${ddy(dr.from)}</span><span class="muted">to</span><span class="f${dr.pick ? ' on' : ''}">${dr.pick ? 'Pick end date' : ddy(dr.to)}</span><span class="muted small">${dr.pick ? '' : days(dr.from, dr.to) + ' days'}</span></div>
+      <div class="dp-cals">${monthHTML(ly, lm, 'l')}${monthHTML(view.y, view.m, 'r')}</div>
+      <div class="dp-foot"><label><input type="checkbox" id="dpCmp"${dr.compare ? ' checked' : ''}> Compare with the period before</label>${cmp ? `<span>${esc(cmp.label)}</span>` : dr.compare ? '<span>Not available: data starts ' + ddy(A.from) + '</span>' : ''}
+       <div class="act"><button type="button" data-x="cancel">Cancel</button><button type="button" class="ok" data-x="apply"${dr.pick ? ' disabled' : ''}>Apply</button></div></div>
+      <div class="small muted">Data from ${ddy(A.from)} to ${ddy(A.to)} (yesterday). Today is never included.</div>
+     </div>`;
+  };
+  const close = () => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.removeEventListener('mousedown', outside); document.removeEventListener('keydown', escKey); };
+  const outside = e => { if (!$('#dp').contains(e.target)) close(); };
+  const escKey = e => { if (e.key === 'Escape') { close(); btn.focus(); } };
+  pop.onclick = e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return;
+    if (b.dataset.p) { if (b.dataset.p === 'custom') { dr.preset = 'custom'; dr.pick = null; } else { const p = P0.find(x => x.id === b.dataset.p); Object.assign(dr, { from: p.from, to: p.to, preset: p.id, pick: null }); const [y, m] = p.to.split('-').map(Number); view = { y, m: m - 1 }; } draw(); return; }
+    if (b.dataset.nav) { const k = view.y * 12 + view.m + +b.dataset.nav; view = { y: Math.floor(k / 12), m: k % 12 }; draw(); return; }
+    if (b.dataset.d) { const d = b.dataset.d; dr.preset = 'custom'; if (!dr.pick) { dr.from = d; dr.to = d; dr.pick = 1; } else { if (d < dr.from) { dr.to = dr.from; dr.from = d; } else dr.to = d; dr.pick = null; } draw(); return; }
+    if (b.dataset.x === 'cancel') { close(); return; }
+    if (b.dataset.x === 'apply') { const p = P0.find(x => x.id === dr.preset && x.from === dr.from && x.to === dr.to); st.range = { from: dr.from, to: dr.to, id: p ? p.id : 'custom', name: p ? p.name : 'Custom' }; st.compare = dr.compare; close(); render(); }
+  };
+  pop.onchange = e => { if (e.target.id === 'dpCmp') { dr.compare = e.target.checked; draw(); } };
+  draw(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true');
+  setTimeout(() => { document.addEventListener('mousedown', outside); document.addEventListener('keydown', escKey); }, 0);
 }
 
 /* ---------- adding up ---------- */
@@ -365,8 +483,8 @@ function sortTable(id, rows, cols, key) {
 /* ---------- the page ---------- */
 function render() {
   hideTip();
-  const W = windows(st.mode); if (st.win >= W.length) st.win = 0;
-  const w = W[st.win], pw = W[st.win + 1] || null;
+  if (!st.range || st.range.to > A.to || st.range.from < A.from) { const ps = presets(), p = ps.find(x => x.id === '30') || ps[0]; st.range = { from: p.from, to: p.to, id: p.id, name: p.name }; }
+  const w = { ...st.range, label: rangeLabel(st.range) }, pw = st.compare ? prevRange(st.range) : null, TB = buckets(st.range);
   const a = agg(w, st.city), p = pw ? agg(pw, st.city) : null;
   const me = st.brand, meB = A.brands[me] || { name: 'Your brand', id: '' }, mine = a.B[me] || {};
   const sal = salesFor(w), psal = pw ? salesFor(pw) : null;
@@ -379,8 +497,7 @@ function render() {
   const errs = st.dataErrors || [];
 
   let h = `<div class="controls">
-   <div class="ctl"><span>Period</span><div class="seg" role="group" aria-label="Period"><button type="button" data-mode="week" aria-pressed="${st.mode === 'week'}">Weekly</button><button type="button" data-mode="month" aria-pressed="${st.mode === 'month'}">Monthly</button></div></div>
-   <div class="ctl"><span>${st.mode === 'week' ? 'Week' : 'Month'}</span><select id="win">${W.map((x, i) => `<option value="${i}"${i === st.win ? ' selected' : ''}>${esc(x.label)}</option>`).join('')}</select></div>
+   <div class="ctl"><span>Dates</span>${pickerHTML(st.range, pw)}</div>
    <div class="ctl"><span>City</span><select id="city"><option value="">All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
    ${ME.role === 'admin' ? `<div class="ctl"><span>Brand in focus</span><select id="brand">${A.brands.map((b, i) => `<option value="${i}"${i === me ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>` : ''}
    <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday). Updated daily at 4:00 IST.</div>
@@ -401,15 +518,15 @@ function render() {
     <div class="tile"><div class="k"><i style="background:var(--s3)"></i>Share of leads</div><div class="v">${L ? P(sh.l) : 'n/a'}</div><div class="d">${L ? `${N(mine.picks)} of ${N(a.M.leads)} leads picked ${esc(meB.name)}${a.rankPicks[me] ? `, rank ${a.rankPicks[me]}` : ''}` : 'Lead counts not available'} ${psh && L ? chg(sh.l, psh.l, true) : ''}</div></div>
    </div>
    <p class="say">${sayParts.join(', ')}.</p>
-   ${a.M.leads && a.M.leads < 20 ? `<div class="note">Only ${N(a.M.leads)} leads in this ${st.mode === 'week' ? 'week' : 'month'}${st.city ? ' and city' : ''}, so the leads share can swing a lot.</div>` : ''}
+   ${a.M.leads && a.M.leads < 20 ? `<div class="note">Only ${N(a.M.leads)} leads in these dates${st.city ? ' and city' : ''}, so the leads share can swing a lot.</div>` : ''}
    ${st.city ? `<div class="note">Sales are VAHAN figures for all India; VAHAN does not publish them by city.</div>` : ''}
    <div class="legend"><span><i style="background:var(--s1)"></i>Share of interest</span><span><i style="background:var(--s2)"></i>Share of sales (VAHAN${sal ? ', ' + esc(sal.m.label) : ''})</span><span><i style="background:var(--s3)"></i>Share of leads</span></div>
    <div class="chart" id="triChart"></div>
-   <p class="small muted" style="margin-top:8px">Top 10 brands by scooter views${shown.length > 10 ? ', plus yours' : ''}. Changes are against the ${st.mode === 'week' ? 'week' : 'month'} before, in percentage points.</p>
+   <p class="small muted" style="margin-top:8px">Top 10 brands by scooter views${shown.length > 10 ? ', plus yours' : ''}. ${pw ? `Changes are against ${esc(pw.label)}, in percentage points.` : 'Turn on the comparison in the date picker to see changes.'}</p>
   </section>`;
 
   // 2. Trend
-  h += `<section class="card"><h2>Your share over the last ${W.length} ${st.mode === 'week' ? 'weeks' : 'months'}</h2><p class="sub">${esc(meB.name)}, ${esc(where)}. The latest ${st.mode === 'week' ? 'week' : 'month'} runs to yesterday.</p>
+  h += `<section class="card"><h2>Your share ${TB.unit === 'day' ? 'day by day' : TB.unit === 'week' ? 'week by week' : 'month by month'}</h2><p class="sub">${esc(meB.name)}, ${esc(where)}, ${esc(w.label)}.${TB.unit === 'day' ? ' Single days are small numbers and jump around; a longer range smooths them out.' : TB.unit === 'week' ? ' Weeks start on Monday; the first and last can be part weeks.' : ''}</p>
    <div class="legend"><span><i class="ln" style="background:var(--s1)"></i>Share of interest</span><span><i class="ln" style="background:var(--s3)"></i>Share of leads</span></div>
    <div class="chart" id="trend"></div></section>`;
 
@@ -461,7 +578,6 @@ function render() {
   h += `<div class="grid2">
    <section class="card"><h2>Your models</h2><p class="sub">Scooter page views, ${esc(w.label)}, ${esc(where)}.</p>
     ${mrows.length ? `<div class="tw"><table><thead><tr><th scope="col">Model</th><th scope="col">Views</th><th scope="col">Change</th></tr></thead><tbody>${mrows.map(r => `<tr><td>${esc(r.name)}</td><td>${N(r.n)}</td><td>${r.prev != null ? (r.prev ? chg(r.n, r.prev, false) : '<span class="muted small">new</span>') : ''}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted">No views in this period.</p>'}
-    ${w.partial ? '<p class="small muted" style="margin-top:8px">This period is not over yet, so the change against the full period before will look low.</p>' : ''}
    </section>
    <section class="card"><h2>Compared against</h2><p class="sub">Brands your scooters were compared with on our comparison pages.</p>
     ${rv.length ? `<div class="tw"><table><thead><tr><th scope="col">Brand</th><th scope="col">Comparison views</th><th scope="col">Of all</th></tr></thead><tbody>${rv.map(r => `<tr><td>${esc(r.name)}</td><td>${N(r.n)}</td><td>${P(r.n / rvTot)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted">No comparisons in this period.</p>'}
@@ -496,15 +612,14 @@ function render() {
     return { name: A.brands[i].name, me: i === me, vals: [share(x.views, a.M.views), s, L ? share(x.picks, a.M.picks) : 0],
       tipRows: [['Interest', `${P(share(x.views, a.M.views))} (${N(x.views)} views)`], ['Sales', s == null ? 'n/a' : `${P(s)} (${N(sal.units[bid])})`], ['Leads', L ? `${P(share(x.picks, a.M.picks))} (${N(x.picks)})` : 'n/a']] };
   }));
-  const rev = W.slice().reverse(), per = rev.map(x => agg(x, st.city));
+  const rev = TB.list, per = rev.map(x => agg(x, st.city));
   lines($('#trend'), rev.map(x => x.short), [
     { name: 'Share of interest', c: 1, vals: per.map(q => q.M.views ? q.B[me].views / q.M.views : null) },
     { name: 'Share of leads', c: 3, vals: per.map(q => L && q.M.picks ? q.B[me].picks / q.M.picks : null) }
   ], rev.map(x => x.label));
 
   // controls
-  app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { st.mode = b.dataset.mode; st.win = 0; render(); }));
-  $('#win').addEventListener('change', e => { st.win = +e.target.value; render(); });
+  $('#dpBtn').addEventListener('click', () => { if ($('#dpPop').hidden) openPicker(); else $('#dpPop').hidden = true; });
   $('#city').addEventListener('change', e => { st.city = e.target.value; render(); });
   const bs = $('#brand'); if (bs) bs.addEventListener('change', e => { st.brand = +e.target.value; render(); });
   const mc = $('#moreCities'); if (mc) mc.addEventListener('click', () => { st.showAllCities = !st.showAllCities; render(); });
@@ -514,7 +629,7 @@ function render() {
   }));
 }
 const FORM_NAMES = { quiz: 'match quiz', home: 'homepage', city: 'city pages', scooter: 'scooter pages', guide: 'guides', best: 'best-of pages', onroad: 'on-road price button', brand: 'brand pages', listings: 'all scooters page' };
-let rt; window.addEventListener('resize', () => { if (!A) return; clearTimeout(rt); rt = setTimeout(render, 200); });
+let rt, lastW = window.innerWidth; window.addEventListener('resize', () => { if (!A || window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(rt); rt = setTimeout(render, 200); });
 
 /* ---------- boot ---------- */
 (async () => {
