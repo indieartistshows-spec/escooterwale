@@ -1,10 +1,15 @@
 {
- "ranAt": "2026-11-02T10:55:52.380Z",
+ "ranAt": "2026-12-04T11:46:10.601Z",
  "keyEvents": {
   "quiz_start": "already a key event",
   "quiz_complete": "already a key event",
   "lead_submitted": "already a key event",
-  "brand_click": "already a key event"
+  "brand_click": "already a key event",
+  "banner1_click": "marked as key event",
+  "banner2_click": "marked as key event",
+  "banner3_click": "marked as key event",
+  "banner4_click": "marked as key event",
+  "banner5_click": "marked as key event"
  },
  "dimensions": {
   "brand": "already registered",
@@ -28,6 +33,7 @@
   "priority": "already registered",
   "licence": "already registered",
   "stage": "already registered",
+  "banner_position": "registered as Banner slot",
   "icon_name": "already registered"
  },
  "errors": [],
