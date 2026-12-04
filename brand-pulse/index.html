@@ -247,6 +247,38 @@ tr.me td{font-weight:500}
 .login .noacc{font-size:13px;color:var(--ink-3);border-top:1px solid var(--line-2);margin-top:8px;padding-top:16px}
 .login .noacc a{color:var(--g-dim);font-weight:500;text-decoration:underline}
 .top .tag{letter-spacing:.06em;font-size:15px;font-weight:500}
+
+/* phones: nothing wider than the screen, slightly smaller type */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.grid2>*,.tiles>*,.ctl,.card{min-width:0}
+.hd,.sub,.say,.note,.noacc{overflow-wrap:anywhere}
+@media (max-width:860px){.grid2,.tiles{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:640px){
+ body{font-size:13px}
+ .top-in{padding:8px 16px;gap:8px 10px}
+ .logo{font-size:16px}.logo img{width:24px;height:24px}
+ .top .sep{height:20px}.top .tag{font-size:13px}
+ .top .who{font-size:12px;gap:8px}.top .who button{padding:4px 10px;font-size:12px}
+ main{padding:14px 14px 40px}
+ .hero{margin:4px 0 14px}
+ .ht{font-size:22px}.hd{font-size:13px}
+ .login{margin:24px auto;padding:20px}
+ .login .ht.bp{font-size:20px;white-space:normal}
+ .login .hd,.login .hl{font-size:13px}
+ .card{padding:14px;border-radius:8px}
+ .card.empty{padding:12px 14px}
+ h1{font-size:17px}h2{font-size:15px}.sub{font-size:12px}
+ .tile{padding:12px}.tile .v{font-size:24px}.tile .d,.tile .k{font-size:11.5px}
+ .say{font-size:13px}
+ .dp-btn,.ctl select{height:34px;font-size:12.5px}
+ .dp-btn .t b{font-size:10.5px}.dp-btn .t span{font-size:12.5px}
+ table{font-size:12px}th,td{padding:8px 10px}th{font-size:11px}
+ .need button{font-size:12px;padding:4px 10px}
+ .asof{font-size:11.5px}
+}
+@media (max-width:360px){.top .tag{letter-spacing:.03em}.ht{font-size:20px}.login .ht.bp{font-size:18px}}
 </style>
 </head>
 <body>
