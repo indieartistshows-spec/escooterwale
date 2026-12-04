@@ -415,36 +415,6 @@ function showTip(html, ev, box) {
 }
 const hideTip = () => { tip.style.display = 'none'; };
 
-// grouped horizontal bars: three thin bars per brand, values written at the bar ends
-function triBars(el, rows) {
-  const W = Math.max(320, el.clientWidth || 700), lab = W < 520 ? 96 : 140, padR = 52, rowH = 46, bh = 9, gap = 2;
-  const max = Math.max(0.0001, ...rows.flatMap(r => r.vals.filter(v => v != null)));
-  const x = v => (v / max) * (W - lab - padR);
-  const H = rows.length * rowH + 4;
-  const ticks = [0, 0.25, 0.5, 0.75, 1].map(t => t * max);
-  let s = `<svg viewBox="0 0 ${W} ${H + 18}" role="img" aria-label="Share of interest, sales and leads by brand">`;
-  for (const t of ticks) s += `<line x1="${lab + x(t)}" x2="${lab + x(t)}" y1="0" y2="${H}" stroke="var(--grid)" stroke-width="1"/><text x="${lab + x(t)}" y="${H + 14}" text-anchor="middle">${(t * 100).toFixed(t * 100 < 10 && t > 0 ? 1 : 0)}%</text>`;
-  rows.forEach((r, i) => {
-    const y0 = i * rowH + 4;
-    s += `<g class="row${r.me ? ' me' : ''}" data-i="${i}"><rect class="hit" x="0" y="${y0 - 3}" width="${W}" height="${rowH - 2}" rx="6" fill="transparent"/>`;
-    s += `<text class="lab" x="0" y="${y0 + 20}">${esc(r.name.length > 18 && lab < 120 ? r.name.slice(0, 16) + '…' : r.name)}</text>`;
-    r.vals.forEach((v, j) => {
-      const y = y0 + 3 + j * (bh + gap + 2), col = `var(--s${j + 1})`;
-      if (v == null) { s += `<text class="val" x="${lab}" y="${y + bh - 1}">not in VAHAN list</text>`; return; }
-      const w = Math.max(v > 0 ? 3 : 0, x(v));
-      s += `<path d="M${lab},${y} h${Math.max(0, w - 4)} a4,4 0 0 1 4,4 v${bh - 8 > 0 ? bh - 8 : 1} a4,4 0 0 1 -4,4 h${-Math.max(0, w - 4)} z" fill="${col}"/>`;
-      s += `<text class="val" x="${lab + w + 6}" y="${y + bh - 1}">${P(v)}</text>`;
-    });
-    s += `</g>`;
-  });
-  el.innerHTML = s + '</svg>';
-  el.querySelectorAll('.row').forEach(g => {
-    const r = rows[+g.dataset.i];
-    g.addEventListener('mousemove', ev => showTip(`<b>${esc(r.name)}</b>${r.tipRows.map((t, j) => `<div><span><i style="background:var(--s${j + 1})"></i>${esc(t[0])}</span><strong>${esc(t[1])}</strong></div>`).join('')}`, ev, el));
-    g.addEventListener('mouseleave', hideTip);
-  });
-}
-
 // lines over the windows, oldest to newest, one y axis in %
 function lines(el, labels, series, tips) {
   const W = Math.max(320, el.clientWidth || 700), H = 220, l = 44, r = 14, t = 10, b = 28;
@@ -510,8 +480,6 @@ function render() {
   if (errs.length) h += `<div class="note" style="margin:-8px 0 18px">${errs.some(e => /^leads/.test(e)) ? 'Lead counts could not be read just now, so leads show as zero. Try again in a few minutes.' : 'Some data could not be loaded just now. Try again in a few minutes.'}</div>`;
 
   // 1. Interest vs sales vs leads
-  const top = a.B.map((x, i) => ({ i, v: x.views })).filter(x => x.v > 0 || x.i === me).sort((x, y) => y.v - x.v);
-  const shown = top.slice(0, 10); if (!shown.some(x => x.i === me) && me >= 0) shown.push({ i: me });
   const sayParts = [`${esc(meB.name)} got <strong>${P(sh.i)}</strong> of scooter views on EScooterwale ${where}`];
   if (sh.s != null) sayParts.push(`<strong>${P(sh.s)}</strong> of electric two-wheeler registrations in ${esc(sal.m.label)} (all India)`);
   sayParts.push(`and <strong>${P(sh.l)}</strong> of the brand picks in our leads`);
@@ -525,9 +493,8 @@ function render() {
    <p class="say">${sayParts.join(', ')}.</p>
    ${a.M.leads && a.M.leads < 20 ? `<div class="note">Only ${N(a.M.leads)} leads in these dates${st.city ? ' and city' : ''}, so the leads share can swing a lot.</div>` : ''}
    ${st.city ? `<div class="note">Sales are VAHAN figures for all India; VAHAN does not publish them by city.</div>` : ''}
-   <div class="legend"><span><i style="background:var(--s1)"></i>Share of interest</span><span><i style="background:var(--s2)"></i>Share of sales (VAHAN${sal ? ', ' + esc(sal.m.label) : ''})</span><span><i style="background:var(--s3)"></i>Share of leads</span></div>
-   <div class="chart" id="triChart"></div>
-   <p class="small muted" style="margin-top:8px">Top 10 brands by scooter views${shown.length > 10 ? ', plus yours' : ''}. ${pw ? `Changes are against ${esc(pw.label)}, in percentage points.` : 'Turn on the comparison in the date picker to see changes.'}</p>
+
+   <p class="small muted" style="margin-top:8px">${pw ? `Changes are against ${esc(pw.label)}, in percentage points.` : 'Turn on the comparison in the date picker to see changes.'}</p>
   </section>`;
 
   // 2. Trend
@@ -598,23 +565,11 @@ function render() {
      <p class="small muted" style="margin-top:10px">Your brand and model pages: ${N(mine.pi)} impressions and ${N(mine.pc)} clicks from all searches. Google hides rare searches, so brand searches add up to less than the total.</p>`}
    </section></div>`;
 
-  h += `<section class="card" style="margin-top:22px"><h2>How these numbers are made</h2><ul class="defs">
-   <li>Scooter views: visits to a scooter's page on EScooterwale, from Google Analytics. Bot traffic is blocked before it reaches the site.</li>
-   <li>Shortlisted in quiz: times a buyer swiped right on one of your scooters in the scooter match quiz.</li>
-   <li>Clicks to brand site, test ride and dealer clicks, on-road price requests: taps on those buttons for your brand.</li>
-   <li>Leads: buyers who gave us their name and number for a price. A lead picks a brand when that brand's scooter is in their shortlist or they asked from that brand's page. One lead can pick more than one brand. No personal details are shown here or sent to this page.</li>
-   <li>Sales: VAHAN registrations for the month, all India (Telangana registers outside VAHAN and is not included).</li>
-   <li>Every figure runs up to yesterday (${ddy(A.to)}); today is never included. Google Analytics can still add a few late hits to the last day or two, and every update re-reads the whole period.</li>
-  </ul></section>`;
+
 
   app.innerHTML = h;
 
   // charts after layout
-  triBars($('#triChart'), shown.map(({ i }) => {
-    const x = a.B[i], bid = A.brands[i].id, s = sal && sal.units[bid] != null ? sal.units[bid] / sal.total : null;
-    return { name: A.brands[i].name, me: i === me, vals: [share(x.views, a.M.views), s, L ? share(x.picks, a.M.picks) : 0],
-      tipRows: [['Interest', `${P(share(x.views, a.M.views))} (${N(x.views)} views)`], ['Sales', s == null ? 'n/a' : `${P(s)} (${N(sal.units[bid])})`], ['Leads', L ? `${P(share(x.picks, a.M.picks))} (${N(x.picks)})` : 'n/a']] };
-  }));
   const rev = TB.list, per = rev.map(x => agg(x, st.city));
   lines($('#trend'), rev.map(x => x.short), [
     { name: 'Share of interest', c: 1, vals: per.map(q => q.M.views ? q.B[me].views / q.M.views : null) },
