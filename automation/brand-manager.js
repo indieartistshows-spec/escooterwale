@@ -175,4 +175,17 @@ function sales() {
   const sum = a => a.reduce((x, r) => x + r[r.length - 1], 0);
   console.log(`Brand manager data ${FROM} to ${TO}: ${sum(out.ga.views)} scooter views, ${cities.length} cities, search ${out.gsc.connected ? 'connected (' + out.gsc.site + ', to ' + out.gsc.to + ')' : 'not connected'}. Sealed for ${ACC.map(a => a.id).join(', ')}.`);
   if (notes.length) console.log('::warning title=Brand manager::' + notes.join(' | '));
+  // a short note for the daily GitHub notification (public repo: no brand figures, no logins)
+  const fmt = s => { if (!s) return 'not available'; const [y, m, d] = s.split('-').map(Number); return `${d} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m - 1]} ${y}`; };
+  fs.mkdirSync('automation/out', { recursive: true });
+  fs.writeFileSync('automation/out/brand-pulse-note.md', [
+    `Brand Pulse updated. Data now runs to **${fmt(TO)}** (yesterday).`, '',
+    `- Google Analytics: read, ${fmt(FROM)} to ${fmt(TO)}`,
+    `- Search Console: ${out.gsc.connected ? 'read, up to ' + fmt(out.gsc.to) + ' (Google runs 2 to 3 days behind)' : 'not read: ' + (out.gsc.note || 'not connected')}`,
+    `- VAHAN: latest month ${out.sales[0] ? out.sales[0].label : 'none'}`,
+    `- Sign-ins with access: ${ACC.length}`,
+    `- Lead counts are read live from the Leads Sheet when the page opens.`,
+    notes.length ? `\nWarnings: ${notes.join('; ')}` : '', '',
+    'https://www.escooterwale.in/brand-pulse'
+  ].join('\n') + '\n');
 })().catch(e => { console.error(e.message); process.exit(1); });
