@@ -242,12 +242,17 @@ tr.me td{font-weight:500}
 .login .hl{font-size:14px;font-weight:500;color:var(--ink);margin:16px 0 4px}
 @media (max-width:640px){.ht{font-size:26px}.login .ht{font-size:24px}.hd{font-size:14px}}
 .top .who[hidden]{display:none}
+.login .ht.bp{color:var(--g);font-weight:600;font-size:24px;white-space:nowrap}
+.login .hd+.hd{margin-top:6px}
+.login .noacc{font-size:13px;color:var(--ink-3);border-top:1px solid var(--line-2);margin-top:8px;padding-top:16px}
+.login .noacc a{color:var(--g-dim);font-weight:500;text-decoration:underline}
+.top .tag{letter-spacing:.06em;font-size:15px;font-weight:500}
 </style>
 </head>
 <body>
 <header class="top"><div class="top-in">
  <div class="logo"><img src="/images/escooterwale_logo-72.webp" alt="" width="30" height="30"><span>EScooter<span class="a">wale</span></span></div>
- <span class="sep" aria-hidden="true"></span><span class="tag">Brand Pulse</span>
+ <span class="sep" aria-hidden="true"></span><span class="tag">BRAND PULSE</span>
  <div class="who" id="who" hidden><span id="whoName"></span><button type="button" id="signOut">Sign out</button></div>
 </div></header>
 <main id="app"><div class="loading">Loading…</div></main>
@@ -311,16 +316,18 @@ function loginView(msg) {
   go('/brand-pulse-signin');
   $('#who').hidden = true;
   app.innerHTML = `<div class="card login">
-   <h1 class="ht">${HERO_T}</h1>
-   <p class="hd">${HERO_D}</p>
-   <p class="hl">Log in to explore Brand Metrics.</p>
+   <h1 class="ht bp">EScooterwale BRAND PULSE</h1>
+   <p class="hd">See how your brand ranks in terms of interest across cities, models and other brands.</p>
+   <p class="hd">This analytics tool can be viewed on an invite-only basis for your email id.</p>
+   <p class="hl">Log in to explore Brand Pulse.</p>
    <form id="lf" autocomplete="on">
     <label for="lu">Login</label><input type="text" id="lu" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
     <label for="lp">Password</label><input type="password" id="lp" name="password" autocomplete="current-password" required>
     <label class="keep"><input type="checkbox" id="lk" checked> Keep me signed in on this device for 30 days</label>
     <button class="btn" id="lb" type="submit">Sign in</button>
     <p class="err" id="le" role="alert">${esc(msg || '')}</p>
-   </form></div>`;
+   </form>
+   <p class="noacc">If you don't have access, email us at <a href="mailto:contact@escooterwale.in">contact@escooterwale.in</a> and we will share the access details.</p></div>`;
   $('#lf').addEventListener('submit', async e => {
     e.preventDefault();
     const id = $('#lu').value.trim().toLowerCase(), pw = $('#lp').value, b = $('#lb'), er = $('#le');
