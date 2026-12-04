@@ -19,7 +19,7 @@ const { seal, yesterdayIST, firstDay } = require('./lib/bm-crypto');
 const S = JSON.parse(fs.readFileSync('data/scooters.json', 'utf8'));
 const B = JSON.parse(fs.readFileSync('data/brands.json', 'utf8'));
 const CITIES = JSON.parse(fs.readFileSync('data/cities.json', 'utf8'));
-const ACC = JSON.parse(fs.readFileSync('data/brand-manager/accounts.json', 'utf8')).accounts;
+const ACC = JSON.parse(fs.readFileSync('data/brand-manager/accounts.json', 'utf8')).accounts.filter(a => a.status !== 'paused');
 const OUT = 'data/brand-manager/analytics.enc.json', HIST = 'data/brand-manager/sales-history.json';
 
 const TO = yesterdayIST(), FROM = firstDay(TO);

@@ -10,7 +10,7 @@ changed=$(git diff --name-only "$prev" HEAD) || exit 1
 [ -n "$changed" ] || exit 1
 while IFS= read -r f; do
   case "$f" in
-    data/compare-pairs.json|data/pincodes.json|data/service-centres.json|data/brand-manager/accounts.json) exit 1 ;;
+    data/compare-pairs.json|data/pincodes.json|data/service-centres.json) exit 1 ;;
     data/*|i18n/*) ;;
     *) exit 1 ;;
   esac

@@ -20,7 +20,7 @@ const MAX = Number(opt('--max') || 15);
 const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
 
 // ---------- every page file -> its address ----------
-const SKIP_DIRS = new Set(['node_modules', '.git', 'automation', 'tools', 'reports', 'i18n', 'api', 'shots', 'prev-site', 'brand-pulse']);
+const SKIP_DIRS = new Set(['node_modules', '.git', 'automation', 'tools', 'reports', 'i18n', 'api', 'shots', 'prev-site', 'brand-pulse', 'brand-pulse-backend']);
 const pages = new Map(); // url path -> file
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

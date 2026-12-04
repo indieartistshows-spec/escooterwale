@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Brand Pulse Backend | EScooterwale</title>
+<!-- Brand Pulse backend (/brand-pulse-backend): who can sign in to Brand Pulse. Not linked anywhere, noindex.
+     Talks to /api/brand-pulse-admin. New users' keys are made here in the browser, so passwords never leave this page. -->
+<style>
+@font-face{font-family:'Open Sans';font-style:normal;font-weight:300 800;font-display:swap;src:url(/fonts/open-sans.woff2) format('woff2')}
+:root{--g:#16a663;--g-dim:#0e7a49;--g-tint:#edfbf4;--ink:#0d1117;--ink-2:#24292f;--ink-3:#5f6368;--ink-4:#80868b;--line:#dadce0;--line-2:#ebebeb;--bg:#f8f9fa;--card:#fff;--hover:#f1f3f4;--bad:#c62828;--warn-bg:#fff8e6;--warn-ink:#8a5a00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#eef1f4;--ink-2:#d6dbe0;--ink-3:#9aa0a6;--ink-4:#80868b;--line:#3c4043;--line-2:#2d2f31;--bg:#1f1f1f;--card:#28292a;--hover:#303134;--g-tint:#10291d;--bad:#ff7b72;--warn-bg:#2b2310;--warn-ink:#f2c46d;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#eef1f4;--ink-2:#d6dbe0;--ink-3:#9aa0a6;--ink-4:#80868b;--line:#3c4043;--line-2:#2d2f31;--bg:#1f1f1f;--card:#28292a;--hover:#303134;--g-tint:#10291d;--bad:#ff7b72;--warn-bg:#2b2310;--warn-ink:#f2c46d;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{font-family:'Open Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top-in{padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:18px}
+.logo img{width:28px;height:28px}.logo .a{color:var(--g)}
+.sep{width:1px;height:24px;background:var(--line)}
+.tag{font-size:15px;font-weight:500;letter-spacing:.06em;color:var(--ink-3)}
+.who{margin-left:auto}
+.who[hidden]{display:none}
+.b2{border:1px solid var(--line);background:var(--card);border-radius:4px;padding:6px 14px;font-size:13px;cursor:pointer;font-weight:500;white-space:nowrap}
+.b2:hover{background:var(--hover)}
+a.b2{text-decoration:none;color:var(--ink-2);display:inline-flex;align-items:center}
+.b2:disabled{opacity:.5;cursor:default}
+.b1{border:1px solid var(--g);background:var(--g);color:#fff;border-radius:4px;padding:8px 18px;font-size:14px;cursor:pointer;font-weight:500}
+.b1:disabled{opacity:.6;cursor:wait}
+main{max-width:1180px;margin:0 auto;padding:20px 24px 56px}
+.hero{margin:8px 0 20px}
+h1{font-size:28px;font-weight:500;line-height:1.2;margin-bottom:6px}
+.hd{color:var(--ink-3);font-size:14px;max-width:720px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin-bottom:16px;min-width:0}
+h2{font-size:16px;font-weight:500;margin-bottom:4px}
+.sub{font-size:13px;color:var(--ink-3);margin-bottom:16px}
+.login{max-width:400px;margin:56px auto}
+label{display:block;font-size:13px;font-weight:500;margin:14px 0 6px}
+input[type=text],input[type=email],input[type=password],select{width:100%;height:38px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--card);font-size:14px}
+select{padding-right:30px;-webkit-appearance:none;appearance:none;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Cpath d='M1 3l4 4 4-4' fill='none' stroke='%235f6368' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;cursor:pointer}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--g);outline-offset:1px}
+.err{color:var(--bad);font-size:13px;margin-top:10px;min-height:1.2em}
+.form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,1.6fr) auto;gap:12px;align-items:end}
+.form label{margin:0 0 6px}
+.pw{display:flex;gap:6px}
+.pw input{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.pw .b2{height:38px}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:4px;padding:10px 12px;font-size:13px;margin-bottom:16px}
+.note code{font-size:12px;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:3px}
+.invite{border:1px solid var(--g);background:var(--g-tint);border-radius:8px;padding:16px;margin-top:16px}
+.invite pre{white-space:pre-wrap;font:inherit;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
+.invite .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.state{font-size:13px;color:var(--ink-3);display:flex;align-items:center;gap:8px;margin-top:4px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ink-4);flex:0 0 auto}
+.dot.live{background:var(--g)}.dot.busy{background:#f2a600;animation:pulse 1.2s infinite}.dot.bad{background:var(--bad)}
+@keyframes pulse{50%{opacity:.35}}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line-2);text-align:left;white-space:nowrap;vertical-align:middle}
+th{font-size:12px;font-weight:500;color:var(--ink-3)}
+td select{height:32px;font-size:13px;min-width:150px}
+.pill{display:inline-block;font-size:12px;font-weight:500;border-radius:999px;padding:2px 10px}
+.pill.on{background:var(--g-tint);color:var(--g-dim)}.pill.off{background:var(--hover);color:var(--ink-3)}
+tr.paused td{color:var(--ink-4)}
+.acts{display:flex;gap:6px}
+.muted{color:var(--ink-3)}.small{font-size:12px}
+.loading{text-align:center;padding:80px 16px;color:var(--ink-3)}
+@media (max-width:900px){.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.form .full{grid-column:1/-1}}
+@media (max-width:640px){.top-in{padding:8px 16px}.logo{font-size:16px}.logo img{width:24px;height:24px}.tag{font-size:13px}main{padding:14px 14px 40px}h1{font-size:22px}.hd{font-size:13px}.card{padding:14px}.form{grid-template-columns:minmax(0,1fr)}.login{margin:24px auto}th,td{padding:8px 10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+ <div class="logo"><img src="/images/escooterwale_logo-72.webp" alt="" width="28" height="28"><span>EScooter<span class="a">wale</span></span></div>
+ <span class="sep" aria-hidden="true"></span><span class="tag">BRAND PULSE BACKEND</span>
+ <div class="who" id="who" hidden><button type="button" class="b2" id="out">Sign out</button></div>
+</div></header>
+<main id="app"><div class="loading">Loading…</div></main>
+<script>
+(() => {
+'use strict';
+const $ = s => document.querySelector(s), app = $('#app');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const API = '/api/brand-pulse-admin', SIGNIN = 'https://www.escooterwale.in/brand-pulse-signin';
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day = s => { if (!s) return ''; const [y, m, d] = s.split('-').map(Number); return `${d} ${MON[m - 1]} ${y}`; };
+let TOKEN = null, DATA = null, last = null, poll = null;
+try { const t = sessionStorage.getItem('bp-admin'); if (t && +t.split('.')[0] > Date.now()) TOKEN = t; } catch (e) { /* private mode */ }
+
+/* ---------- a user's key, made here: same format as automation/lib/bm-crypto.js makeAccount ---------- */
+const C = crypto.subtle, enc = new TextEncoder();
+const b64 = buf => { let s = ''; new Uint8Array(buf).forEach(x => s += String.fromCharCode(x)); return btoa(s); };
+async function makeRecord(id, brandId, role, password) {
+  const kp = await C.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const der = await C.exportKey('pkcs8', kp.privateKey), jwk = await C.exportKey('jwk', kp.publicKey);
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const base = await C.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveKey']);
+  const key = await C.deriveKey({ name: 'PBKDF2', salt, iterations: 310000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+  const ct = await C.encrypt({ name: 'AES-GCM', iv }, key, der);
+  return { id, brandId, role, pub: { kty: 'EC', crv: 'P-256', x: jwk.x, y: jwk.y }, salt: b64(salt), iter: 310000, iv: b64(iv), priv: b64(ct) };
+}
+const AL = 'abcdefghjkmnpqrstuvwxyz23456789';
+const newPassword = () => Array.from({ length: 3 }, () => Array.from({ length: 4 }, () => AL[crypto.getRandomValues(new Uint32Array(1))[0] % AL.length]).join('')).join('-');
+
+async function call(method, body) {
+  const r = await fetch(API, { method, headers: { 'content-type': 'application/json', ...(TOKEN ? { authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined, cache: 'no-store' });
+  let j = {}; try { j = await r.json(); } catch (e) { /* empty */ }
+  if (r.status === 401 && j.error === 'signin') { signOut(); throw new Error('Please sign in again.'); }
+  if (!r.ok || !j.ok) { const e = new Error(j.error === 'setup' ? 'setup' : (j.error || 'Something went wrong (' + r.status + ').')); e.setup = j.setup; throw e; }
+  return j;
+}
+function signOut() { TOKEN = null; try { sessionStorage.removeItem('bp-admin'); } catch (e) { /* ok */ } clearInterval(poll); loginView(); }
+$('#out').addEventListener('click', signOut);
+
+function setupView(s) {
+  $('#who').hidden = true;
+  app.innerHTML = `<div class="card login"><h1>Brand Pulse backend</h1><p class="hd">One step is left before this works. In Vercel, open the escooterwale project, then Settings, then Environment Variables, and add:</p>
+   <ul class="hd" style="margin:12px 0 0 18px">
+    <li style="margin-bottom:8px"><b>BP_ADMIN_PASSWORD</b>: the password you want for this backend (12 characters or more).${s && s.adminPassword ? ' Done.' : ''}</li>
+    <li><b>BP_GITHUB_TOKEN</b>: a GitHub fine-grained token for the escooterwale repository only, with Contents: read and write, and Actions: read and write.${s && s.githubToken ? ' Done.' : ''}</li>
+   </ul><p class="hd" style="margin-top:12px">Then redeploy, and open this page again.</p></div>`;
+}
+function loginView(msg) {
+  $('#who').hidden = true;
+  app.innerHTML = `<div class="card login"><h1>Brand Pulse backend</h1><p class="hd">Give and remove access to Brand Pulse.</p>
+   <form id="lf"><label for="lp">Backend password</label><input type="password" id="lp" autocomplete="current-password" required>
+   <button class="b1" style="width:100%;margin-top:16px" id="lb">Sign in</button><p class="err" id="le" role="alert">${esc(msg || '')}</p></form></div>`;
+  $('#lf').addEventListener('submit', async e => {
+    e.preventDefault(); const b = $('#lb'); b.disabled = true; $('#le').textContent = '';
+    try { const j = await call('POST', { action: 'login', password: $('#lp').value }); TOKEN = j.token; try { sessionStorage.setItem('bp-admin', TOKEN); } catch (x) { /* ok */ } await load(); }
+    catch (x) { if (x.message === 'setup') return setupView(x.setup); $('#le').textContent = x.message; b.disabled = false; }
+  });
+  setTimeout(() => { const p = $('#lp'); if (p) p.focus(); }, 0);
+}
+
+async function load() {
+  try { DATA = await call('GET'); } catch (e) { if (e.message === 'setup') return setupView(e.setup); return loginView(e.message); }
+  $('#who').hidden = false; render();
+}
+
+function stateHTML() {
+  const u = DATA.lastUpdate;
+  if (last && last.waiting) return `<span class="dot busy"></span>Turning on the change for Brand Pulse. This takes about 2 minutes.`;
+  if (last && last.failed) return `<span class="dot bad"></span>The update did not finish. The change is saved; it will go live with the next daily update, or try again.`;
+  if (last && last.done) return `<span class="dot live"></span>Done. The change is live on Brand Pulse.`;
+  if (!u) return '';
+  return `<span class="dot ${u.status !== 'completed' ? 'busy' : u.conclusion === 'success' ? 'live' : 'bad'}"></span>Last data update: ${u.status !== 'completed' ? 'running now' : u.conclusion === 'success' ? 'finished' : 'failed'}, ${new Date(u.started).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}`;
+}
+
+function render(invite) {
+  const B = DATA.brands.slice().sort((a, b) => a.name.localeCompare(b.name));
+  const users = DATA.users.slice().sort((a, b) => (a.status === b.status ? 0 : a.status === 'active' ? -1 : 1) || a.brand.localeCompare(b.brand) || a.id.localeCompare(b.id));
+  const opts = sel => B.map(b => `<option value="${esc(b.id)}"${b.id === sel ? ' selected' : ''}>${esc(b.name)}</option>`).join('');
+  app.innerHTML = `<div class="hero"><h1>Brand Pulse backend</h1><p class="hd">Give a brand manager access, send them their sign-in, and pause or restore access at any time. Changes go live on Brand Pulse in about 2 minutes.</p></div>
+   ${DATA.canSave ? '' : '<div class="note">Saving is not connected yet: add <code>BP_GITHUB_TOKEN</code> in Vercel (a GitHub fine-grained token for this repository, Contents and Actions: read and write), then redeploy. You can see users but not change them.</div>'}
+   <section class="card"><h2>Give access</h2><p class="sub">Passwords are made in this browser and never stored. Share them with the user directly.</p>
+    <form id="af" class="form">
+     <div class="full"><label for="fe">Email id</label><input type="email" id="fe" placeholder="name@brand.com" autocomplete="off" required></div>
+     <div><label for="fb">Brand</label><select id="fb" required><option value="" disabled selected>Select brand</option>${opts('')}</select></div>
+     <div><label for="fr">Access</label><select id="fr"><option value="brand">Brand manager</option><option value="admin">EScooterwale team</option></select></div>
+     <div class="full"><label for="fp">Password</label><div class="pw"><input type="text" id="fp" value="${newPassword()}" autocomplete="off" spellcheck="false" minlength="8" required><button type="button" class="b2" id="fg" title="New password">New</button></div></div>
+     <div class="full"><button class="b1" id="fs"${DATA.canSave ? '' : ' disabled'}>Give access</button></div>
+    </form>
+    <p class="err" id="fx" role="alert"></p>
+    <div class="state" id="st">${stateHTML()}</div>
+    ${invite ? `<div class="invite"><b>${esc(invite.title)}</b><pre id="iv">${esc(invite.text)}</pre><div class="row"><button type="button" class="b1" id="ic">Copy message</button><a class="b2" href="mailto:${esc(invite.email)}?subject=${encodeURIComponent('Your EScooterwale Brand Pulse access')}&body=${encodeURIComponent(invite.text)}">Open in email</a><span class="small muted">The password is shown only now.</span></div></div>` : ''}
+   </section>
+   <section class="card"><h2>Users</h2><p class="sub">${users.filter(u => u.status === 'active').length} with access, ${users.filter(u => u.status !== 'active').length} paused. Paused users cannot sign in; their details are kept.</p>
+    <div class="tw"><table><thead><tr><th>Login</th><th>Brand</th><th>Access</th><th>Status</th><th>Added</th><th>Password set</th><th></th></tr></thead><tbody>
+    ${users.map(u => `<tr class="${u.status === 'paused' ? 'paused' : ''}" data-id="${esc(u.id)}"><td><b>${esc(u.id)}</b></td>
+      <td>${u.role === 'admin' ? '<span class="muted">All brands</span>' : `<select data-brand aria-label="Brand for ${esc(u.id)}"${DATA.canSave ? '' : ' disabled'}>${opts(u.brandId)}</select>`}</td>
+      <td>${u.role === 'admin' ? 'EScooterwale team' : 'Brand manager'}</td>
+      <td><span class="pill ${u.status === 'active' ? 'on' : 'off'}">${u.status === 'active' ? 'Active' : 'Paused' + (u.paused ? ' ' + day(u.paused) : '')}</span></td>
+      <td>${day(u.added)}</td><td>${day(u.passwordSet)}</td>
+      <td><div class="acts"><button type="button" class="b2" data-act="reset"${DATA.canSave ? '' : ' disabled'}>New password</button><button type="button" class="b2" data-act="${u.status === 'active' ? 'pause' : 'resume'}"${DATA.canSave ? '' : ' disabled'}>${u.status === 'active' ? 'Pause' : 'Restore'}</button></div></td></tr>`).join('')}
+    </tbody></table></div></section>`;
+
+  $('#fg').onclick = () => { $('#fp').value = newPassword(); };
+  $('#af').onsubmit = async e => {
+    e.preventDefault();
+    const id = $('#fe').value.trim().toLowerCase(), brandId = $('#fb').value, role = $('#fr').value, pw = $('#fp').value.trim(), btn = $('#fs');
+    $('#fx').textContent = '';
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(id)) return $('#fx').textContent = 'Enter a valid email id.';
+    if (!brandId) return $('#fx').textContent = 'Select a brand.';
+    if (pw.length < 8) return $('#fx').textContent = 'Use a password of 8 characters or more.';
+    btn.disabled = true; btn.textContent = 'Saving…';
+    try {
+      const j = await call('POST', { action: 'add', record: await makeRecord(id, brandId, role, pw) });
+      afterChange(j, { title: `Access given to ${id}`, email: id, text: inviteText(id, pw, brandId, role) });
+    } catch (x) { $('#fx').textContent = x.message; btn.disabled = false; btn.textContent = 'Give access'; }
+  };
+  app.querySelectorAll('[data-act]').forEach(b => b.onclick = async () => {
+    const tr = b.closest('tr'), id = tr.dataset.id, u = DATA.users.find(x => x.id === id), act = b.dataset.act;
+    if (act === 'pause' && !confirm(`Pause access for ${id}? They will not be able to sign in until you restore it.`)) return;
+    if (act === 'reset' && !confirm(`Make a new password for ${id}? Their old password stops working.`)) return;
+    b.disabled = true;
+    try {
+      if (act === 'reset') { const pw = newPassword(); const j = await call('POST', { action: 'reset', record: await makeRecord(id, u.brandId, u.role, pw) }); afterChange(j, { title: `New password for ${id}`, email: u.email || '', text: inviteText(id, pw, u.brandId, u.role, true) }); }
+      else afterChange(await call('POST', { action: act, id }));
+    } catch (x) { alert(x.message); b.disabled = false; }
+  });
+  app.querySelectorAll('[data-brand]').forEach(s => s.onchange = async () => {
+    const id = s.closest('tr').dataset.id; s.disabled = true;
+    try { afterChange(await call('POST', { action: 'brand', id, brandId: s.value })); } catch (x) { alert(x.message); s.disabled = false; }
+  });
+  const ic = $('#ic'); if (ic) ic.onclick = async () => { try { await navigator.clipboard.writeText($('#iv').textContent); ic.textContent = 'Copied'; } catch (e) { const r = document.createRange(); r.selectNodeContents($('#iv')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ic.textContent = 'Selected, press copy'; } };
+}
+
+function inviteText(id, pw, brandId, role, reset) {
+  const br = (DATA.brands.find(b => b.id === brandId) || {}).name || '';
+  return `Hello,\n\n${reset ? 'Here is your new password for' : 'You now have access to'} EScooterwale Brand Pulse${role === 'brand' && br ? `, set up for ${br}` : ''}.\n\nSign in: ${SIGNIN}\nLogin: ${id}\nPassword: ${pw}\n\nBrand Pulse shows how buyers on EScooterwale respond to your brand, city by city, next to every other brand.\n\nEScooterwale`;
+}
+
+function afterChange(j, invite) {
+  DATA.users = j.users;
+  last = j.resealed ? { waiting: true, since: Date.parse(j.startedAt) - 15000 } : { failed: true };
+  render(invite);
+  clearInterval(poll);
+  if (!j.resealed) return;
+  const t0 = Date.now();
+  poll = setInterval(async () => {
+    try {
+      const d = await call('GET'); DATA.lastUpdate = d.lastUpdate; const u = d.lastUpdate;
+      if (u && Date.parse(u.started) >= last.since && u.status === 'completed') { last = u.conclusion === 'success' ? { done: true } : { failed: true }; clearInterval(poll); }
+      if (Date.now() - t0 > 8 * 60e3) { last = { failed: true }; clearInterval(poll); }
+      const st = $('#st'); if (st) st.innerHTML = stateHTML();
+    } catch (e) { /* keep trying */ }
+  }, 10000);
+}
+
+TOKEN ? load() : (async () => { try { await call('GET'); } catch (e) { if (e.message === 'setup') return setupView(e.setup); } loginView(); })();
+})();
+</script>
+</body>
+</html>

@@ -6,13 +6,14 @@
                 picked each brand (their shortlist or the brand page they came from). Counts only:
                 no name, number, email or pincode ever leaves this function. Repeat leads (same mobile
                 within 7 days) and test leads are not counted. Days run up to yesterday in India, never today.
-   Env (Vercel): GOOGLE_SA_KEY and LEADS_SHEET_ID, the same ones api/lead.js uses. */
+   Accounts (data/brand-manager/accounts.json) and the analytics file are read live from the repo (automation/lib/bp-repo.js);
+   paused accounts cannot sign in. Env (Vercel): GOOGLE_SA_KEY and LEADS_SHEET_ID, the same ones api/lead.js uses,
+   and BP_GITHUB_TOKEN for fresh reads (without it the public raw files are used, which can lag a few minutes). */
 const crypto = require('crypto');
 const { seal, yesterdayIST, firstDay } = require('../automation/lib/bm-crypto');
-const ACC = require('../data/brand-manager/accounts.json').accounts;
+const repo = require('../automation/lib/bp-repo');
 const S = require('../data/scooters.json'), B = require('../data/brands.json');
 
-const RAW = process.env.BM_DATA_URL || 'https://raw.githubusercontent.com/indieartistshows-spec/escooterwale/main/data/brand-manager/analytics.enc.json';
 const bIdx = Object.fromEntries(B.map((b, i) => [b.id, i]));
 const modelBrand = {}; for (const s of S) { const b = bIdx[s.brandSlug]; if (b == null) continue; modelBrand[s.id.toLowerCase()] = b; modelBrand[(s.fullName || `${s.brand} ${s.name}`).toLowerCase()] = b; }
 const FORMS = ['quiz', 'home', 'city', 'scooter', 'guide', 'best', 'onroad', 'brand', 'listings'];
@@ -60,10 +61,14 @@ module.exports = async (req, res) => {
   if (req.method !== 'GET') return res.status(405).json({ ok: false });
   res.setHeader('x-robots-tag', 'noindex, nofollow');
   const to = yesterdayIST(), from = firstDay(to);
-  if (cache && cache.to === to && cache.exp > Date.now()) { res.setHeader('cache-control', 'private, no-store'); return res.status(200).json(cache.body); }
+  if (cache && cache.to === to && cache.exp > Date.now() && cache.at > Date.now() - 60e3) { res.setHeader('cache-control', 'private, no-store'); return res.status(200).json(cache.body); }
+  // accounts are read live from the repo, so a user added or paused in the backend counts at once
+  let ACC;
+  try { ACC = repo.active(JSON.parse((await repo.getFile('data/brand-manager/accounts.json')).text).accounts); }
+  catch (e) { return res.status(502).json({ ok: false, error: 'accounts: ' + e.message }); }
   const body = { ok: true, accounts: ACC, analytics: null, leads: null, errors: [] };
   await Promise.all([
-    fetch(RAW, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('analytics file ' + r.status); return r.json(); }).then(j => { body.analytics = j; }).catch(e => body.errors.push('analytics: ' + e.message)),
+    repo.getFile('data/brand-manager/analytics.enc.json').then(f => { body.analytics = JSON.parse(f.text); }).catch(e => body.errors.push('analytics: ' + e.message)),
     (async () => {
       if (!process.env.GOOGLE_SA_KEY || !process.env.LEADS_SHEET_ID) throw new Error('not configured');
       const r = await fetch(`https://sheets.googleapis.com/v4/spreadsheets/${sheetId()}/values/${encodeURIComponent('Leads')}!A2:W`, { headers: { authorization: 'Bearer ' + await token() } });
@@ -71,7 +76,7 @@ module.exports = async (req, res) => {
       body.leads = seal(countLeads((await r.json()).values || [], from, to), ACC);
     })().catch(e => body.errors.push('leads: ' + e.message))
   ]);
-  if (!body.errors.length) cache = { to, exp: Date.now() + 15 * 60e3, body };
+  if (!body.errors.length) cache = { to, at: Date.now(), exp: Date.now() + 15 * 60e3, body };
   res.setHeader('cache-control', 'private, no-store');
   return res.status(200).json(body);
 };
