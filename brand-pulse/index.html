@@ -595,7 +595,7 @@ function render() {
   </div>`;
   if (st.city === null || st.brand < 0) {
     const need = [st.city === null ? ['city', 'Select City'] : null, st.brand < 0 ? ['brand', 'Select Brand'] : null].filter(Boolean);
-    const TITLES = ['Interest versus sales versus leads', 'Your share over time', 'All brands', 'Cities', 'Your models', 'Compared against', 'Leads', 'Google search'];
+    const TITLES = ['Interest versus sales versus leads', 'Your share over time', 'All brands', 'Cities', 'Your models', 'Compared against', 'Leads', 'Google Landscape'];
     const card = t => `<section class="card empty"><h2>${t}</h2><div class="need">${need.map(([id, txt]) => `<button type="button" data-need="${id}">${txt}</button>`).join('')}</div></section>`;
     app.innerHTML = hero() + controls + card(TITLES[0]) + card(TITLES[1]) + card(TITLES[2]) + card(TITLES[3]) + `<div class="grid2">${card(TITLES[4])}${card(TITLES[5])}</div><div class="grid2" style="margin-top:16px">${card(TITLES[6])}${card(TITLES[7])}</div>`;
     wire();
@@ -694,10 +694,10 @@ function render() {
     ${L ? `<div class="tiles" style="grid-template-columns:1fr 1fr;margin-top:0"><div class="tile"><div class="k">All leads</div><div class="v">${N(a.M.leads)}</div><div class="d">${p ? chg(a.M.leads, p.M.leads, false) : ''}</div></div><div class="tile"><div class="k">Picked ${esc(meB.name)}</div><div class="v">${N(mine.picks)}</div><div class="d">${a.M.leads ? P(mine.picks / a.M.leads) + ' of all leads' : ''}</div></div></div>
      ${!st.city && Object.keys(a.M.forms).length ? `<p class="small muted" style="margin-top:10px">Where the leads came from: ${Object.entries(a.M.forms).sort((x, y) => y[1] - x[1]).map(([f, n]) => `${esc(FORM_NAMES[f] || f)} ${N(n)}`).join(', ')}.</p>` : ''}` : '<p class="muted">Lead counts are not available right now.</p>'}
    </section>
-   <section class="card"><h2>Google search</h2>
+   <section class="card"><h2>Google Landscape</h2>
     ${st.city ? '<p class="sub">Search Console does not report by city. Choose All India to see search.</p>' : !(A.gsc && A.gsc.connected) ? `<p class="sub">Search data is not connected yet.</p>` : `<p class="sub">Searches on Google that name ${esc(meB.name)} or its models and showed EScooterwale, ${esc(w.label)}. Search data runs about 2 to 3 days behind${A.gsc.to ? ', so it goes up to ' + ddy(A.gsc.to) : ''}.</p>
-     <div class="tiles" style="grid-template-columns:1fr 1fr;margin-top:0"><div class="tile"><div class="k">Impressions</div><div class="v">${N(mine.qi)}</div><div class="d">${a.M.qi ? P(mine.qi / a.M.qi) + ' of brand searches' : ''}</div></div><div class="tile"><div class="k">Clicks</div><div class="v">${N(mine.qc)}</div><div class="d">${mine.qi ? P(mine.qc / mine.qi) + ' click rate' : ''}</div></div></div>
-     <p class="small muted" style="margin-top:10px">Your brand and model pages: ${N(mine.pi)} impressions and ${N(mine.pc)} clicks from all searches. Google hides rare searches, so brand searches add up to less than the total.</p>`}
+     <div class="tiles" style="grid-template-columns:minmax(0,1fr);margin-top:0"><div class="tile"><div class="k">Impressions</div><div class="v">${N(mine.qi)}</div><div class="d">${a.M.qi ? P(mine.qi / a.M.qi) + ' of brand searches' : ''}</div></div></div>
+     <p class="small muted" style="margin-top:10px">Your brand and model pages: ${N(mine.pi)} impressions from all searches. Google hides rare searches, so brand searches add up to less than the total.</p>`}
    </section></div>`;
 
 
