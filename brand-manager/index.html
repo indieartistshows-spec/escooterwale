@@ -330,7 +330,7 @@ async function start(acc, key) {
   const errs = [...(RAW.errors || [])];
   try { A = await openSealed(RAW.analytics, acc.id, key); } catch (e) { A = null; errs.push('analytics'); }
   try { L = await openSealed(RAW.leads, acc.id, key); } catch (e) { L = null; errs.push('leads'); }
-  if (!A) { app.innerHTML = `<div class="card"><h2>Your data is being prepared</h2><p class="sub">The first daily update for your account has not run yet. It runs every morning at 4:00 IST. Please check back after that.</p></div>`; showWho(); return; }
+  if (!A) { app.innerHTML = `<div class="card"><h2>Your data is being prepared</h2><p class="sub">Your data is not ready yet. Please check back tomorrow.</p></div>`; showWho(); return; }
   st.brand = -1; st.city = null;
   st.dataErrors = errs;
   showWho(); render();
@@ -536,7 +536,7 @@ function render() {
    <div class="ctl">${pickerHTML(st.range, pw)}</div>
    <div class="ctl"><select id="city" aria-label="City"${st.city === null ? ' class="unset"' : ''}>${st.city === null ? '<option value="" disabled selected>Select city</option>' : ''}<option value="__all"${st.city === '' ? ' selected' : ''}>All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
    <div class="ctl"><select id="brand" aria-label="Brand"${st.brand < 0 ? ' class="unset"' : ''}>${st.brand < 0 ? '<option value="" disabled selected>Select brand</option>' : ''}${A.brands.map((b, i) => ({ b, i })).sort((x, y) => x.b.name.localeCompare(y.b.name)).map(({ b, i }) => `<option value="${i}"${i === st.brand ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>
-   <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday). Updated daily at 4:00 IST.</div>
+   <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday).</div>
   </div>`;
   if (st.city === null || st.brand < 0) {
     const need = [st.city === null ? ['city', 'Select City'] : null, st.brand < 0 ? ['brand', 'Select Brand'] : null].filter(Boolean);
