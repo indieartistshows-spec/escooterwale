@@ -1,0 +1,198 @@
+{
+ "_note": "VAHAN electric two-wheeler registrations by month, as published in data/ev-sales.json at the time. Kept by automation/brand-manager.js for the brand manager page.",
+ "months": [
+  {
+   "month": "2026-11",
+   "label": "November 2026",
+   "total": 223556,
+   "source": "VAHAN registrations (published monthly figures)",
+   "sourceUrl": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+   "reportUrl": "https://entrackr.com/news/ola-electric-drops-out-of-top-five-in-november-ev-sales-12855187",
+   "note": "Electric two-wheelers, all states on VAHAN. Telangana registers outside VAHAN and is not included.",
+   "brands": [
+    {
+     "name": "TVS",
+     "brandId": "tvs-motor",
+     "units": 58656
+    },
+    {
+     "name": "Bajaj Chetak",
+     "brandId": "bajaj-chetak",
+     "units": 52342
+    },
+    {
+     "name": "Ather",
+     "brandId": "ather-energy",
+     "units": 32758
+    },
+    {
+     "name": "Hero Vida",
+     "brandId": "hero-vida",
+     "units": 28019
+    },
+    {
+     "name": "Ampere",
+     "brandId": "ampere",
+     "units": 12674
+    },
+    {
+     "name": "Ola Electric",
+     "brandId": "ola-electric",
+     "units": 8771
+    },
+    {
+     "name": "River",
+     "brandId": null,
+     "units": 6899
+    },
+    {
+     "name": "BGauss",
+     "brandId": "bgauss",
+     "units": 6170
+    },
+    {
+     "name": "Simple Energy",
+     "brandId": "simple-energy",
+     "units": 2381
+    },
+    {
+     "name": "Revolt",
+     "brandId": null,
+     "units": 1732
+    },
+    {
+     "name": "Oben",
+     "brandId": null,
+     "units": 1474
+    },
+    {
+     "name": "Honda",
+     "brandId": "honda",
+     "units": 1373
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "label": "October 2026",
+   "total": 223847,
+   "source": "VAHAN registrations (published monthly figures)",
+   "sourceUrl": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+   "reportUrl": "https://entrackr.com/all-article/tvs-retains-ev-two-wheeler-lead-in-october-ather-grows-3-ola-declines-10-12772889",
+   "note": "Electric two-wheelers, all states on VAHAN. Telangana registers outside VAHAN and is not included.",
+   "brands": [
+    {
+     "name": "TVS",
+     "brandId": "tvs-motor",
+     "units": 60429
+    },
+    {
+     "name": "Bajaj Chetak",
+     "brandId": "bajaj-chetak",
+     "units": 49067
+    },
+    {
+     "name": "Ather",
+     "brandId": "ather-energy",
+     "units": 31796
+    },
+    {
+     "name": "Hero Vida",
+     "brandId": "hero-vida",
+     "units": 29901
+    },
+    {
+     "name": "Ola Electric",
+     "brandId": "ola-electric",
+     "units": 12096
+    },
+    {
+     "name": "Ampere",
+     "brandId": "ampere",
+     "units": 10838
+    },
+    {
+     "name": "River",
+     "brandId": null,
+     "units": 6796
+    },
+    {
+     "name": "BGauss",
+     "brandId": "bgauss",
+     "units": 5554
+    },
+    {
+     "name": "E-Sprinto",
+     "brandId": null,
+     "units": 2124
+    },
+    {
+     "name": "Motovolt",
+     "brandId": null,
+     "units": 1702
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "label": "September 2026",
+   "total": 207314,
+   "source": "VAHAN registrations (FADA monthly retail data)",
+   "sourceUrl": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+   "reportUrl": "https://bikeadvice.in/electric-two-wheeler-sales-sep-2026-tvs-bajaj-ather-vida-ola/",
+   "note": "Electric two-wheelers, all states on VAHAN. Telangana registers outside VAHAN and is not included.",
+   "brands": [
+    {
+     "name": "TVS",
+     "brandId": "tvs-motor",
+     "units": 54037
+    },
+    {
+     "name": "Bajaj Chetak",
+     "brandId": "bajaj-chetak",
+     "units": 48429
+    },
+    {
+     "name": "Ather",
+     "brandId": "ather-energy",
+     "units": 30533
+    },
+    {
+     "name": "Hero Vida",
+     "brandId": "hero-vida",
+     "units": 24321
+    },
+    {
+     "name": "Ola Electric",
+     "brandId": "ola-electric",
+     "units": 13451
+    },
+    {
+     "name": "Ampere",
+     "brandId": "ampere",
+     "units": 9316
+    },
+    {
+     "name": "River",
+     "brandId": null,
+     "units": 5556
+    },
+    {
+     "name": "BGauss",
+     "brandId": "bgauss",
+     "units": 5023
+    },
+    {
+     "name": "Bounce Infinity",
+     "brandId": "bounce-infinity",
+     "units": 3069
+    },
+    {
+     "name": "E-Sprinto",
+     "brandId": null,
+     "units": 1997
+    }
+   ]
+  }
+ ]
+}

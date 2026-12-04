@@ -1,0 +1,39 @@
+{
+ "_note": "Brand manager logins for /brand-manager. Only public keys and password-locked private keys are kept here; passwords are never stored. Manage with tools/brand-manager-account.js.",
+ "accounts": [
+  {
+   "id": "ampere",
+   "brandId": "ampere",
+   "name": "Ampere",
+   "role": "brand",
+   "added": "2026-12-04",
+   "pub": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "tWX1at7gO2WLQ4YZ57LdupCBR8iu037dK9H-EJCt4Ag",
+    "y": "JL4Sitc0NsdhMU76dsug1lef2-G84ugZ3RLJu1_-7qU"
+   },
+   "salt": "2EJWqgibRu0BFSqI33rZkw==",
+   "iter": 310000,
+   "iv": "bDnNe0sDaMSMKU/U",
+   "priv": "NO2S0dzYZHUkFseZEW4sDwOGIw1d9FJUo4aY5l+gyVk73KDsAv47jFfhx87znrWA9FD1ZsHPJQnK6ySw7D9KsFTlDt1D6FFXJB2BcQlfdxYaBRuLgRPe12D/nQbGjZxxBbjUKT+w5MskSS3lJFyUGyjzRCIEmHh6JYtCKrdPaqu2GxGHLLPlfV9ls9gVo5GYG4zqOsChNsJUBw=="
+  },
+  {
+   "id": "escooterwale",
+   "brandId": "ampere",
+   "name": "EScooterwale",
+   "role": "admin",
+   "added": "2026-12-04",
+   "pub": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "PC7wrgVQuulXTimLwbskf9mUBuKZXsGAC3tAZi-s77I",
+    "y": "_edpf_oVZsbkEyAClfKpIV36X668JRtLrTVhfkgi0KE"
+   },
+   "salt": "feHw9PLPzoqL0z5M4d9/rg==",
+   "iter": 310000,
+   "iv": "HIY0+q64Nvfkhem9",
+   "priv": "bQWgbpRo2GWpngenyoBLPm9JvbKtO6+XTJXmcpV+NQO8awXQhLOKs/DapmSk4odCSajvd9F+sPYU5oow+E+GoO/PqpDizm51CG/zmoNOZ2j1MQO4oZFx9BiV+BdDOq25aTK5E4hElzW7z+4r9CnphnrvRAbDfE1FMIe1bB6Nmj7hLB4fI1RL0nAp16C3oypRN6MgG3f2scCNVQ=="
+  }
+ ]
+}
