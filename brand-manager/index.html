@@ -162,12 +162,75 @@ td .chg{font-size:12px;margin-left:4px}
 .loading{text-align:center;padding:80px 16px;color:var(--ink-3)}
 @media (max-width:860px){.tiles{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.grid2 .card{margin-bottom:0}.asof{margin-left:0;text-align:left;width:100%}}
 @media (max-width:520px){.card{padding:16px}h1{font-size:22px}.tile .v{font-size:28px}.ctl{flex:1 1 100%}.ctl select{min-width:0;width:100%}.top .who{margin-left:0;width:100%}}
+
+/* ===== clean theme, spacing and type in the style of Google Analytics and Search Console ===== */
+:root{--line:#dadce0;--line-2:#ebebeb;--ink-3:#5f6368;--ink-4:#80868b;--bg:#f8f9fa;--hover:#f1f3f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--line:#3c4043;--line-2:#2d2f31;--ink-3:#9aa0a6;--ink-4:#80868b;--bg:#1f1f1f;--card:#28292a;--hover:#303134}}
+body{font-size:14px;line-height:1.5;background:var(--bg)}
+.top{background:var(--card);color:var(--ink);border-bottom:1px solid var(--line)}
+.top-in{padding:10px 24px;max-width:none;gap:12px}
+.logo{font-size:18px;font-weight:600;color:var(--ink)}
+.logo img{width:28px;height:28px}
+.top .sep{width:1px;height:24px;background:var(--line)}
+.top .tag{border:0;padding:0;text-transform:none;letter-spacing:0;font-size:18px;font-weight:400;color:var(--ink-3)}
+.top .who{font-size:13px;color:var(--ink-3)}
+.top .who button{border:1px solid var(--line);color:var(--ink-2);border-radius:4px;padding:5px 12px;font-size:13px;background:var(--card)}
+.top .who button:hover{background:var(--hover);border-color:var(--line)}
+main{max-width:1180px;padding:20px 24px 56px}
+.card{border-radius:8px;border-color:var(--line);padding:20px 24px;margin-bottom:16px;box-shadow:none}
+h1{font-size:20px;font-weight:500;line-height:1.3;margin-bottom:4px}
+h2{font-size:16px;font-weight:500;margin-bottom:4px}
+.sub{font-size:13px;color:var(--ink-3);margin-bottom:16px;max-width:860px}
+.small{font-size:12px}
+.controls{gap:8px;margin-bottom:16px;align-items:center}
+.ctl{gap:0}
+.ctl select{height:36px;padding:0 32px 0 12px;border:1px solid var(--line);border-radius:4px;font-size:13px;min-width:140px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Cpath d='M1 3l4 4 4-4' fill='none' stroke='%235f6368' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;-webkit-appearance:none;appearance:none;cursor:pointer}
+.ctl select:hover,.dp-btn:hover{background-color:var(--hover)}
+.asof{font-size:12px;color:var(--ink-3)}
+.dp-btn{height:36px;min-width:0;padding:0 12px;gap:8px;border-radius:4px;border-color:var(--line);font-size:13px}
+.dp-btn .t{flex-direction:row;align-items:baseline;gap:8px}
+.dp-btn .t b{font-size:11px;font-weight:500;color:var(--ink-3);white-space:nowrap}
+.dp-btn .t span{font-weight:500;font-size:13px}
+.dp-btn .car{display:flex;color:var(--ink-3);margin-left:4px}
+.dp-pop{border-radius:8px;box-shadow:0 1px 3px rgba(60,64,67,.3),0 4px 8px 3px rgba(60,64,67,.15);border-color:var(--line)}
+.dp-pre button{font-size:13px;padding:7px 20px}
+.dp-grid button{font-size:12px}
+.dp-foot .act button{border-radius:4px;font-size:13px;padding:6px 16px}
+.tiles{gap:12px;margin:16px 0 4px}
+.tile{border-radius:8px;border-color:var(--line);padding:14px 16px}
+.tile .k{font-size:12px;font-weight:500}
+.tile .v{font-size:28px;font-weight:400;margin:4px 0 2px;letter-spacing:-.01em}
+.tile .d{font-size:12px}
+.say{font-size:14px;margin:12px 0 0}
+.note{border-radius:4px;font-size:13px;padding:8px 12px}
+.legend{font-size:12px;margin:8px 0}
+.tw{border:0;border-top:1px solid var(--line);border-radius:0;margin-top:4px}
+table{font-size:13px}
+th,td{padding:9px 16px;border-bottom:1px solid var(--line-2)}
+th{font-size:12px;font-weight:500;color:var(--ink-3);background:var(--card)}
+th:hover{color:var(--ink)}
+th[aria-sort]{color:var(--ink)}
+tr.me td{font-weight:500}
+#tBrands th:first-child{background:var(--card)}
+#tBrands th:nth-child(2),#tBrands td:nth-child(2){text-align:left}
+.dp-fields .f{border-radius:4px}
+.grid2{gap:16px}
+.grid2[style]{margin-top:16px!important}
+.login{margin:64px auto;padding:32px}
+.login label{font-size:13px;font-weight:500;margin:16px 0 6px}
+.login input[type=text],.login input[type=password]{border-radius:4px;padding:10px 12px;font-size:14px}
+.login .keep{font-size:13px}
+.btn{border-radius:4px;padding:10px 18px;font-weight:500;font-size:14px}
+.more{font-size:13px;font-weight:500}
+.lowd{font-weight:500}
+@media (max-width:860px){.asof{width:auto;flex-basis:100%}}
+@media (max-width:640px){.top-in{padding:10px 16px}.top .tag{font-size:16px}main{padding:16px 16px 48px}.card{padding:16px}.dp{width:100%}.dp-btn{width:100%}.ctl{flex:1 1 100%}.ctl select{width:100%}}
 </style>
 </head>
 <body>
 <header class="top"><div class="top-in">
  <div class="logo"><img src="/images/escooterwale_logo-72.webp" alt="" width="30" height="30"><span>EScooter<span class="a">wale</span></span></div>
- <span class="tag">Brand manager</span>
+ <span class="sep" aria-hidden="true"></span><span class="tag">Brand manager</span>
  <div class="who" id="who" hidden><span id="whoName"></span><button type="button" id="signOut">Sign out</button></div>
 </div></header>
 <main id="app"><div class="loading">Loading…</div></main>
@@ -308,7 +371,7 @@ function buckets(r) {
 const CAL_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>';
 function pickerHTML(r, cmp) {
   return `<div class="dp" id="dp">
-   <button type="button" class="dp-btn" id="dpBtn" aria-haspopup="dialog" aria-expanded="false">${CAL_ICON}<span class="t"><b>${esc(r.name || 'Custom')}</b><span>${esc(rangeLabel(r))}</span>${cmp ? `<em>Compared with ${esc(cmp.label)}</em>` : ''}</span><span class="car">▾</span></button>
+   <button type="button" class="dp-btn" id="dpBtn" aria-haspopup="dialog" aria-expanded="false" title="${cmp ? 'Compared with ' + esc(cmp.label) : ''}"><span class="t"><b>${esc((r.name || 'Custom').replace(/ \(.*\)$/, ''))}</b><span>${esc(rangeLabel(r))}</span></span><span class="car" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
    <div class="dp-pop" id="dpPop" role="dialog" aria-label="Choose dates" hidden></div></div>`;
 }
 // the open picker: its own draft state until Apply
@@ -472,9 +535,9 @@ function render() {
   const errs = st.dataErrors || [];
 
   let h = `<div class="controls">
-   <div class="ctl"><span>Dates</span>${pickerHTML(st.range, pw)}</div>
-   <div class="ctl"><span>City</span><select id="city"><option value="">All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
-   ${ME.role === 'admin' ? `<div class="ctl"><span>Brand in focus</span><select id="brand">${A.brands.map((b, i) => `<option value="${i}"${i === me ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>` : ''}
+   <div class="ctl">${pickerHTML(st.range, pw)}</div>
+   <div class="ctl"><select id="city" aria-label="City"><option value="">All India</option>${cityOpts.map(c => `<option value="${esc(ckey(c.name))}"${ckey(c.name) === st.city ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
+   ${ME.role === 'admin' ? `<div class="ctl"><select id="brand" aria-label="Brand in focus">${A.brands.map((b, i) => `<option value="${i}"${i === me ? ' selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>` : ''}
    <div class="asof">Data up to <strong>${ddy(A.to)}</strong> (yesterday). Updated daily at 4:00 IST.</div>
   </div>`;
   if (errs.length) h += `<div class="note" style="margin:-8px 0 18px">${errs.some(e => /^leads/.test(e)) ? 'Lead counts could not be read just now, so leads show as zero. Try again in a few minutes.' : 'Some data could not be loaded just now. Try again in a few minutes.'}</div>`;
