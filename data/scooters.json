@@ -1078,7 +1078,7 @@
   "onRoad": 120250,
   "onRoadDisplay": "₹120,250",
   "emiFrom": 2842,
-  "range": "114 km",
+  "range": "94 km",
   "realRange": "70–82 km",
   "speed": "68 km/h",
   "charging": "2.4 hrs",
@@ -1126,7 +1126,7 @@
     "Charging time": "2.4 hrs"
    },
    "battery": {
-    "Claimed range": "114 km",
+    "Claimed range": "94 km",
     "Real-world range": "70–82 km",
     "Charge time": "2.4 hrs"
    }
@@ -1498,7 +1498,7 @@
   "emiFrom": 2980,
   "range": "153 km",
   "realRange": "115–130 km",
-  "speed": "80 km/h",
+  "speed": "73 km/h",
   "charging": "3 hrs",
   "battery": "3.5 kWh",
   "bootSpace": "35 L",
@@ -1541,7 +1541,7 @@
   "variants": [],
   "specs": {
    "performance": {
-    "Top speed": "80 km/h",
+    "Top speed": "73 km/h",
     "Battery capacity": "3.5 kWh",
     "Charging time": "3 hrs"
    },
@@ -3673,7 +3673,7 @@
   "onRoad": 0,
   "onRoadDisplay": "",
   "emiFrom": 0,
-  "range": "123 km",
+  "range": "121 km",
   "realRange": "91–103 km",
   "speed": "82 km/h",
   "charging": "3.5 hrs",
@@ -3721,7 +3721,7 @@
     "Charging time (0–80%)": "3.5 hrs"
    },
    "battery": {
-    "Claimed range": "123 km",
+    "Claimed range": "121 km",
     "Real-world range": "91–103 km",
     "Charge time": "3.5 hrs"
    }
@@ -5109,7 +5109,7 @@
   "slug": "suzuki-e-access-3point07-kwh",
   "gaEvent": "suz_eaccess_307",
   "tagline": "",
-  "price": 175200,
+  "price": 188490,
   "priceDisplay": "₹1,88,490",
   "onRoad": 0,
   "onRoadDisplay": "",
