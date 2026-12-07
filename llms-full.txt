@@ -1,7 +1,7 @@
 # EScooterwale — full electric scooter dataset for India
 
 Source: https://www.escooterwale.in
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 Models: 78 | Brands: 17
 
 Prices are ex-showroom in Indian rupees unless stated. "Claimed range (IDC)" is the
@@ -198,7 +198,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Real-world range (EScooterwale estimate): 130–145 km
 - Top speed: 115 km/h
 - Charging time: 4.5 hrs
-- Kerb weight: 108 kg
+- Kerb weight: 109 kg
 - Boot space: 34 L
 - Ground clearance: 155 mm
 - Seat height: 785 mm
@@ -236,7 +236,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Real-world range (EScooterwale estimate): 140–150 km
 - Top speed: 117 km/h
 - Charging time: 4.5 hrs
-- Kerb weight: 108 kg
+- Kerb weight: 109 kg
 - Boot space: 36 L
 - Ground clearance: 155 mm
 - Seat height: 785 mm
@@ -272,7 +272,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 5.2 kWh
 - Claimed range (IDC): 320 km
 - Real-world range (EScooterwale estimate): 240–270 km
-- Top speed: 130 km/h
+- Top speed: 141 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 118 kg
 - Boot space: 34 L
@@ -312,7 +312,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Real-world range (EScooterwale estimate): 120–135 km
 - Top speed: 80 km/h
 - Charging time: 3.4 hrs
-- Kerb weight: 125 kg
+- Kerb weight: 119 kg
 - Boot space: 34 L
 - Ground clearance: 150 mm
 - Seat height: 780 mm
@@ -441,7 +441,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,24,190 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3109/month
 - Battery: 2.3 kWh
-- Claimed range (IDC): 94 km
+- Claimed range (IDC): 114 km
 - Real-world range (EScooterwale estimate): 70–82 km
 - Top speed: 68 km/h
 - Charging time: 2.4 hrs
@@ -532,13 +532,13 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Bajaj Chetak Chetak C3501 3.5 kWh
 - URL: https://www.escooterwale.in/scooters/bajaj-chetak-chetak-3501-3point5-kwh
-- Ex-showroom price: ₹1,53,850
-- Estimated on-road price from: ₹1,60,620 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4051/month
+- Ex-showroom price: ₹1,52,140
+- Estimated on-road price from: ₹1,58,880 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4006/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 153 km
 - Real-world range (EScooterwale estimate): 115–130 km
-- Top speed: 73 km/h
+- Top speed: 80 km/h
 - Charging time: 3 hrs
 - Kerb weight: 125 kg
 - Boot space: 35 L
@@ -958,7 +958,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Real-world range (EScooterwale estimate): 91–103 km
 - Top speed: 80 km/h
 - Charging time: 6 hrs
-- Kerb weight: 125 kg
+- Kerb weight: 119 kg
 - Boot space: 34 L
 - Ground clearance: 150 mm
 - Seat height: 780 mm
@@ -1011,7 +1011,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,42,200 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3575/month
 - Battery: 3.1 kWh
-- Claimed range (IDC): 121 km
+- Claimed range (IDC): 123 km
 - Real-world range (EScooterwale estimate): 91–103 km
 - Top speed: 82 km/h
 - Charging time: 3.5 hrs
@@ -1178,9 +1178,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Hero Vida VX2 Go FB 3.1 kWh
 - URL: https://www.escooterwale.in/scooters/hero-vida-vx2-go-fb-3point1-kwh
-- Ex-showroom price: ₹1,13,000
-- Estimated on-road price from: ₹1,19,030 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹2976/month
+- Ex-showroom price: ₹1,20,990
+- Estimated on-road price from: ₹1,27,170 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹3186/month
 - Battery: 3.1 kWh
 - Claimed range (IDC): 128 km
 - Real-world range (EScooterwale estimate): 95–108 km
@@ -1191,7 +1191,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Ground clearance: Not published
 - Seat height: Not published
 - ScootScore: 7/10 (Range 5.8, Features 6, Value 6.9, Ride 7.5, Service 9)
-- Verdict: Claimed range is 128 km from a 3.1 kWh battery, at ₹113,000 ex-showroom. Top speed is 70 km/h. On a fast charger it reaches 80% in about 1.1 hours.
+- Verdict: Claimed range is 128 km from a 3.1 kWh battery, at ₹120,990 ex-showroom. Top speed is 70 km/h. On a fast charger it reaches 80% in about 1.1 hours.
 - Best for: Daily city commutes; Buyers who want a big brand service network
 - Avoid if: You want our own range test before buying
 
@@ -1406,9 +1406,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Suzuki e-Access 3.07 kWh
 - URL: https://www.escooterwale.in/scooters/suzuki-e-access-3point07-kwh
-- Ex-showroom price: ₹1,88,490
-- Estimated on-road price from: ₹1,95,880 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4964/month
+- Ex-showroom price: ₹1,75,200
+- Estimated on-road price from: ₹1,82,350 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4614/month
 - Battery: 3.072 kWh
 - Claimed range (IDC): 95 km
 - Real-world range (EScooterwale estimate): 70–80 km
@@ -1488,14 +1488,14 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 2.6 kWh
 - Claimed range (IDC): 102 km
 - Real-world range (EScooterwale estimate): 75–86 km
-- Top speed: 90 km/h
+- Top speed: 80 km/h
 - Charging time: 3 hrs
 - Kerb weight: Not published
 - Boot space: 37 L
 - Ground clearance: 165 mm
 - Seat height: Not published
 - ScootScore: 6/10 (Range 4.6, Features 6, Value 6.7, Ride 7, Service 5.5)
-- Verdict: Claimed range is 102 km from a 2.6 kWh battery, at ₹116,499 ex-showroom. Top speed is 90 km/h. Charging to 80% takes about 3 hours at home.
+- Verdict: Claimed range is 102 km from a 2.6 kWh battery, at ₹116,499 ex-showroom. Top speed is 80 km/h. Charging to 80% takes about 3 hours at home.
 - Best for: Daily city commutes; Riders who carry a lot under the seat
 - Avoid if: There is no brand dealer near you; You want our own range test before buying
 
