@@ -86,7 +86,7 @@
   "charging": "4.5 hrs",
   "battery": "3 kWh",
   "bootSpace": "34 L",
-  "weight": "108 kg",
+  "weight": "109 kg",
   "groundClearance": "155 mm",
   "seatHeight": "785 mm",
   "rating": 4.3,
@@ -222,7 +222,7 @@
   "charging": "4.5 hrs",
   "battery": "3 kWh",
   "bootSpace": "36 L",
-  "weight": "108 kg",
+  "weight": "109 kg",
   "groundClearance": "155 mm",
   "seatHeight": "785 mm",
   "rating": 4.3,
@@ -354,7 +354,7 @@
   "emiFrom": 4550,
   "range": "320 km",
   "realRange": "240–270 km",
-  "speed": "130 km/h",
+  "speed": "141 km/h",
   "charging": "4.5 hrs",
   "battery": "5.2 kWh",
   "bootSpace": "34 L",
@@ -395,7 +395,7 @@
   "variants": [],
   "specs": {
    "performance": {
-    "Top speed": "130 km/h",
+    "Top speed": "141 km/h",
     "Battery capacity": "5.2 kWh",
     "Charging time": "4.5 hrs"
    },
@@ -515,7 +515,7 @@
   "charging": "3.4 hrs",
   "battery": "3.5 kWh",
   "bootSpace": "34 L",
-  "weight": "125 kg",
+  "weight": "119 kg",
   "groundClearance": "150 mm",
   "seatHeight": "780 mm",
   "rating": 4.5,
@@ -1078,7 +1078,7 @@
   "onRoad": 120250,
   "onRoadDisplay": "₹120,250",
   "emiFrom": 2842,
-  "range": "94 km",
+  "range": "114 km",
   "realRange": "70–82 km",
   "speed": "68 km/h",
   "charging": "2.4 hrs",
@@ -1126,7 +1126,7 @@
     "Charging time": "2.4 hrs"
    },
    "battery": {
-    "Claimed range": "94 km",
+    "Claimed range": "114 km",
     "Real-world range": "70–82 km",
     "Charge time": "2.4 hrs"
    }
@@ -1491,14 +1491,14 @@
   "slug": "bajaj-chetak-chetak-3501-3point5-kwh",
   "gaEvent": "bjc_c3501",
   "tagline": "Bajaj Chetak Chetak 3501 — 3.5 kWh | 153 km claimed | 73 km/h",
-  "price": 153850,
+  "price": 152140,
   "priceDisplay": "₹114,611",
   "onRoad": 126072,
   "onRoadDisplay": "₹126,072",
   "emiFrom": 2980,
   "range": "153 km",
   "realRange": "115–130 km",
-  "speed": "73 km/h",
+  "speed": "80 km/h",
   "charging": "3 hrs",
   "battery": "3.5 kWh",
   "bootSpace": "35 L",
@@ -1541,7 +1541,7 @@
   "variants": [],
   "specs": {
    "performance": {
-    "Top speed": "73 km/h",
+    "Top speed": "80 km/h",
     "Battery capacity": "3.5 kWh",
     "Charging time": "3 hrs"
    },
@@ -3401,7 +3401,7 @@
   "charging": "6 hrs",
   "battery": "2.9 kWh",
   "bootSpace": "34 L",
-  "weight": "125 kg",
+  "weight": "119 kg",
   "groundClearance": "150 mm",
   "seatHeight": "780 mm",
   "rating": null,
@@ -3673,7 +3673,7 @@
   "onRoad": 0,
   "onRoadDisplay": "",
   "emiFrom": 0,
-  "range": "121 km",
+  "range": "123 km",
   "realRange": "91–103 km",
   "speed": "82 km/h",
   "charging": "3.5 hrs",
@@ -3721,7 +3721,7 @@
     "Charging time (0–80%)": "3.5 hrs"
    },
    "battery": {
-    "Claimed range": "121 km",
+    "Claimed range": "123 km",
     "Real-world range": "91–103 km",
     "Charge time": "3.5 hrs"
    }
@@ -4292,7 +4292,7 @@
   "slug": "hero-vida-vx2-go-fb-3point1-kwh",
   "gaEvent": "vid_vx2gofb_31",
   "tagline": "",
-  "price": 113000,
+  "price": 120990,
   "priceDisplay": "₹1,13,000",
   "onRoad": 0,
   "onRoadDisplay": "",
@@ -4328,7 +4328,7 @@
   ],
   "heroImg": "/images/hero-vida-vx2-go-fb-3point1-kwh.webp",
   "cardImg": "/images/hero-vida-vx2-go-fb-3point1-kwh.webp",
-  "verdict": "Claimed range is 128 km from a 3.1 kWh battery, at ₹113,000 ex-showroom. Top speed is 70 km/h. On a fast charger it reaches 80% in about 1.1 hours.",
+  "verdict": "Claimed range is 128 km from a 3.1 kWh battery, at ₹120,990 ex-showroom. Top speed is 70 km/h. On a fast charger it reaches 80% in about 1.1 hours.",
   "bestFor": [
    "Daily city commutes",
    "Buyers who want a big brand service network"
@@ -5109,7 +5109,7 @@
   "slug": "suzuki-e-access-3point07-kwh",
   "gaEvent": "suz_eaccess_307",
   "tagline": "",
-  "price": 188490,
+  "price": 175200,
   "priceDisplay": "₹1,88,490",
   "onRoad": 0,
   "onRoadDisplay": "",
@@ -5387,7 +5387,7 @@
   "emiFrom": 0,
   "range": "102 km",
   "realRange": "75–86 km",
-  "speed": "90 km/h",
+  "speed": "80 km/h",
   "charging": "3 hrs",
   "battery": "2.6 kWh",
   "bootSpace": "37 L",
@@ -5417,7 +5417,7 @@
   ],
   "heroImg": "/images/kinetic-watts-volts-dx-2point6-kwh.webp",
   "cardImg": "/images/kinetic-watts-volts-dx-2point6-kwh.webp",
-  "verdict": "Claimed range is 102 km from a 2.6 kWh battery, at ₹116,499 ex-showroom. Top speed is 90 km/h. Charging to 80% takes about 3 hours at home.",
+  "verdict": "Claimed range is 102 km from a 2.6 kWh battery, at ₹116,499 ex-showroom. Top speed is 80 km/h. Charging to 80% takes about 3 hours at home.",
   "bestFor": [
    "Daily city commutes",
    "Riders who carry a lot under the seat"
@@ -5429,7 +5429,7 @@
   "variants": [],
   "specs": {
    "performance": {
-    "Top speed": "90 km/h",
+    "Top speed": "80 km/h",
     "Battery capacity": "2.6 kWh",
     "Charging time (0–80%)": "3 hrs"
    },
