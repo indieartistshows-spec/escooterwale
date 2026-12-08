@@ -641,12 +641,14 @@ function render() {
   const brows = a.B.map((x, i) => {
     const px = p ? p.B[i] : null, bid = A.brands[i].id;
     const tm = Object.entries(x.models).sort((u, v) => v[1] - u[1])[0];
-    return { me: i === me, name: A.brands[i].name, top: tm ? A.models[tm[0]].name : '', views: x.views, share: share(x.views, a.M.views), pshare: px ? share(px.views, p.M.views) : null, bpage: x.bpage, right: x.right, site: x.site, ride: x.ride, onroad: x.onroad, cmp: x.cmp, picks: x.picks, lshare: share(x.picks, a.M.picks), qi: x.qi, qc: x.qc, sales: sal && sal.units[bid] != null ? sal.units[bid] : -1 };
+    return { me: i === me, name: A.brands[i].name, top: tm ? A.models[tm[0]].name : '', views: x.views, share: share(x.views, a.M.views), pshare: px ? share(px.views, p.M.views) : null, bpage: x.bpage, right: x.right, site: x.site, ride: x.ride, onroad: x.onroad, cmp: x.cmp, picks: x.picks, lshare: share(x.picks, a.M.picks), qi: x.qi, qc: x.qc, vti: !st.city && A.gsc && A.gsc.connected && x.qi ? x.views / x.qi : -1, lti: L && x.views ? x.picks / x.views : -1, sales: sal && sal.units[bid] != null ? sal.units[bid] : -1 };
   }).filter(r => r.views || r.picks || r.site || r.sales > 0 || r.me);
   const search = !st.city && A.gsc && A.gsc.connected;
   const bcols = [
     { k: 'name', h: 'Brand', f: r => esc(r.name) },
     { k: 'top', h: 'Most viewed model', f: r => r.top ? esc(r.top) : '<span class="muted">none</span>' },
+    { k: 'vti', h: 'View-to-impression', f: r => r.vti < 0 ? '<span class="muted">n/a</span>' : P(r.vti) },
+    { k: 'lti', h: 'Lead-to-interest', f: r => r.lti < 0 ? '<span class="muted">n/a</span>' : P(r.lti) },
     { k: 'share', h: 'Share', f: r => P(r.share) + (r.pshare != null ? chg(r.share, r.pshare, true) : '') },
     { k: 'bpage', h: 'Brand page views', f: r => N(r.bpage) },
     { k: 'right', h: 'Shortlisted', f: r => N(r.right) },
@@ -655,7 +657,7 @@ function render() {
     ...(search ? [{ k: 'qi', h: 'Impressions', f: r => N(r.qi) }] : []),
     { k: 'sales', h: `VAHAN units${sal ? ' (' + sal.m.label.slice(0, 3) + ' ' + sal.m.month.slice(0, 4) + ')' : ''}`, f: r => r.sales < 0 ? '<span class="muted">n/a</span>' : N(r.sales) }
   ];
-  h += `<section class="card"><h2>All brands</h2><p class="sub">${esc(w.label)}, ${esc(where)}. Tap a column to sort.${search ? ' Impressions are Google searches that name the brand or its models and showed EScooterwale.' : ''}</p>${sortTable('tBrands', brows, bcols, 'brands')}</section>`;
+  h += `<section class="card"><h2>All brands</h2><p class="sub">${esc(w.label)}, ${esc(where)}. Tap a column to sort.${search ? ' Impressions are Google searches that name the brand or its models and showed EScooterwale.' : ''} View-to-impression is scooter page views divided by Google impressions${search ? '' : ' (All India only)'}. Lead-to-interest is leads divided by scooter page views.</p>${sortTable('tBrands', brows, bcols, 'brands')}</section>`;
 
   // 4. Cities
   if (!st.city) {
