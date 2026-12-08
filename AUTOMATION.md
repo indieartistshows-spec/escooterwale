@@ -75,3 +75,14 @@ In the **Leads** tab, rows with the same mobile number are duplicates. The row w
 - **Brand pages**: verdict, network size (`data/brand-network.json`, brand-stated figures with source), on-road price by city, PM E-DRIVE amount per model.
 - **Translated titles** start with the English subject (`i18n-core.js` `pageTitle`), e.g. "Electric Scooter Price in Delhi 2026 | दिल्ली में ...".
 - **Upcoming 2027** table on /launches from `data/upcoming.json`.
+
+## Old Vercel deployments (cleanup after every update)
+
+After each successful **Weekly update** run, GitHub runs **Vercel cleanup** (`automation/vercel-cleanup.js`).
+It waits until the newest production deployment on Vercel is live, then deletes older production
+deployments. It always keeps the newest 3 and whatever is serving the site, so Vercel's own instant
+rollback still has the last few versions. The **Rollback** workflow does not need old deployments.
+If the newest deployment is still building or failed, nothing is deleted that time.
+Needs repository secrets `VERCEL_TOKEN` and `VERCEL_PROJECT_ID` (`VERCEL_TEAM_ID` only if the project
+belongs to a Vercel team). Run it by hand: Actions, **Vercel cleanup**, Run workflow (dry run is ticked
+by default, untick it to delete).
