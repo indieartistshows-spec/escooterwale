@@ -39,7 +39,9 @@ if (links) sec('Outbound links', [`${links.checked || 0} checked`, ...(links.fix
 if (i18n) sec('Languages', [i18n.note]);
 sec('Safety checks', [
   ...(guard.data && guard.data.problems || []).map(p => `data: ${p}`),
-  ...restored.map(r => `kept last week's ${r.file}: ${r.why}`),
+  ...restored.slice(0, 15).map(r => `kept last week's ${r.file}: ${r.why}`),
+  ...(restored.length > 15 ? [`and ${restored.length - 15} more pages kept at last week's version (full list in the run's weekly-reports artifact, guard.json)`] : []),
+  ...((guard.content && guard.content.warned) || []).slice(0, 10).map(w => `${w.file}: ${w.count} piece(s) of text moved to a page it does not link to (e.g. now on ${(w.example && w.example.livesOn || []).join(', ')}). Add a link`),
   ...(guard.visual || []).filter(v => v.diff > 0.3).map(v => `${v.shot}: ${Math.round(v.diff * 100)}% of the page looks different (under the limit, published)`),
 ], '- All pages passed');
 

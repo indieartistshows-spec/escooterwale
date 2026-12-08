@@ -86,3 +86,13 @@ If the newest deployment is still building or failed, nothing is deleted that ti
 Needs repository secrets `VERCEL_TOKEN` and `VERCEL_PROJECT_ID` (`VERCEL_TEAM_ID` only if the project
 belongs to a Vercel team). Run it by hand: Actions, **Vercel cleanup**, Run workflow (dry run is ticked
 by default, untick it to delete).
+
+## Nothing is ever removed (content guard)
+
+Rule: no content leaves the site. Long sections move to their own page and keep a short version with a link; outdated text moves under an "Earlier" subheader or to a history page (for example /guide-subsidy-history).
+`tools/content-guard.js` enforces it. It compares each changed page with its last published version and lists any heading or paragraph that is no longer anywhere on the site, and any page deleted without a redirect.
+- The weekly update runs it before publishing (inside `tools/weekly-guard.js pages`) and keeps last week's version of a failing page. It also catches a language page whose translated text turned back into English.
+- **Content guard** (GitHub Actions) runs it on every other push to main that changes pages, and fails (you get an email) if anything was removed.
+- By hand: `node tools/content-guard.js` (compares the working copy with the last commit).
+
+Build also writes live facts into the HTML itself (`tools/bake-facts.js`: model and brand counts, data month) and the first page of scooter cards into listings.html (`tools/bake-listings.js`), so readers and crawlers without JavaScript see real numbers.

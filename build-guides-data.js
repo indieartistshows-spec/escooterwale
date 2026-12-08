@@ -19,6 +19,8 @@
      {{emi-table:<id>,<id>,...}}    EMI with no, ₹10,000 and 20% down payment
      {{roadtax-table}}              road tax and cash subsidy by state
      {{onroad-breakdown:<id>:<city>}} how the on-road price adds up in one city
+     {{pmedrive:<rate|cap|pct|ceiling|until|claims|checked>}} PM E-DRIVE figures
+     {{subsidy-changelog}}          every recorded subsidy change, newest first
    House style: no em or en dashes, plain words, real numbers only.
    ============================================================ */
 const fs = require('fs');
@@ -60,6 +62,14 @@ ${list.map(s => `<tr><td>${link(s)}</td><td class="amt">${inr(ex(s))}</td><td>${
     return `<div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Ex-showroom</th><th>No down payment</th><th>₹10,000 down</th><th>20% down</th></tr></thead><tbody>
 ${list.map(s => { const p = ex(s); return `<tr><td>${link(s)}</td><td class="amt">${inr(p)}</td><td>${inr(emiAt(p, EM.months, EM.annualRatePct))}</td><td>${inr(emiAt(p - 10000, EM.months, EM.annualRatePct))}</td><td>${inr(emiAt(p * 0.8, EM.months, EM.annualRatePct))} <small>(${inr(Math.round(p * 0.2))} down)</small></td></tr>`; }).join('\n')}
 </tbody></table></div><p style="font-size:13px;color:var(--ink-4)">EMI a month over ${EM.months} months at ${EM.annualRatePct}% a year, on the ex-showroom price. Your bank's rate and fees will differ; the <a href="/emi">EMI calculator</a> works it out for your own numbers.</p>`; },
+  // central PM E-DRIVE figures from data/subsidy.json: rate, cap, pct, ceiling, until, claims, checked
+  pmedrive: f => { const c = SUB.central, v = { rate: inr(c.ratePerKwh), cap: inr(c.cap), pct: c.capPctExFactory + '%', ceiling: inr(c.exFactoryCeiling),
+      until: longDate(c.validUntil), claims: longDate(c.claimsDeadline), checked: longDate(SUB.checked) }[f];
+    if (v == null) throw new Error(`guides.json: unknown pmedrive field "${f}"`); return v; },
+  // every dated change recorded in data/subsidy.json, newest first
+  'subsidy-changelog': () => `<ul>
+${(SUB.changelog || []).slice().sort((a, b) => b.date.localeCompare(a.date)).map(e => `  <li><strong>${longDate(e.date)}</strong><ul>${e.items.map(i => `<li>${i}</li>`).join('')}</ul></li>`).join('\n')}
+</ul>`,
   'roadtax-table': () => { const rows = Object.values(SUB.states).map(st => {
       const rt = st.roadTax || {}, tax = rt.type === 'exempt' ? 'Exempt' + (rt.until ? ` until ${longDate(rt.until)}` : '') : rt.type === 'percent' ? `${rt.pct}% of ex-showroom` : 'Not confirmed';
       return `<tr><td>${st.name}</td><td>${tax}</td><td>${st.cash && st.cash.amount ? 'Up to ' + inr(st.cash.amount) : 'None'}</td></tr>`; }).join('\n');

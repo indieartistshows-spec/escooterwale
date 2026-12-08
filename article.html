@@ -122,7 +122,7 @@
 <div id="footerMount"></div>
 </div>
 
-<script src="/min/data.js?v=b7401d1d"></script>
+<script src="/min/data.js?v=89e77e54"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
 <script src="/min/components.js?v=aa82c4d8"></script>
@@ -130,6 +130,9 @@
 document.getElementById('navMount').innerHTML=navHTML('news');
 document.getElementById('footerMount').innerHTML=footerHTML();
 
+const SUB_NOW=(()=>{const c=(typeof SUBSIDY!=='undefined'&&SUBSIDY.central)||{ratePerKwh:2500,cap:5000,exFactoryCeiling:150000,validUntil:'2028-03-31'};
+  const r=n=>'₹'+Number(n).toLocaleString('en-IN'),M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const [y,m,d]=c.validUntil.split('-').map(Number);return {rate:r(c.ratePerKwh),cap:r(c.cap),ceiling:r(c.exFactoryCeiling),until:`${d} ${M[m-1]} ${y}`};})();
 const ARTICLES={
   'ola-s1-pro-review':{
     tag:'Long-term Review',img:(SCOOTERS_DB.find(s=>s.id==='ola-electric-s1-pro-4-kwh')||{}).heroImg||'/images/hero-scooter.webp',
@@ -152,10 +155,15 @@ const ARTICLES={
   },
   'fame-3-guide':{
     tag:'Buying Guide',img:(NEWS_DB.find(n=>n.id==='fame-3-guide')||{}).img||'/images/hero-scooter.webp',
-    title:'FAME-III subsidy 2025: Complete guide to claiming your ₹10,000+',
+    title:'FAME-III never launched: the electric scooter subsidy today is PM E-DRIVE',
     date:'Apr 3, 2026',readTime:'5 min read',
     scooters:['ola-electric-s1-pro-4-kwh','ather-energy-450x-3point7-kwh','ola-electric-s1-x-3-kwh'],
-    content:`<h2>What is FAME-III?</h2><p>FAME stands for Faster Adoption and Manufacturing of (Hybrid &) Electric Vehicles. FAME-III is the Indian government's third phase of EV subsidy programme, under the National Electric Mobility Mission Plan. It provides a direct purchase incentive for certified electric vehicles, deducted at the point of sale.</p>
+    // nothing is removed: today's figures (data/subsidy.json) first, the original guide kept below it
+    content:`<div class="callout"><h4>Updated 8 December 2026</h4><p>FAME-III never launched. The central subsidy on electric scooters today is <strong>PM E-DRIVE</strong>: ${SUB_NOW.rate} per kWh, up to ${SUB_NOW.cap}, on scooters priced up to ${SUB_NOW.ceiling} ex-factory, until ${SUB_NOW.until}. The dealer takes it off your invoice. See our <a href="/guide-subsidy">subsidy guide</a> for today's rules, and our <a href="/guide-subsidy-history">subsidy history</a> for every earlier scheme.</p></div>
+    <h2>Earlier subsidy: our original guide from April 2026</h2>
+    <p>This is the guide as we first published it, kept for the record. Its figures no longer apply.</p>
+    <h3>FAME-III subsidy 2025: Complete guide to claiming your ₹10,000+</h3>
+    <h2>What is FAME-III?</h2><p>FAME stands for Faster Adoption and Manufacturing of (Hybrid &) Electric Vehicles. FAME-III is the Indian government's third phase of EV subsidy programme, under the National Electric Mobility Mission Plan. It provides a direct purchase incentive for certified electric vehicles, deducted at the point of sale.</p>
     <h2>How much subsidy will I get?</h2><p>Under FAME-III, electric scooters receive a subsidy of <strong>₹10,000 per kWh of battery capacity</strong>, capped at 15% of the vehicle's cost. For most EV scooters with 2.5–5 kWh batteries, this means effective subsidies of <strong>₹10,000–25,000</strong>.</p>
     <h2>Which scooters qualify?</h2><p>To qualify for FAME-III, an electric scooter must be manufactured in India (minimum 50% local content), have a maximum speed of at least 40 km/h, and be certified by the testing agency. Currently qualifying scooters include the Ola S1 series, Ather 450 series, TVS iQube, and most Hero Vida models.</p>
     <div class="callout"><h4>How to claim</h4><p>You don't need to claim separately. When buying a qualifying scooter, your dealer should automatically deduct the FAME-III subsidy from the ex-showroom price and show it clearly on your invoice. If they don't, ask explicitly — some dealers may not proactively mention it.</p></div>`

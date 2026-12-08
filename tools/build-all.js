@@ -25,6 +25,7 @@ function serve(port) {
   run('node tools/card-images.js'); // square thumbnails, only rebuilt when a photo changes
   run('node tools/build-data.js');
   run('node tools/minify-assets.js'); // data.js just changed
+  run('node tools/bake-facts.js'); // counts and dates marked data-sw go into the HTML itself, not only via JS
   run('node tools/build-banners.js');
   run('node build-guide-pages.js');
   run('node tools/build-brand-vs.js'); // ola-vs-ather and the other brand pairs
@@ -33,7 +34,11 @@ function serve(port) {
   run('node build-schema.js');
   run('node build-llms.js');
   const srv = serve(8877);
-  try { run('node prerender.js'); } finally { srv.kill(); }
+  try {
+    run('node prerender.js');
+    // listings.html ships its first page of cards and the real count (not "Showing 0") to non-JS readers
+    try { run('node tools/bake-listings.js'); } catch (e) { console.log('bake-listings failed, listings.html left as it was'); }
+  } finally { srv.kill(); }
   if (!process.argv.includes('--no-i18n') && fs.existsSync('tools/i18n-build.js')) {
     run('node tools/i18n-patterns.js');
     run('node tools/i18n-build.js');

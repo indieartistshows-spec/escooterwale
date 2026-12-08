@@ -1,0 +1,33 @@
+# Nothing is ever removed from the site. On every push to main that changes pages, compares them with
+# the commit before and fails (GitHub emails the owner) if any text is no longer anywhere on the site,
+# or a page was deleted without a redirect. The weekly update runs the same check before it publishes
+# and keeps last week's page instead (tools/weekly-guard.js).
+name: Content guard
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Text that left the site
+        run: |
+          if ! node tools/content-guard.js --base HEAD~1 --json /tmp/cg.json > /tmp/cg.log; then
+            cat /tmp/cg.log
+            echo "::error title=Content removed::$(grep -E '^(REMOVED|DELETED)' /tmp/cg.log | head -5 | tr '\n' ' ')"
+            exit 1
+          fi
+          cat /tmp/cg.log
+          grep -q '^UNLINKED' /tmp/cg.log && echo "::warning title=Content moved without a link::$(grep '^UNLINKED' /tmp/cg.log | head -3 | tr '\n' ' ')" || true

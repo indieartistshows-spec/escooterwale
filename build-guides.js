@@ -131,6 +131,7 @@ const SIDEBAR_SUBSIDY = `
     <a href="/guide-subsidy-deadlines" class="toc-link">Subsidy deadlines 2026</a>
     <a href="/guide-subsidy-eligibility" class="toc-link">Which scooters qualify</a>
     <a href="/guide-subsidy-claim" class="toc-link">How to claim, step by step</a>
+    <a href="/guide-subsidy-history" class="toc-link">Subsidy history, FAME to PM E-DRIVE</a>
   </div>
   <div class="sidebar-card">
     <h4>Other guides</h4>

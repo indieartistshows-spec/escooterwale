@@ -16,6 +16,9 @@
         last week's site (<prevSiteDir>, a git worktree of the previous
         commit). A page whose layout jumps (more than 60% of pixels or
         height changing by more than 40%) is put back to last week's file.
+     3. Content check (tools/content-guard.js): nothing is ever removed. A page
+        whose text would no longer be anywhere on the site, or a page deleted
+        without a redirect, is put back to last week's file.
    Writes automation/out/guard.json for the weekly summary.
    ============================================================ */
 const fs = require('fs'), path = require('path');
@@ -68,6 +71,11 @@ async function checkPages(prevDir) {
     let prev = null; try { prev = textOf(sh(`git show HEAD:"${f}"`)); } catch (e) {}
     if (prev && prev.length > 2000 && t.length < prev.length * 0.5) restore(f, `lost ${Math.round((1 - t.length / prev.length) * 100)}% of its text`);
   }
+  // 3. nothing is ever removed: text that left a page must still be on the site (tools/content-guard.js)
+  const cg = require('./content-guard').check({ base: 'HEAD' });
+  report.content = { failed: cg.failed.length, deletedPages: cg.deletedPages, warned: cg.warned.map(w => ({ file: w.file, count: w.count, example: w.unlinked[0] })) };
+  for (const f of cg.failed) if (!report.pages.restored.some(r => r.file === f.file)) restore(f.file, `${f.lostCount} piece(s) of text would leave the site, e.g. "${f.lost[0].slice(0, 80)}"`);
+  for (const d of cg.deletedPages) restore(d, 'page deleted with no redirect');
   if (prevDir && fs.existsSync(prevDir)) await visual(prevDir);
   save();
   console.log(`page check: ${report.pages.checked} changed pages checked, ${report.pages.restored.length} put back to last week`);
