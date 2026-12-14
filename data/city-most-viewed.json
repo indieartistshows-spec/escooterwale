@@ -1,10 +1,54 @@
 {
  "_note": "Most visited scooters per city, ranked (ties broken by ScootScore). A city page shows its #1 first only when it has at least minVisits visits; otherwise it keeps the default order. Seeded from the GA export of 22 to 28 Oct 2026 (sessions landing on a model or comparison page, by city); refreshed every Monday from GA scooter_view events by city (automation/ga-most-viewed.js).",
  "minVisits": 2,
- "from": "2026-11-09",
- "to": "2026-12-06",
- "updated": "2026-12-07",
+ "from": "2026-11-16",
+ "to": "2026-12-13",
+ "updated": "2026-12-14",
  "cities": {
+  "chennai": [
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 17
+   },
+   {
+    "id": "ampere-magnus-g-max-3point0-kwh",
+    "visits": 17
+   },
+   {
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 15
+   },
+   {
+    "id": "ather-energy-rizta-z-3point7-kwh",
+    "visits": 11
+   },
+   {
+    "id": "ola-electric-s1-pro-4-kwh",
+    "visits": 11
+   }
+  ],
+  "pune": [
+   {
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 18
+   },
+   {
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 18
+   },
+   {
+    "id": "ather-energy-rizta-z-3point7-kwh",
+    "visits": 16
+   },
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 14
+   },
+   {
+    "id": "ather-energy-rizta-s-2point9-kwh",
+    "visits": 11
+   }
+  ],
   "hyderabad": [
    {
     "id": "ather-energy-450x-3point7-kwh",
@@ -12,194 +56,172 @@
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 17
+    "visits": 15
+   },
+   {
+    "id": "ather-energy-rizta-z-3point7-kwh",
+    "visits": 14
    },
    {
     "id": "bajaj-chetak-chetak-3501-3point5-kwh",
-    "visits": 16
+    "visits": 13
    },
    {
     "id": "tvs-motor-iqube-2point2-kwh",
-    "visits": 10
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 9
-   }
-  ],
-  "bangalore": [
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 14
-   },
-   {
-    "id": "ather-energy-450x-3point7-kwh",
     "visits": 12
-   },
-   {
-    "id": "hero-vida-vx2-plus-3point4-kwh",
-    "visits": 11
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 10
-   },
-   {
-    "id": "ampere-magnus-g-max-3point0-kwh",
-    "visits": 10
-   }
-  ],
-  "chennai": [
-   {
-    "id": "ather-energy-450x-3point7-kwh",
-    "visits": 14
-   },
-   {
-    "id": "ampere-magnus-g-max-3point0-kwh",
-    "visits": 14
-   },
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 12
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 8
-   },
-   {
-    "id": "ola-electric-s1-proplus-5point2-kwh",
-    "visits": 8
    }
   ],
   "ahmedabad": [
    {
     "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 12
-   },
-   {
-    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
-    "visits": 12
-   },
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 10
-   },
-   {
-    "id": "ather-energy-rizta-s-2point9-kwh",
-    "visits": 9
-   },
-   {
-    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
-    "visits": 9
-   }
-  ],
-  "pune": [
-   {
-    "id": "ather-energy-450x-3point7-kwh",
-    "visits": 15
-   },
-   {
-    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
-    "visits": 13
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 11
-   },
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 11
-   },
-   {
-    "id": "ather-energy-rizta-s-2point9-kwh",
-    "visits": 10
-   }
-  ],
-  "delhi": [
-   {
-    "id": "ampere-magnus-g-max-3point0-kwh",
     "visits": 14
    },
    {
-    "id": "ather-energy-450x-3point7-kwh",
+    "id": "ather-energy-rizta-s-2point9-kwh",
+    "visits": 14
+   },
+   {
+    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
+    "visits": 14
+   },
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 13
+   },
+   {
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 10
+   }
+  ],
+  "bangalore": [
+   {
+    "id": "ather-energy-rizta-z-3point7-kwh",
     "visits": 13
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 13
+   },
+   {
+    "id": "ather-energy-rizta-s-2point9-kwh",
+    "visits": 12
+   },
+   {
+    "id": "ather-energy-450x-3point7-kwh",
     "visits": 11
    },
    {
     "id": "hero-vida-vx2-plus-3point4-kwh",
-    "visits": 10
-   },
-   {
-    "id": "okinawa-r30-0point8-kwh",
-    "visits": 10
-   }
-  ],
-  "lucknow": [
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
     "visits": 11
-   },
-   {
-    "id": "ola-electric-s1-pro-4-kwh",
-    "visits": 5
-   },
-   {
-    "id": "ampere-magnus-g-max-3point0-kwh",
-    "visits": 5
-   },
-   {
-    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
-    "visits": 4
-   },
-   {
-    "id": "ather-energy-450x-3point7-kwh",
-    "visits": 3
    }
   ],
   "kolkata": [
    {
     "id": "hero-vida-v2-pro-3point94-kwh",
-    "visits": 10
+    "visits": 11
    },
    {
     "id": "ather-energy-450x-3point7-kwh",
-    "visits": 6
+    "visits": 8
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
     "visits": 4
    },
    {
-    "id": "hero-vida-vx2-plus-4point4-kwh",
+    "id": "ather-energy-konarc-s-125-2point7-kwh",
     "visits": 4
    },
    {
-    "id": "ola-electric-s1-pro-4-kwh",
-    "visits": 3
+    "id": "ampere-magnus-g-max-3point0-kwh",
+    "visits": 4
    }
   ],
   "jaipur": [
    {
-    "id": "ather-energy-konarc-s-100-2point1-kwh",
-    "visits": 9
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 10
    },
    {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 7
+    "id": "ather-energy-konarc-s-100-2point1-kwh",
+    "visits": 8
    },
    {
     "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 7
+   },
+   {
+    "id": "ola-electric-s1-x-3-kwh",
     "visits": 6
    },
    {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 5
+    "id": "ather-energy-rizta-s-2point9-kwh",
+    "visits": 6
+   }
+  ],
+  "lucknow": [
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 10
    },
    {
     "id": "ola-electric-s1-pro-4-kwh",
+    "visits": 7
+   },
+   {
+    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
+    "visits": 6
+   },
+   {
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 5
+   },
+   {
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 5
+   }
+  ],
+  "delhi": [
+   {
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 11
+   },
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 11
+   },
+   {
+    "id": "ampere-magnus-g-max-3point0-kwh",
+    "visits": 10
+   },
+   {
+    "id": "hero-vida-vx2-plus-3point4-kwh",
+    "visits": 9
+   },
+   {
+    "id": "okinawa-r30-0point8-kwh",
+    "visits": 9
+   }
+  ],
+  "indore": [
+   {
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 9
+   },
+   {
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 8
+   },
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 6
+   },
+   {
+    "id": "ola-electric-s1-pro-4-kwh",
+    "visits": 5
+   },
+   {
+    "id": "tvs-motor-iqube-s-3point5-kwh",
     "visits": 5
    }
   ],
@@ -210,59 +232,59 @@
    },
    {
     "id": "ola-electric-s1-pro-4-kwh",
+    "visits": 9
+   },
+   {
+    "id": "ather-energy-rizta-z-3point7-kwh",
     "visits": 8
+   },
+   {
+    "id": "ather-energy-rizta-s-2point9-kwh",
+    "visits": 7
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 8
-   },
-   {
-    "id": "ampere-magnus-g-max-3point0-kwh",
-    "visits": 8
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 5
+    "visits": 7
    }
   ],
-  "indore": [
+  "nagpur": [
    {
     "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 7
+   },
+   {
+    "id": "ather-energy-rizta-s-2point9-kwh",
     "visits": 6
    },
    {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 4
+   },
+   {
+    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
+    "visits": 4
+   },
+   {
     "id": "ather-energy-450x-3point7-kwh",
-    "visits": 5
-   },
-   {
-    "id": "tvs-motor-iqube-s-3point5-kwh",
-    "visits": 5
-   },
-   {
-    "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 3
-   },
-   {
-    "id": "ola-electric-s1-proplus-5point2-kwh",
-    "visits": 3
+    "visits": 2
    }
   ],
   "patna": [
    {
+    "id": "hero-vida-vx2-plus-3point4-kwh",
+    "visits": 7
+   },
+   {
     "id": "ampere-magnus-g-max-3point0-kwh",
-    "visits": 6
+    "visits": 7
    },
    {
     "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 5
-   },
-   {
-    "id": "hero-vida-vx2-plus-3point4-kwh",
-    "visits": 5
+    "visits": 6
    },
    {
     "id": "ather-energy-450x-3point7-kwh",
-    "visits": 4
+    "visits": 5
    },
    {
     "id": "ola-electric-s1-x-2-kwh",
@@ -279,82 +301,60 @@
     "visits": 6
    },
    {
+    "id": "okinawa-r30-0point8-kwh",
+    "visits": 4
+   },
+   {
     "id": "ather-energy-rizta-s-2point9-kwh",
     "visits": 3
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
     "visits": 3
+   }
+  ],
+  "bhopal": [
+   {
+    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
+    "visits": 5
    },
    {
-    "id": "okinawa-r30-0point8-kwh",
+    "id": "ather-energy-450x-3point7-kwh",
+    "visits": 4
+   },
+   {
+    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "visits": 3
+   },
+   {
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
+    "visits": 3
+   },
+   {
+    "id": "bajaj-chetak-chetak-3001-3point0-kwh",
     "visits": 3
    }
   ],
   "bhubaneswar": [
    {
     "id": "ather-energy-rizta-z-3point7-kwh",
-    "visits": 4
+    "visits": 5
+   },
+   {
+    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
+    "visits": 5
    },
    {
     "id": "tvs-motor-iqube-st-5point3-kwh",
     "visits": 4
    },
-   {
-    "id": "ather-energy-rizta-s-2point9-kwh",
-    "visits": 3
-   },
-   {
-    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
-    "visits": 3
-   },
-   {
-    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
-    "visits": 3
-   }
-  ],
-  "nagpur": [
    {
     "id": "bajaj-chetak-chetak-3501-3point5-kwh",
     "visits": 4
    },
    {
-    "id": "ather-energy-rizta-s-2point9-kwh",
-    "visits": 3
-   },
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 3
-   },
-   {
-    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
-    "visits": 3
-   },
-   {
-    "id": "ather-energy-konarc-s-161-3point5-kwh",
-    "visits": 2
-   }
-  ],
-  "bhopal": [
-   {
-    "id": "ather-energy-450x-3point7-kwh",
-    "visits": 3
-   },
-   {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
-    "visits": 2
-   },
-   {
-    "id": "ather-energy-rizta-s-3point5-kwh",
-    "visits": 2
-   },
-   {
-    "id": "bajaj-chetak-chetak-3503-3point5-kwh",
-    "visits": 2
-   },
-   {
-    "id": "hero-vida-vx2-plus-3point4-kwh",
-    "visits": 2
+    "id": "hero-vida-vx2-plus-4point4-kwh",
+    "visits": 4
    }
   ],
   "chandigarh": [
@@ -363,20 +363,20 @@
     "visits": 3
    },
    {
-    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
-    "visits": 3
-   },
-   {
     "id": "ola-electric-s1-pro-4-kwh",
     "visits": 2
    },
    {
-    "id": "tvs-motor-iqube-st-5point3-kwh",
+    "id": "bajaj-chetak-chetak-3501-3point5-kwh",
     "visits": 2
    },
    {
     "id": "ampere-magnus-g-max-3point0-kwh",
     "visits": 2
+   },
+   {
+    "id": "ola-electric-s1-proplus-5point2-kwh",
+    "visits": 1
    }
   ]
  }

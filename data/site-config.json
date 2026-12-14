@@ -3,6 +3,29 @@
   "headlineCityReason": "No default city since 28 Oct 2026 (GK): prices show national ex-showroom until the visitor picks a city, so city demand in GA is not skewed by a default.",
   "headlineHistory": [
     {
+      "week": "2026-12-14",
+      "leader": "hyderabad",
+      "users": {
+        "hyderabad": 470,
+        "chennai": 420,
+        "pune": 391,
+        "bangalore": 319,
+        "ahmedabad": 319,
+        "delhi": 342,
+        "jaipur": 231,
+        "mumbai": 212,
+        "lucknow": 189,
+        "kolkata": 191,
+        "indore": 181,
+        "patna": 146,
+        "bhubaneswar": 142,
+        "surat": 124,
+        "nagpur": 100,
+        "bhopal": 81,
+        "chandigarh": 31
+      }
+    },
+    {
       "week": "2026-12-07",
       "leader": "hyderabad",
       "users": {
@@ -190,7 +213,7 @@
       }
     }
   ],
-  "dataUpdated": "2026-12-07",
+  "dataUpdated": "2026-12-14",
   "langMinCoverage": 0.98,
   "langsLive_note": "A language goes live automatically once 98% of site text is translated. langsForceLive / langsBlocked override.",
   "langsForceLive": [
