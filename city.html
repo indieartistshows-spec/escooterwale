@@ -15,16 +15,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
 <title id="pgTitle">Electric Scooter Price by City 2026</title>
-<meta property="og:image" content="https://www.escooterwale.in/images/og/city.jpg?v=a5bef629"/>
+<meta property="og:image" content="https://www.escooterwale.in/images/og/city.jpg?v=5a7362ef"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="EScooterwale"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://www.escooterwale.in/images/og/city.jpg?v=a5bef629"/>
+<meta name="twitter:image" content="https://www.escooterwale.in/images/og/city.jpg?v=5a7362ef"/>
 <meta name="description" id="pgDesc" content="Pick your city for the on-road price of every electric scooter, the state EV subsidy and road tax, the most viewed scooters there, and dealers near you."/>
 <meta name="keywords" content="electric scooter mumbai, ev scooter price mumbai, ev dealer mumbai, electric scooter bangalore, ev scooter delhi price"/>
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/city"/>
-<link rel="stylesheet" href="/min/styles.css?v=d20a9c97"/>
+<link rel="stylesheet" href="/min/styles.css?v=a9c596ae"/>
 <style>
 .city-hero{background:var(--ink);padding:48px 0 36px;background-size:cover;background-position:center;position:relative}
 .city-hero::before{content:'';position:absolute;inset:0;background:rgba(13,17,23,.85)}
@@ -231,10 +231,10 @@
 <div id="compareTrayMount"></div>
 </div>
 
-<script src="/min/data.js?v=54348ffc"></script>
+<script src="/min/data.js?v=d05b4087"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=aa82c4d8"></script>
+<script src="/min/components.js?v=ea7f37e9"></script>
 <script>
 document.getElementById('navMount').innerHTML=navHTML('');
 document.getElementById('footerMount').innerHTML=footerHTML();
@@ -327,7 +327,7 @@ function loadCity(cityId){
     return {s,ex,on:cp?cp.onRoad:onRoadIn(ex,stateId)};
   }).sort((a,b)=>a.ex-b.ex);
   document.getElementById('cityPriceTable').innerHTML=`<thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road (approx.)</th><th>Real range</th></tr></thead><tbody>`+
-    rowsP.map(r=>`<tr><td><a href="/scooters/${r.s.id}">${r.s.fullName}</a></td><td>${inrC(r.ex)}</td><td class="amt">${inrC(r.on)}</td><td>${r.s.realRange}</td></tr>`).join('')+`</tbody>`;
+    rowsP.map(r=>`<tr><td><a href="/scooters/${r.s.id}">${r.s.fullName}</a></td><td>${inrC(r.ex)}</td><td class="amt">${inrC(r.on)}</td><td>${r.s.realRange} ${rrTag(r.s)}</td></tr>`).join('')+`</tbody>`;
   document.getElementById('priceNote').textContent=`On-road is our estimate for ${c.name}: ex-showroom plus ${rtLabel==='Exempt'?'no road tax (EVs are exempt in '+st.name+')':(rtLabel==='Unconfirmed'?'road tax, which we could not confirm for '+st.name+' (ask the RTO or dealer)':rtLabel+' road tax')}, first-year insurance and handling. Registration is free for EVs. Prices updated ${fmtDate(SW_CONFIG.dataUpdated)}.`;
 
   // Direct answer at the top, FAQ at the bottom (with FAQPage schema), and a sharper meta description

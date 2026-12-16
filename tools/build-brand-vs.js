@@ -52,7 +52,7 @@ for (const [[ia, sa, na, ta], [ib, sb, nb, tb]] of PAIRS) {
   const higher = A.best.score >= B.best.score ? [na, A] : [nb, B];
   const tie = (x, y) => x === y;
 
-  const row = s => `      <tr><td><a href="/scooters/${s.id}">${s.fullName}</a></td><td class="amt">${inr(s.price)}</td><td>${s.onRoadDisplay}</td><td>${s.battery}</td><td>${s.range}</td><td>${range(s.realRange)}</td><td>${s.speed}</td><td>${s.score}/10</td></tr>`;
+  const row = s => `      <tr><td><a href="/scooters/${s.id}">${s.fullName}</a></td><td class="amt">${inr(s.price)}</td><td>${s.onRoadDisplay}</td><td>${s.battery}</td><td>${s.range}</td><td>${range(s.realRange)} ${G.rrTag(s)}</td><td>${s.speed}</td><td>${s.score}/10</td></tr>`;
   const table = (name, S) => `
   <h2>${name} electric scooters: all ${S.n} models</h2>
   <div style="overflow-x:auto">

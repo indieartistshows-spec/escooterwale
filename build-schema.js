@@ -106,7 +106,7 @@ inject('listings.html', [ORG, WEBSITE,
           additionalProperty: [
             { '@type': 'PropertyValue', name: 'Battery capacity', value: s.battery },
             { '@type': 'PropertyValue', name: 'Claimed range (IDC)', value: s.range },
-            { '@type': 'PropertyValue', name: 'Real-world range', value: s.realRange },
+            { '@type': 'PropertyValue', name: 'Real-world range', value: s.realRange, description: s.realRangeEstimated ? 'Estimated by EScooterwale from the claimed range, not yet tested' : 'Tested by EScooterwale' },
             { '@type': 'PropertyValue', name: 'Top speed', value: s.speed },
             { '@type': 'PropertyValue', name: 'Charging time', value: s.charging },
             { '@type': 'PropertyValue', name: 'Kerb weight', value: s.weight },

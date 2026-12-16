@@ -512,7 +512,7 @@ const priceRows = byPrice.map(r => {
         <td>${inr(r.onRoad)}</td>
         <td>₹${r.emiFrom.toLocaleString('en-IN')}/mo</td>
         <td>${r.battery}</td>
-        <td>${r.realRange}</td>
+        <td>${r.realRange} ${G.rrTag(r)}</td>
         <td>${sub.eligible ? inr(sub.amount) : '—'}</td>
       </tr>`;
 }).join('\n');
@@ -534,7 +534,7 @@ const priceGlanceHTML = (h = 'h2') => `<section class="sw-price-glance">
   <${h}>Electric scooter price list today</${h}>
   <p class="sw-upd">Prices updated <strong>${UPDATED}</strong>. The ${popular.length} most viewed scooters last week, cheapest first.</p>
   <div class="lu-scroll"><table class="lu-t"><thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from</th><th>Real range</th><th>EMI from</th></tr></thead><tbody>
-${popular.map(s => `    <tr><td><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></td><td class="amt">${inr(s.nationalPrice || s.price)}</td><td>${inr(s.onRoad)}</td><td>${sp(s.realRange)}</td><td>${inr(s.emiFrom)}/mo</td></tr>`).join('\n')}
+${popular.map(s => `    <tr><td><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></td><td class="amt">${inr(s.nationalPrice || s.price)}</td><td>${inr(s.onRoad)}</td><td>${sp(s.realRange)} ${G.rrTag(s)}</td><td>${inr(s.emiFrom)}/mo</td></tr>`).join('\n')}
   </tbody></table></div>
   <p class="sw-more"><a href="/electric-scooter-price">See the electric scooter price of all ${SCOOTERS_DB.length} models</a></p>
 </section>`;
@@ -574,7 +574,7 @@ const band = (label, lo, hi) => {
   const cheapest = list[0], best = [...list].sort((a, b) => b.score - a.score)[0];
   return `  <h3>${label} <span style="font-weight:500;color:var(--ink-3);font-size:15px">(${list.length} models)</span></h3>
   <p>Cheapest is the <a href="/scooters/${cheapest.id}">${cheapest.brand} ${cheapest.name}</a> at ${inr(cheapest.price)}. Highest ScootScore in this band is the <a href="/scooters/${best.id}">${best.brand} ${best.name}</a> at ${best.score}/10, ${inr(best.price)}.</p>
-  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
+  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range (${s.realRangeEstimated ? 'estimated' : 'tested by us'}), ScootScore ${s.score}</li>`).join('')}</ul>`;
 };
 
 page({

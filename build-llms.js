@@ -65,7 +65,7 @@ const rows = SCOOTERS_DB.map(s => [
   `- EMI from: ₹${s.emiFrom}/month`,
   `- Battery: ${s.battery}`,
   `- Claimed range (IDC): ${s.range}`,
-  `- Real-world range (EScooterwale estimate): ${s.realRange}`,
+  `- Real-world range (${s.realRangeEstimated ? 'EScooterwale estimate, not yet tested' : 'tested by EScooterwale'}): ${s.realRange}`,
   `- Top speed: ${s.speed}`,
   `- Charging time: ${s.charging}`,
   `- Kerb weight: ${s.weight}`,

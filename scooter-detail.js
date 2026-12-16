@@ -153,7 +153,8 @@ function buildSpecTable(s){
   const bat = {};
   if(s.battery) bat['Battery Capacity'] = s.battery;
   if(s.range) bat['Claimed Range (IDC)'] = s.range + ' ★';
-  if(s.realRange) bat['Real-World Range'] = s.realRange;
+  if(s.realRange) bat['Real-World Range'] = s.realRange + (rrEst(s) ? ' (estimated)' : ' (tested by us)');
+  if(s.realRange) bat['How we got the real range'] = rrEst(s) ? RR_NOTE : 'Measured on our own test ride.';
   if(s.charging) bat['Charging Time (0–80%)'] = s.charging;
   if(s.specs?.battery?.['Charge time']||s.specs?.battery?.['Charging time']) bat['Full Charge Time'] = s.specs.battery['Charge time']||s.specs.battery['Charging time'];
   if(s.specs?.battery?.['Charger type']) bat['Charger Type'] = s.specs.battery['Charger type'];
@@ -347,7 +348,7 @@ function hydratePage(id){
   // Metrics
   document.getElementById('dMetrics').innerHTML=`
     <div class="metric"><div class="metric-val">${s.range}</div><div class="metric-label">Claimed range</div></div>
-    <div class="metric"><div class="metric-val">${s.realRange}</div><div class="metric-label">Real-world range</div></div>
+    <div class="metric"><div class="metric-val">${s.realRange}</div><div class="metric-label">${rrLabel(s)}</div></div>
     <div class="metric"><div class="metric-val">${s.speed}</div><div class="metric-label">Top speed</div></div>
     <div class="metric"><div class="metric-val">${s.charging}</div><div class="metric-label">Fast charge</div></div>
     <div class="metric"><div class="metric-val">${s.bootSpace||'—'}</div><div class="metric-label">Boot space</div></div>

@@ -147,7 +147,9 @@ const SIDEBAR_SUBSIDY = `
     <a href="/compare"><button class="btn btn-primary btn-full">Compare now →</button></a>
   </div>`;
 
-module.exports = { page, SHELL, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB };
+// real range tested by us or estimated (same markup as components.js rrTag)
+const rrTag = s => `<small class="rr-tag${s.realRangeEstimated ? ' rr-est' : ''}">${s.realRangeEstimated ? 'Estimated' : 'Tested'}</small>`;
+module.exports = { rrTag, page, SHELL, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB };
 
 if (require.main === module) {
   require('./build-guide-pages.js');

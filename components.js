@@ -120,6 +120,13 @@ function brandLogoHTML(slug, sz=28){
 }
 
 // ── SCOOTER CARD HTML (CarWale-style, ScootScore prominent) ──
+// Real range: our own test, or an estimate until we test it (data/scooters.json realRangeEstimated)
+function rrEst(s){return !!(s&&s.realRangeEstimated)}
+function rrLabel(s){return rrEst(s)?'Real range, estimated':'Real range, tested by us'}
+function rrShort(s){return rrEst(s)?'Estimated range':'Tested range'}
+function rrTag(s){return `<small class="rr-tag${rrEst(s)?' rr-est':''}">${rrEst(s)?'Estimated':'Tested'}</small>`}
+const RR_NOTE='Worked out from the claimed range. Not yet tested by us.';
+
 function scooterCardHTML(s, opts={}){
   const {showCompare=true, extraClass=''} = opts;
   const score = s.score||0;
@@ -159,7 +166,7 @@ function scooterCardHTML(s, opts={}){
       <div class="sc-specs-grid">
         <div class="sc-spec-item">
           <div class="sc-spec-val">${s.realRange||s.range||'—'}</div>
-          <div class="sc-spec-key">Real Range</div>
+          <div class="sc-spec-key">${rrShort(s)}</div>
         </div>
         <div class="sc-spec-item">
           <div class="sc-spec-val">${s.speed||'—'}</div>
@@ -470,7 +477,7 @@ function lineupHTML(brandSlug, currentId){
   const fam=(N.families||[]).filter(f=>ms.some(s=>s.id.includes(f.match)));
   return `<section class="lu"><h2 class="lu-h">Which ${bn} should you buy?</h2><p class="lu-sub">Every model side by side, with our real range figures. Pick by the way you ride.</p>
   <div class="lu-scroll"><table class="lu-t"><thead><tr><th>Model</th><th>Ex-showroom</th><th>Real range</th><th>Top speed</th><th>Boot</th></tr></thead><tbody>
-  ${ms.map(s=>`<tr${s.id===currentId?' class="lu-cur"':''}><td>${link(s)}</td><td>${s.priceDisplay}</td><td>${(s.realRange||'').replace(/\s*[–—-]\s*/,' to ')}</td><td>${s.speed}</td><td>${s.bootSpace}</td></tr>`).join('')}
+  ${ms.map(s=>`<tr${s.id===currentId?' class="lu-cur"':''}><td>${link(s)}</td><td>${s.priceDisplay}</td><td>${(s.realRange||'').replace(/\s*[–—-]\s*/,' to ')} ${rrTag(s)}</td><td>${s.speed}</td><td>${s.bootSpace}</td></tr>`).join('')}
   </tbody></table></div>
   <div class="lu-picks">${quick.map(([l,s])=>`<div class="lu-pick"><span>${l}</span>${link(s)}</div>`).join('')}</div>
   ${fam.length?`<div class="lu-fam">${fam.map(f=>`<div class="lu-fam-i"><b translate="no">${f.name}</b><span>${f.text}</span></div>`).join('')}</div>`:''}
@@ -549,7 +556,7 @@ function brandPriceHTML(brand, models){
     <p>${ms.length>1?`${short} sells ${ms.length} electric scooters in India, priced from <strong>${lo.nationalPriceDisplay||lo.priceDisplay}</strong> to <strong>${hi.nationalPriceDisplay||hi.priceDisplay}</strong> ex-showroom.`:`${short} sells one electric scooter in India, priced at <strong>${lo.nationalPriceDisplay||lo.priceDisplay}</strong> ex-showroom.`} On-road prices start around ${lo.onRoadDisplay}, depending on your state's road tax.</p>
     ${ms.length>1?`<div class="sw-tops"><div class="sw-top"><span>Top model</span>${link(hi)}<b>${hi.nationalPriceDisplay||hi.priceDisplay}</b></div><div class="sw-top"><span>Cheapest model</span>${link(lo)}<b>${lo.nationalPriceDisplay||lo.priceDisplay}</b></div><div class="sw-top"><span>Longest claimed range</span>${link(ms.reduce((a,b)=>parseFloat(b.range)>parseFloat(a.range)?b:a))}<b>${ms.reduce((a,b)=>parseFloat(b.range)>parseFloat(a.range)?b:a).range}</b></div></div>`:''}
     <div class="lu-scroll" style="margin-top:14px"><table class="lu-t"><thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from</th><th>Battery</th><th>Claimed range</th><th>Real range</th><th>Top speed</th><th>PM E-DRIVE subsidy</th></tr></thead><tbody>
-    ${ms.slice().reverse().map(s=>`<tr><td>${link(s)}</td><td>${s.nationalPriceDisplay||s.priceDisplay}</td><td>${s.onRoadDisplay}</td><td>${s.battery}</td><td>${s.range}</td><td>${span(s.realRange)}</td><td>${s.speed}</td><td>${s.subsidy&&s.subsidy.eligible?'₹'+Number(s.subsidy.amount).toLocaleString('en-IN'):'None'}</td></tr>`).join('')}
+    ${ms.slice().reverse().map(s=>`<tr><td>${link(s)}</td><td>${s.nationalPriceDisplay||s.priceDisplay}</td><td>${s.onRoadDisplay}</td><td>${s.battery}</td><td>${s.range}</td><td>${span(s.realRange)} ${rrTag(s)}</td><td>${s.speed}</td><td>${s.subsidy&&s.subsidy.eligible?'₹'+Number(s.subsidy.amount).toLocaleString('en-IN'):'None'}</td></tr>`).join('')}
     </tbody></table></div>
     ${brandCityOnroadHTML(models)}
     <p style="margin-top:12px">Compare ${short} with every other <a href="${lp}/electric-scooter-price">electric scooter price</a> in India, or see the <a href="${lp}/best/under-1-lakh">best electric scooters under ₹1 lakh</a>.</p>

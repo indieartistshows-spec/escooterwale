@@ -1068,3 +1068,6 @@ html:not([lang="en"]) [data-en-only]{display:none!important}
 #brandOnroadOut{margin:0 0 28px;padding:16px 18px;border:1px solid var(--g-mid,#bbf0d6);background:var(--g-tint,#edfbf4);border-radius:var(--r-lg,16px);font-size:15px;line-height:1.65;color:var(--ink-2)}
 #brandOnroadOut p a{color:var(--g-dim);text-decoration:underline;text-underline-offset:2px}
 .brand-page-lead,#swLeadMount[data-lead-kind="brand"]{margin-bottom:8px}
+/* real range tested by us / estimated (components.js rrTag) */
+.rr-tag{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;line-height:1.5;letter-spacing:.02em;white-space:nowrap;vertical-align:middle;background:var(--g-dim,#e6f6ee);color:var(--g,#16a663)}
+.rr-tag.rr-est{background:var(--surf-2,#f1f3f5);color:var(--ink-3,#555)}

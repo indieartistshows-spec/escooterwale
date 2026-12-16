@@ -25,7 +25,7 @@
    ============================================================ */
 const fs = require('fs');
 const G = require('./build-guides.js');
-const { page, BASE, inr, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY } = G;
+const { page, BASE, inr, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, rrTag } = G;
 const D = require('./data.js');
 const S = D.SCOOTERS_DB, SUB = D.SUBSIDY;
 
@@ -43,7 +43,7 @@ const emiAt = (p, months, ratePct) => { const r = ratePct / 1200; return Math.ro
 const EM = SUB.emiModel || { months: 48, annualRatePct: 12 };
 
 const specTable = list => `<div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from</th><th>Battery</th><th>Real range</th><th>Claimed range</th><th>Top speed</th></tr></thead><tbody>
-${list.map(s => `<tr><td>${link(s)}</td><td class="amt">${inr(ex(s))}</td><td>${inr(s.onRoad)}</td><td>${s.battery}</td><td>${sp(s.realRange)}</td><td>${s.range}</td><td>${s.speed}</td></tr>`).join('\n')}
+${list.map(s => `<tr><td>${link(s)}</td><td class="amt">${inr(ex(s))}</td><td>${inr(s.onRoad)}</td><td>${s.battery}</td><td>${sp(s.realRange)} ${rrTag(s)}</td><td>${s.range}</td><td>${s.speed}</td></tr>`).join('\n')}
 </tbody></table></div>`;
 
 const TOKENS = {
@@ -56,7 +56,7 @@ const TOKENS = {
   table: ids => specTable(ids.split(',').map(byId)),
   'realrange-table': km => { const list = S.filter(s => low(s) >= Number(km)).sort((a, b) => ex(a) - ex(b));
     return `<div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Ex-showroom</th><th>Real range</th><th>Battery</th><th>Charge time</th><th>ScootScore</th></tr></thead><tbody>
-${list.map(s => `<tr><td>${link(s)}</td><td class="amt">${inr(ex(s))}</td><td>${sp(s.realRange)}</td><td>${s.battery}</td><td>${s.charging}</td><td>${s.score}/10</td></tr>`).join('\n')}
+${list.map(s => `<tr><td>${link(s)}</td><td class="amt">${inr(ex(s))}</td><td>${sp(s.realRange)} ${rrTag(s)}</td><td>${s.battery}</td><td>${s.charging}</td><td>${s.score}/10</td></tr>`).join('\n')}
 </tbody></table></div><p style="font-size:13px;color:var(--ink-4)">${list.length} of the ${S.length} scooters on sale. Real range is our own figure, prices updated ${UPDATED}.</p>`; },
   'emi-table': ids => { const list = ids.split(',').map(byId);
     return `<div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Ex-showroom</th><th>No down payment</th><th>₹10,000 down</th><th>20% down</th></tr></thead><tbody>
