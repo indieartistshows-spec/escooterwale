@@ -7,7 +7,9 @@
    quotes of 8 words or more. Numbers are ignored when comparing, so a
    new price or date is not a removal.
 
-   For each piece of text that left a page:
+   Language pages (/hi/ ... /or/) mirror the English pages: on them only
+   text that turned back into English (an untranslated sentence) fails.
+   For each piece of text that left an English page:
    - still on a page this page links to   -> fine (moved, short version + link)
    - still somewhere else on the site     -> warning: add a link to where it lives
    - nowhere on the site any more         -> FAIL: content was removed
@@ -112,8 +114,14 @@ function check({ base = 'HEAD', files = null } = {}) {
     // on a language page, a sentence that was half English last time (untranslated) and is now
     // translated is an improvement, not a removal
     const lang = /^(hi|mr|ta|te|kn|gu|bn|or)\//.test(file);
-    const untranslated = b => lang && /(?:\b[a-z][a-z'-]*\b[ ,.]+){5}/.test(b);
-    const missing = [...prevB].filter(b => !nowB.has(b) && !untranslated(b) && !added.some(a => similar(toks(b), a)));
+    // mostly English words (a quote or a brand name inside a translated sentence is fine)
+    const untranslated = b => { if (!lang) return false; const w = b.split(' '), en = w.filter(x => /^[a-z][a-z'.,:;()-]*$/.test(x)).length;
+      return en >= 5 && en / w.length > 0.6; };
+    // Language pages mirror the English ones, whose own check covers removals; translations get
+    // reworded when the data changes, so on them only flag text that turned back into English.
+    const missing = lang
+      ? [...nowB].filter(b => !prevB.has(b) && untranslated(b) && !/^https?:/.test(b)).map(b => 'now in English: ' + b)
+      : [...prevB].filter(b => !nowB.has(b) && !added.some(a => similar(toks(b), a)));
     const lost = [], unlinked = [];
     for (const b of missing) {
       const homes = where.get(b) || [];
