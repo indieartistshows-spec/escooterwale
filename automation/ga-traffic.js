@@ -35,6 +35,12 @@ function jwt(sa) {
   out.scooterViews = flat(await run({ dateRanges: [{ startDate: '2026-10-19', endDate: '2026-10-25' }], dimensions: [{ name: 'customEvent:brand' }, { name: 'customEvent:model' }],
     metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], limit: 200,
     dimensionFilter: viewFilter(), orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }] }));
+  // most viewed pages: last 28 days and last 7 days, by page path, all visitors
+  out.topPages = {};
+  for (const [name, startDate] of [['last28', '28daysAgo'], ['last7', '7daysAgo']])
+    out.topPages[name] = flat(await run({ dateRanges: [{ startDate, endDate: 'yesterday' }], dimensions: [{ name: 'pagePath' }],
+      metrics: ['screenPageViews', 'activeUsers', 'engagementRate'].map(name => ({ name })), limit: 50,
+      orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }] }));
   fs.mkdirSync('reports', { recursive: true });
   fs.writeFileSync('reports/ga-traffic.json', JSON.stringify(out, null, 1));
   console.log('done');
