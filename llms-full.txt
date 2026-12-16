@@ -1,7 +1,7 @@
 # EScooterwale — full electric scooter dataset for India
 
 Source: https://www.escooterwale.in
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 Models: 78 | Brands: 17
 
 Prices are ex-showroom in Indian rupees unless stated. "Claimed range (IDC)" is the
@@ -176,7 +176,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2370/month
 - Battery: 2 kWh
 - Claimed range (IDC): 108 km
-- Real-world range (EScooterwale estimate): 80–90 km
+- Real-world range (tested by EScooterwale): 80–90 km
 - Top speed: 101 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 105 kg
@@ -195,7 +195,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2739/month
 - Battery: 3 kWh
 - Claimed range (IDC): 176 km
-- Real-world range (EScooterwale estimate): 130–145 km
+- Real-world range (tested by EScooterwale): 130–145 km
 - Top speed: 115 km/h
 - Charging time: 7.3 hrs
 - Kerb weight: 109 kg
@@ -214,7 +214,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3292/month
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
-- Real-world range (EScooterwale estimate): 180–200 km
+- Real-world range (tested by EScooterwale): 180–200 km
 - Top speed: 125 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 113 kg
@@ -233,7 +233,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3423/month
 - Battery: 3 kWh
 - Claimed range (IDC): 176 km
-- Real-world range (EScooterwale estimate): 140–150 km
+- Real-world range (tested by EScooterwale): 140–150 km
 - Top speed: 117 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 109 kg
@@ -252,7 +252,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3950/month
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
-- Real-world range (EScooterwale estimate): 155–165 km
+- Real-world range (tested by EScooterwale): 155–165 km
 - Top speed: 130 km/h
 - Charging time: 4 hrs
 - Kerb weight: 113 kg
@@ -271,7 +271,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4608/month
 - Battery: 5.2 kWh
 - Claimed range (IDC): 320 km
-- Real-world range (EScooterwale estimate): 240–270 km
+- Real-world range (tested by EScooterwale): 240–270 km
 - Top speed: 141 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 118 kg
@@ -290,7 +290,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3213/month
 - Battery: 2.9 kWh
 - Claimed range (IDC): 123 km
-- Real-world range (EScooterwale estimate): 90–105 km
+- Real-world range (tested by EScooterwale): 90–105 km
 - Top speed: 80 km/h
 - Charging time: 6 hrs
 - Kerb weight: 125 kg
@@ -309,7 +309,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4134/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 120–135 km
+- Real-world range (tested by EScooterwale): 120–135 km
 - Top speed: 80 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 119 kg
@@ -328,7 +328,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3581/month
 - Battery: 2.9 kWh
 - Claimed range (IDC): 122 km
-- Real-world range (EScooterwale estimate): 90–105 km
+- Real-world range (tested by EScooterwale): 90–105 km
 - Top speed: 90 km/h
 - Charging time: 5.2 hrs
 - Kerb weight: 108 kg
@@ -347,7 +347,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4292/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 120–135 km
+- Real-world range (tested by EScooterwale): 120–135 km
 - Top speed: 90 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 111.6 kg
@@ -366,7 +366,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹5135/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 165 km
-- Real-world range (EScooterwale estimate): 120–135 km
+- Real-world range (tested by EScooterwale): 120–135 km
 - Top speed: 100 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 111.6 kg
@@ -385,7 +385,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2633/month
 - Battery: 2.1 kWh
 - Claimed range (IDC): 100 km
-- Real-world range (EScooterwale estimate): 72–82 km
+- Real-world range (EScooterwale estimate, not yet tested): 72–82 km
 - Top speed: 70 km/h
 - Charging time: 4 hrs
 - Kerb weight: Not published
@@ -404,7 +404,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3213/month
 - Battery: 2.7 kWh
 - Claimed range (IDC): 125 km
-- Real-world range (EScooterwale estimate): 92–105 km
+- Real-world range (EScooterwale estimate, not yet tested): 92–105 km
 - Top speed: 70 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 126.5 kg
@@ -423,7 +423,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3818/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 120–135 km
+- Real-world range (EScooterwale estimate, not yet tested): 120–135 km
 - Top speed: 70 km/h
 - Charging time: 5.7 hrs
 - Kerb weight: 129 kg
@@ -442,7 +442,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3109/month
 - Battery: 2.3 kWh
 - Claimed range (IDC): 94 km
-- Real-world range (EScooterwale estimate): 70–82 km
+- Real-world range (tested by EScooterwale): 70–82 km
 - Top speed: 68 km/h
 - Charging time: 2.4 hrs
 - Kerb weight: 109 kg
@@ -461,7 +461,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3821/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 145 km
-- Real-world range (EScooterwale estimate): 100–118 km
+- Real-world range (tested by EScooterwale): 100–118 km
 - Top speed: 82 km/h
 - Charging time: 3.8 hrs
 - Kerb weight: 119.1 kg
@@ -480,7 +480,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4711/month
 - Battery: 5.3 kWh
 - Claimed range (IDC): 212 km
-- Real-world range (EScooterwale estimate): 155–175 km
+- Real-world range (tested by EScooterwale): 155–175 km
 - Top speed: 82 km/h
 - Charging time: 4 hrs
 - Kerb weight: 132 kg
@@ -499,7 +499,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2628/month
 - Battery: 2.5 kWh
 - Claimed range (IDC): 113 km
-- Real-world range (EScooterwale estimate): 85–98 km
+- Real-world range (tested by EScooterwale): 85–98 km
 - Top speed: 60 km/h
 - Charging time: 2.4 hrs
 - Kerb weight: 108 kg
@@ -518,7 +518,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3067/month
 - Battery: 3 kWh
 - Claimed range (IDC): 127 km
-- Real-world range (EScooterwale estimate): 95–108 km
+- Real-world range (tested by EScooterwale): 95–108 km
 - Top speed: 70 km/h
 - Charging time: 2.9 hrs
 - Kerb weight: 123 kg
@@ -537,7 +537,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4006/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 153 km
-- Real-world range (EScooterwale estimate): 115–130 km
+- Real-world range (tested by EScooterwale): 115–130 km
 - Top speed: 73 km/h
 - Charging time: 3 hrs
 - Kerb weight: 125 kg
@@ -556,7 +556,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3650/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 153 km
-- Real-world range (EScooterwale estimate): 115–130 km
+- Real-world range (tested by EScooterwale): 115–130 km
 - Top speed: 80 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 134 kg
@@ -575,7 +575,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3336/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 151 km
-- Real-world range (EScooterwale estimate): 115–130 km
+- Real-world range (tested by EScooterwale): 115–130 km
 - Top speed: 70 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 125 kg
@@ -594,7 +594,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2896/month
 - Battery: 2.2 kWh
 - Claimed range (IDC): 93 km
-- Real-world range (EScooterwale estimate): 68–78 km
+- Real-world range (tested by EScooterwale): 68–78 km
 - Top speed: 70 km/h
 - Charging time: 3.1 hrs
 - Kerb weight: 106 kg
@@ -613,7 +613,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3713/month
 - Battery: 3.4 kWh
 - Claimed range (IDC): 142 km
-- Real-world range (EScooterwale estimate): 105–120 km
+- Real-world range (tested by EScooterwale): 105–120 km
 - Top speed: 80 km/h
 - Charging time: 3 hrs
 - Kerb weight: 108 kg
@@ -632,7 +632,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3036/month
 - Battery: 3.94 kWh
 - Claimed range (IDC): 165 km
-- Real-world range (EScooterwale estimate): 108–122 km
+- Real-world range (tested by EScooterwale): 108–122 km
 - Top speed: 90 km/h
 - Charging time: 5.9 hrs
 - Kerb weight: 125 kg
@@ -651,7 +651,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2396/month
 - Battery: 2.3 kWh
 - Claimed range (IDC): 125 km
-- Real-world range (EScooterwale estimate): 93–105 km
+- Real-world range (EScooterwale estimate, not yet tested): 93–105 km
 - Top speed: 65 km/h
 - Charging time: 5 hrs
 - Kerb weight: 104 kg
@@ -670,7 +670,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2712/month
 - Battery: 3 kWh
 - Claimed range (IDC): 142 km
-- Real-world range (EScooterwale estimate): 105–120 km
+- Real-world range (tested by EScooterwale): 105–120 km
 - Top speed: 65 km/h
 - Charging time: 4.4 hrs
 - Kerb weight: 116 kg
@@ -689,7 +689,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3423/month
 - Battery: 3 kWh
 - Claimed range (IDC): 136 km
-- Real-world range (EScooterwale estimate): 78–90 km
+- Real-world range (tested by EScooterwale): 78–90 km
 - Top speed: 93 km/h
 - Charging time: 4 hrs
 - Kerb weight: 126.4 kg
@@ -708,7 +708,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹1633/month
 - Battery: 1.25 kWh
 - Claimed range (IDC): 60 km
-- Real-world range (EScooterwale estimate): 42–50 km
+- Real-world range (tested by EScooterwale): 42–50 km
 - Top speed: 25 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 108 kg
@@ -727,7 +727,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹1819/month
 - Battery: 1.25 kWh
 - Claimed range (IDC): 60 km
-- Real-world range (EScooterwale estimate): 50–58 km
+- Real-world range (tested by EScooterwale): 50–58 km
 - Top speed: 25 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 108 kg
@@ -746,7 +746,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3238/month
 - Battery: 3.6 kWh
 - Claimed range (IDC): 137 km
-- Real-world range (EScooterwale estimate): 103–117 km
+- Real-world range (EScooterwale estimate, not yet tested): 103–117 km
 - Top speed: 56 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 108 kg
@@ -765,7 +765,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2386/month
 - Battery: 1.7 kWh
 - Claimed range (IDC): 81 km
-- Real-world range (EScooterwale estimate): 60–68 km
+- Real-world range (EScooterwale estimate, not yet tested): 60–68 km
 - Top speed: 45 km/h
 - Charging time: 2.5 hrs
 - Kerb weight: 108 kg
@@ -784,7 +784,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3950/month
 - Battery: 3.6 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 119–135 km
+- Real-world range (EScooterwale estimate, not yet tested): 119–135 km
 - Top speed: 74 km/h
 - Charging time: 5.5 hrs
 - Kerb weight: 108 kg
@@ -803,7 +803,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2735/month
 - Battery: 2.4 kWh
 - Claimed range (IDC): 151 km
-- Real-world range (EScooterwale estimate): 112–127 km
+- Real-world range (EScooterwale estimate, not yet tested): 112–127 km
 - Top speed: 60 km/h
 - Charging time: 4 hrs
 - Kerb weight: 108 kg
@@ -822,7 +822,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3111/month
 - Battery: 2.5 kWh
 - Claimed range (IDC): 100 km
-- Real-world range (EScooterwale estimate): 60–72 km
+- Real-world range (tested by EScooterwale): 60–72 km
 - Top speed: 55 km/h
 - Charging time: 4 hrs
 - Kerb weight: 108 kg
@@ -841,7 +841,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3044/month
 - Battery: 1.9 kWh
 - Claimed range (IDC): 70 km
-- Real-world range (EScooterwale estimate): 52–59 km
+- Real-world range (EScooterwale estimate, not yet tested): 52–59 km
 - Top speed: 65 km/h
 - Charging time: 4 hrs
 - Kerb weight: 94 kg
@@ -860,7 +860,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2896/month
 - Battery: 2 kWh
 - Claimed range (IDC): 85 km
-- Real-world range (EScooterwale estimate): 63–71 km
+- Real-world range (EScooterwale estimate, not yet tested): 63–71 km
 - Top speed: 60 km/h
 - Charging time: 5 hrs
 - Kerb weight: 106 kg
@@ -879,7 +879,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3871/month
 - Battery: 3 kWh
 - Claimed range (IDC): 145 km
-- Real-world range (EScooterwale estimate): 107–122 km
+- Real-world range (EScooterwale estimate, not yet tested): 107–122 km
 - Top speed: 75 km/h
 - Charging time: 2.6 hrs
 - Kerb weight: 122 kg
@@ -898,7 +898,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3160/month
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
-- Real-world range (EScooterwale estimate): 179–203 km
+- Real-world range (EScooterwale estimate, not yet tested): 179–203 km
 - Top speed: 123 km/h
 - Charging time: Not published
 - Kerb weight: 113 kg
@@ -917,7 +917,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4213/month
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
-- Real-world range (EScooterwale estimate): 179–203 km
+- Real-world range (EScooterwale estimate, not yet tested): 179–203 km
 - Top speed: 128 km/h
 - Charging time: 4.8 hrs
 - Kerb weight: 116 kg
@@ -936,7 +936,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3818/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 119–135 km
+- Real-world range (EScooterwale estimate, not yet tested): 119–135 km
 - Top speed: 80 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 125 kg
@@ -955,7 +955,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3608/month
 - Battery: 2.9 kWh
 - Claimed range (IDC): 123 km
-- Real-world range (EScooterwale estimate): 91–103 km
+- Real-world range (EScooterwale estimate, not yet tested): 91–103 km
 - Top speed: 80 km/h
 - Charging time: 6 hrs
 - Kerb weight: 119 kg
@@ -974,7 +974,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3950/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 161 km
-- Real-world range (EScooterwale estimate): 119–135 km
+- Real-world range (EScooterwale estimate, not yet tested): 119–135 km
 - Top speed: 90 km/h
 - Charging time: 3.4 hrs
 - Kerb weight: 111.6 kg
@@ -993,7 +993,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3924/month
 - Battery: 2.9 kWh
 - Claimed range (IDC): 126 km
-- Real-world range (EScooterwale estimate): 93–106 km
+- Real-world range (EScooterwale estimate, not yet tested): 93–106 km
 - Top speed: 90 km/h
 - Charging time: 5.2 hrs
 - Kerb weight: 108 kg
@@ -1012,7 +1012,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3575/month
 - Battery: 3.1 kWh
 - Claimed range (IDC): 121 km
-- Real-world range (EScooterwale estimate): 91–103 km
+- Real-world range (EScooterwale estimate, not yet tested): 91–103 km
 - Top speed: 82 km/h
 - Charging time: 3.5 hrs
 - Kerb weight: 116.8 kg
@@ -1031,7 +1031,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4345/month
 - Battery: 4.7 kWh
 - Claimed range (IDC): 175 km
-- Real-world range (EScooterwale estimate): 130–147 km
+- Real-world range (EScooterwale estimate, not yet tested): 130–147 km
 - Top speed: 82 km/h
 - Charging time: 3.3 hrs
 - Kerb weight: 128.8 kg
@@ -1050,7 +1050,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2730/month
 - Battery: 1.8 kWh
 - Claimed range (IDC): 92 km
-- Real-world range (EScooterwale estimate): 68–77 km
+- Real-world range (EScooterwale estimate, not yet tested): 68–77 km
 - Top speed: 68 km/h
 - Charging time: 2.3 hrs
 - Kerb weight: 100 kg
@@ -1069,7 +1069,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3024/month
 - Battery: 3.1 kWh
 - Claimed range (IDC): 158 km
-- Real-world range (EScooterwale estimate): 117–133 km
+- Real-world range (EScooterwale estimate, not yet tested): 117–133 km
 - Top speed: 68 km/h
 - Charging time: 4.2 hrs
 - Kerb weight: 112 kg
@@ -1088,7 +1088,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹7009/month
 - Battery: 4.44 kWh
 - Claimed range (IDC): 159 km
-- Real-world range (EScooterwale estimate): 118–134 km
+- Real-world range (EScooterwale estimate, not yet tested): 118–134 km
 - Top speed: 110 km/h
 - Charging time: 3.5 hrs
 - Kerb weight: Not published
@@ -1107,7 +1107,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3397/month
 - Battery: 2.7 kWh
 - Claimed range (IDC): 123 km
-- Real-world range (EScooterwale estimate): 91–103 km
+- Real-world range (EScooterwale estimate, not yet tested): 91–103 km
 - Top speed: 60 km/h
 - Charging time: 6.8 hrs
 - Kerb weight: 116 kg
@@ -1126,7 +1126,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4213/month
 - Battery: 3.8 kWh
 - Claimed range (IDC): 178 km
-- Real-world range (EScooterwale estimate): 132–150 km
+- Real-world range (EScooterwale estimate, not yet tested): 132–150 km
 - Top speed: 75 km/h
 - Charging time: 5.3 hrs
 - Kerb weight: 126 kg
@@ -1145,7 +1145,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2554/month
 - Battery: 2.3 kWh
 - Claimed range (IDC): 105 km
-- Real-world range (EScooterwale estimate): 78–88 km
+- Real-world range (EScooterwale estimate, not yet tested): 78–88 km
 - Top speed: 60 km/h
 - Charging time: 3.8 hrs
 - Kerb weight: 97 kg
@@ -1164,7 +1164,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3291/month
 - Battery: 3 kWh
 - Claimed range (IDC): 145 km
-- Real-world range (EScooterwale estimate): 107–122 km
+- Real-world range (EScooterwale estimate, not yet tested): 107–122 km
 - Top speed: 60 km/h
 - Charging time: 4.9 hrs
 - Kerb weight: 104 kg
@@ -1183,7 +1183,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3186/month
 - Battery: 3.1 kWh
 - Claimed range (IDC): 128 km
-- Real-world range (EScooterwale estimate): 95–108 km
+- Real-world range (EScooterwale estimate, not yet tested): 95–108 km
 - Top speed: 70 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1202,7 +1202,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3449/month
 - Battery: 3.4 kWh
 - Claimed range (IDC): 142 km
-- Real-world range (EScooterwale estimate): 108–123 km
+- Real-world range (EScooterwale estimate, not yet tested): 108–123 km
 - Top speed: 70 km/h
 - Charging time: 4 hrs
 - Kerb weight: Not published
@@ -1221,7 +1221,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4239/month
 - Battery: 4.4 kWh
 - Claimed range (IDC): 187 km
-- Real-world range (EScooterwale estimate): 138–157 km
+- Real-world range (EScooterwale estimate, not yet tested): 138–157 km
 - Top speed: 90 km/h
 - Charging time: 2 hrs
 - Kerb weight: Not published
@@ -1240,7 +1240,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹1896/month
 - Battery: 1.44 kWh
 - Claimed range (IDC): 80 km
-- Real-world range (EScooterwale estimate): 59–67 km
+- Real-world range (EScooterwale estimate, not yet tested): 59–67 km
 - Top speed: 25 km/h
 - Charging time: 4 hrs
 - Kerb weight: 74 kg
@@ -1259,7 +1259,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2224/month
 - Battery: 2.08 kWh
 - Claimed range (IDC): 81 km
-- Real-world range (EScooterwale estimate): 60–68 km
+- Real-world range (EScooterwale estimate, not yet tested): 60–68 km
 - Top speed: 56 km/h
 - Charging time: 2.5 hrs
 - Kerb weight: Not published
@@ -1278,7 +1278,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2267/month
 - Battery: 1.8 kWh
 - Claimed range (IDC): 101 km
-- Real-world range (EScooterwale estimate): 75–85 km
+- Real-world range (EScooterwale estimate, not yet tested): 75–85 km
 - Top speed: 47 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1297,7 +1297,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2957/month
 - Battery: 3 kWh
 - Claimed range (IDC): 171 km
-- Real-world range (EScooterwale estimate): 127–144 km
+- Real-world range (EScooterwale estimate, not yet tested): 127–144 km
 - Top speed: 60 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1316,7 +1316,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3264/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 211 km
-- Real-world range (EScooterwale estimate): 156–177 km
+- Real-world range (EScooterwale estimate, not yet tested): 156–177 km
 - Top speed: 60 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1335,7 +1335,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2234/month
 - Battery: 1.8 kWh
 - Claimed range (IDC): 101 km
-- Real-world range (EScooterwale estimate): 75–85 km
+- Real-world range (EScooterwale estimate, not yet tested): 75–85 km
 - Top speed: 47 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1354,7 +1354,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2794/month
 - Battery: 2.4 kWh
 - Claimed range (IDC): 151 km
-- Real-world range (EScooterwale estimate): 112–127 km
+- Real-world range (EScooterwale estimate, not yet tested): 112–127 km
 - Top speed: 60 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1373,7 +1373,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2976/month
 - Battery: 3 kWh
 - Claimed range (IDC): 171 km
-- Real-world range (EScooterwale estimate): 127–144 km
+- Real-world range (EScooterwale estimate, not yet tested): 127–144 km
 - Top speed: 60 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1392,7 +1392,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2389/month
 - Battery: 1.5 kWh
 - Claimed range (IDC): 80 km
-- Real-world range (EScooterwale estimate): 59–67 km
+- Real-world range (EScooterwale estimate, not yet tested): 59–67 km
 - Top speed: 50 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 89.5 kg
@@ -1411,7 +1411,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4964/month
 - Battery: 3.072 kWh
 - Claimed range (IDC): 95 km
-- Real-world range (EScooterwale estimate): 70–80 km
+- Real-world range (EScooterwale estimate, not yet tested): 70–80 km
 - Top speed: 71 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 122 kg
@@ -1430,7 +1430,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹5398/month
 - Battery: 5 kWh
 - Claimed range (IDC): 265 km
-- Real-world range (EScooterwale estimate): 196–223 km
+- Real-world range (EScooterwale estimate, not yet tested): 196–223 km
 - Top speed: 115 km/h
 - Charging time: 5.3 hrs
 - Kerb weight: 129 kg
@@ -1449,7 +1449,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹6452/month
 - Battery: 6.5 kWh
 - Claimed range (IDC): 400 km
-- Real-world range (EScooterwale estimate): 296–336 km
+- Real-world range (EScooterwale estimate, not yet tested): 296–336 km
 - Top speed: 115 km/h
 - Charging time: 4 hrs
 - Kerb weight: 139 kg
@@ -1468,7 +1468,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2897/month
 - Battery: 2.2 kWh
 - Claimed range (IDC): 110 km
-- Real-world range (EScooterwale estimate): 81–92 km
+- Real-world range (EScooterwale estimate, not yet tested): 81–92 km
 - Top speed: 75 km/h
 - Charging time: 2.3 hrs
 - Kerb weight: Not published
@@ -1487,7 +1487,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2936/month
 - Battery: 2.6 kWh
 - Claimed range (IDC): 102 km
-- Real-world range (EScooterwale estimate): 75–86 km
+- Real-world range (EScooterwale estimate, not yet tested): 75–86 km
 - Top speed: 80 km/h
 - Charging time: 3 hrs
 - Kerb weight: Not published
@@ -1506,7 +1506,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3191/month
 - Battery: 2.6 kWh
 - Claimed range (IDC): 105 km
-- Real-world range (EScooterwale estimate): 78–88 km
+- Real-world range (EScooterwale estimate, not yet tested): 78–88 km
 - Top speed: 90 km/h
 - Charging time: 3 hrs
 - Kerb weight: Not published
@@ -1525,7 +1525,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2238/month
 - Battery: 2.3 kWh
 - Claimed range (IDC): 98 km
-- Real-world range (EScooterwale estimate): 73–82 km
+- Real-world range (EScooterwale estimate, not yet tested): 73–82 km
 - Top speed: 55 km/h
 - Charging time: Not published
 - Kerb weight: 100 kg
@@ -1544,7 +1544,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2765/month
 - Battery: 3 kWh
 - Claimed range (IDC): 142 km
-- Real-world range (EScooterwale estimate): 105–119 km
+- Real-world range (EScooterwale estimate, not yet tested): 105–119 km
 - Top speed: 66 km/h
 - Charging time: Not published
 - Kerb weight: 123 kg
@@ -1563,7 +1563,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3357/month
 - Battery: 4.4 kWh
 - Claimed range (IDC): 162 km
-- Real-world range (EScooterwale estimate): 120–136 km
+- Real-world range (EScooterwale estimate, not yet tested): 120–136 km
 - Top speed: 70 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: Not published
@@ -1582,7 +1582,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹2159/month
 - Battery: 2.19 kWh
 - Claimed range (IDC): 90 km
-- Real-world range (EScooterwale estimate): 67–76 km
+- Real-world range (EScooterwale estimate, not yet tested): 67–76 km
 - Top speed: 50 km/h
 - Charging time: 2.3 hrs
 - Kerb weight: Not published
@@ -1601,7 +1601,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹1633/month
 - Battery: 1.44 kWh
 - Claimed range (IDC): 75 km
-- Real-world range (EScooterwale estimate): 56–63 km
+- Real-world range (EScooterwale estimate, not yet tested): 56–63 km
 - Top speed: 25 km/h
 - Charging time: Not published
 - Kerb weight: Not published
@@ -1620,7 +1620,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹3160/month
 - Battery: 2.16 kWh
 - Claimed range (IDC): 130 km
-- Real-world range (EScooterwale estimate): 96–109 km
+- Real-world range (EScooterwale estimate, not yet tested): 96–109 km
 - Top speed: 85 km/h
 - Charging time: 3 hrs
 - Kerb weight: 98 kg
@@ -1639,7 +1639,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - EMI from: ₹4095/month
 - Battery: 4.32 kWh
 - Claimed range (IDC): 250 km
-- Real-world range (EScooterwale estimate): 185–210 km
+- Real-world range (EScooterwale estimate, not yet tested): 185–210 km
 - Top speed: 85 km/h
 - Charging time: 6 hrs
 - Kerb weight: Not published

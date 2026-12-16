@@ -27,11 +27,11 @@
 <meta property="og:title" id="ogTitle" content="Bajaj Chetak C3501 3.5 kWh vs Ampere Magnus Neo 2.3 kWh: Which to Buy">
 <meta property="og:description" id="ogDesc" content="Bajaj Chetak C3501 3.5 kWh at ₹1,52,140 or Ampere Magnus Neo 2.3 kWh at ₹90,999? Real-world range, specs, running cost and our verdict, side by side.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="/min/styles.css?v=d20a9c97">
-<script src="/min/data.js?v=54348ffc"></script>
+<link rel="stylesheet" href="/min/styles.css?v=a9c596ae">
+<script src="/min/data.js?v=3711fc19"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=aa82c4d8"></script>
+<script src="/min/components.js?v=ea7f37e9"></script>
 <script src="/min/videos-db.js?v=c657076a"></script>
 <style>
 .cmp-header{background:var(--ink);padding:40px 0 32px;background-image:url('https://images.unsplash.com/photo-1571333250630-f0230c320b6d?auto=format&fit=crop&w=1400&q=80');background-size:cover;background-position:center;position:relative}
@@ -289,7 +289,7 @@
         <span>Bajaj Chetak</span>
       </div>
       <div class="cmp-col-name">Chetak C3501 3.5 kWh</div>
-      <div class="cmp-hero-img"><img src="/images/cards/bajaj-chetak-chetak-3501-3point5-kwh.webp?v=tq1i1e" alt="Bajaj Chetak Chetak C3501 3.5 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="cmp-hero-img"><img src="/images/cards/bajaj-chetak-chetak-3501-3point5-kwh.webp?v=tq4z68" alt="Bajaj Chetak Chetak C3501 3.5 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
       <div class="cmp-col-price">₹1,52,140</div>
       <div style="margin-bottom:12px"><span class="stars">★★★<span style="opacity:.5">★</span>☆</span><span style="font-size:13px;font-weight:700;margin-left:4px">7.8/10 ScootScore</span></div>
       <a href="/scooters/bajaj-chetak-chetak-3501-3point5-kwh" style="display:block;margin-bottom:8px"><button class="cmp-col-cta cmp-secondary" style="border:1.5px solid var(--border)">Full review →</button></a>
@@ -308,7 +308,7 @@
         <span>Ampere</span>
       </div>
       <div class="cmp-col-name">Magnus Neo 2.3 kWh</div>
-      <div class="cmp-hero-img"><img src="/images/cards/ampere-magnus-neo-2point3-kwh.webp?v=tq1i1e" alt="Ampere Magnus Neo 2.3 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="cmp-hero-img"><img src="/images/cards/ampere-magnus-neo-2point3-kwh.webp?v=tq4z68" alt="Ampere Magnus Neo 2.3 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
       <div class="cmp-col-price">₹90,999</div>
       <div style="margin-bottom:12px"><span class="stars">★★★<span style="opacity:.5">★</span>☆</span><span style="font-size:13px;font-weight:700;margin-left:4px">7/10 ScootScore</span></div>
       <a href="/scooters/ampere-magnus-neo-2point3-kwh" style="display:block;margin-bottom:8px"><button class="cmp-col-cta cmp-secondary" style="border:1.5px solid var(--border)">Full review →</button></a>
@@ -340,8 +340,8 @@
       <div class="cmp-cell dat "><span class="cmp-val ">125 km</span></div>
     </div><div class="cmp-cols">
       <div class="cmp-cell lbl">Real-world range</div>
-      <div class="cmp-cell dat "><span class="cmp-val ">115–130 km</span></div>
-      <div class="cmp-cell dat "><span class="cmp-val ">93–105 km</span></div>
+      <div class="cmp-cell dat "><span class="cmp-val ">115–130 km <small class="rr-tag">Tested</small></span></div>
+      <div class="cmp-cell dat "><span class="cmp-val ">93–105 km <small class="rr-tag rr-est">Estimated</small></span></div>
     </div><div class="cmp-cols">
       <div class="cmp-cell lbl">Battery capacity</div>
       <div class="cmp-cell dat "><span class="cmp-val ">3.5 kWh</span></div>
@@ -552,7 +552,7 @@ const CMP_ROWS=[
   {lbl:'EMI from',fA:s=>`₹${(s.emiFrom||0).toLocaleString('en-IN')}/mo`,fB:s=>`₹${(s.emiFrom||0).toLocaleString('en-IN')}/mo`},
   {sec:'Range & Charging'},
   {lbl:'Claimed range',fA:s=>s.range,fB:s=>s.range,win:(a,b)=>parseInt(a.range)>parseInt(b.range)?'a':'b',note:()=>'IDC cycle'},
-  {lbl:'Real-world range',fA:s=>s.realRange,fB:s=>s.realRange},
+  {lbl:'Real-world range',fA:s=>`${s.realRange} ${rrTag(s)}`,fB:s=>`${s.realRange} ${rrTag(s)}`},
   {lbl:'Battery capacity',fA:s=>s.battery,fB:s=>s.battery},
   {lbl:'Charge time',fA:s=>s.charging,fB:s=>s.charging,win:(a,b)=>parseFloat(a.charging)<parseFloat(b.charging)?'a':'b',note:()=>'Lower = better'},
   {sec:'Performance'},
