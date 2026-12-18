@@ -260,6 +260,35 @@ function swLang(l){
   try{localStorage.setItem('sw_lang',l)}catch(e){}
   location.href=(l==='en'?path:'/'+l+(path==='/'?'':path))+location.hash;
 }
+/* Redesign 2026: the top bar's language and search buttons open these sheets. The language sheet lists
+   the same live languages as the old select (swLang does the switch); search goes to /listings?q=,
+   the all-scooters search that already exists. */
+function swLangLive(){
+  const cur=window.__SW_LANG__||'en';
+  let live=[];try{live=(typeof SW_CONFIG!=='undefined'&&SW_CONFIG.langsLive)||[]}catch(e){}
+  if(cur!=='en'&&!live.includes(cur))live=live.concat(cur);
+  return SW_LANGS.filter(([c])=>c==='en'||live.includes(c));
+}
+const SW_LANG_EN={en:'English',hi:'Hindi',mr:'Marathi',ta:'Tamil',te:'Telugu',kn:'Kannada',gu:'Gujarati',bn:'Bengali',or:'Odia'};
+function rdSheetsHTML(){
+  const cur=window.__SW_LANG__||'en', langs=swLangLive();
+  const lp=cur==='en'?'':'/'+cur;
+  return `${langs.length>1?`<div class="rd-sheet" id="rdLangSheet" hidden onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdLangH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdLangH">Choose your language</p><p>The whole site switches. Prices and specs stay the same.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdLangSheet')">×</button></div>
+      <div class="rd-langs" translate="no">${langs.map(([c,n])=>`<button type="button" class="rd-lang" lang="${c}" aria-current="${c===cur}" onclick="swLang('${c}')">${n}<small>${SW_LANG_EN[c]}</small></button>`).join('')}</div>
+    </div></div>`:''}
+    <div class="rd-sheet" id="rdSearchSheet" hidden onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdSearchH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdSearchH">Search scooters</p><p>A model, a brand, or what you need, like family or best range.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdSearchSheet')">×</button></div>
+      <form class="rd-search" action="${lp}/listings" method="get" role="search"><input type="search" name="q" id="rdSearchQ" aria-label="Search a scooter or brand" placeholder="Search a scooter or brand" autocomplete="off"/><button type="submit">Search</button></form>
+    </div></div>`;
+}
+function rdOpen(id){
+  const s=document.getElementById(id); if(!s) return; s.hidden=false; document.body.classList.add('sw-pop-open');
+  const f=s.querySelector('input,button.rd-lang[aria-current="true"],button'); if(f) setTimeout(()=>{try{f.focus()}catch(e){}},30);
+  try{window.gtag&&gtag('event','icon_click',{icon_name:id==='rdLangSheet'?'nav-language':'nav-search',page_path:location.pathname.replace(/^\/(hi|mr|ta|te|kn|gu|bn|or)(?=\/|$)/,'')||'/'});}catch(e){}
+}
+function rdClose(id){ const s=document.getElementById(id); if(s) s.hidden=true; document.body.classList.remove('sw-pop-open'); }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') document.querySelectorAll('.rd-sheet:not([hidden])').forEach(s=>rdClose(s.id)); });
 function navHTML(active='home'){
   const links=[
     {id:'home',label:'Home',href:'/'},
@@ -280,6 +309,11 @@ function navHTML(active='home'){
         ${links.map(l=>`<a href="${l.href}" class="nav-link${l.id===active?' active':''}" role="listitem">${l.label}</a>`).join('')}
       </div>
       ${langSelectHTML()}
+      <div class="nav-tools">
+        ${swLangLive().length>1?`<button type="button" class="nav-ic" id="rdLangBtn" aria-label="Language: ${(SW_LANGS.find(([c])=>c===(window.__SW_LANG__||'en'))||['','English'])[1]}" aria-haspopup="dialog" onclick="rdOpen('rdLangSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span translate="no">${(window.__SW_LANG__||'en').toUpperCase()}</span></button>`:''}
+        <button type="button" class="nav-ic" id="rdSearchBtn" aria-label="Search" aria-haspopup="dialog" onclick="rdOpen('rdSearchSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+        <button type="button" class="nav-price sw-onroad-btn" data-cta-location="nav-price">Get best price</button>
+      </div>
       <button class="hamburger" id="navToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -288,6 +322,7 @@ function navHTML(active='home'){
       ${links.map(l=>`<a href="${l.href}" class="mob-link${l.id===active?' active':''}">${l.label}</a>`).join('')}
     </div>
   </nav>
+  ${rdSheetsHTML()}
   <nav class="mob-tab-bar" aria-label="Mobile tab navigation">
     <a href="/" class="mob-tab${active==='home'?' mob-tab--active':''}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg>
@@ -362,8 +397,6 @@ function footerHTML(){
             <img src="/images/escooterwale_logo-72.webp" alt="EScooterwale" class="footer-logo-img" loading="lazy" width="32" height="32" />
             <span><strong>EScooter</strong><em>wale</em></span>
           </div>
-          <p style="font-size:13px;line-height:1.7;color:rgba(255,255,255,.45);max-width:240px;margin:10px 0 12px">India's most honest EV scooter platform. Real-world range tests, zero brand bias, independent editorial.</p>
-          <div class="footer-tagline">₹0 commission · 100% independent</div>
         </div>
 
         <!-- Explore -->
@@ -414,6 +447,7 @@ function footerHTML(){
 
       </div>
 
+      ${(()=>{const l=swLangLive(),cur=window.__SW_LANG__||'en';return l.length>1?`<div class="rd-foot-langs" translate="no" role="group" aria-label="Language">${l.map(([c,n])=>`<a href="#" role="button" lang="${c}" aria-current="${c===cur}" onclick="swLang('${c}');return false">${n}</a>`).join('')}</div>`:''})()}
       <div class="footer-bottom">
         <span>© 2026 EScooterwale. Prices are ex-showroom<span data-sw="priceCityIn"></span>. Data updated <span data-sw="updated">October 2026</span>.</span>
         <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">

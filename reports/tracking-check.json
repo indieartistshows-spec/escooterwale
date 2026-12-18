@@ -1,0 +1,259 @@
+{
+ "base": "http://127.0.0.1:8877",
+ "live": false,
+ "ranAt": "2026-12-18T01:06:07.187Z",
+ "pages": {
+  "/": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "home",
+    "page": "/",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "brandClick": true,
+   "bannerView": true,
+   "visitSite": true,
+   "errors": []
+  },
+  "/cities/delhi": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "city",
+    "page": "/cities/delhi",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "brandClick": true,
+   "errors": []
+  },
+  "/scooters/ather-energy-450x-3point7-kwh": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "scooter",
+    "page": "/scooters/ather-energy-450x-3point7-kwh",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "brandClick": true,
+   "errors": []
+  },
+  "/brands/ather-energy": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "brand",
+    "page": "/brands/ather-energy",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "brandClick": true,
+   "errors": []
+  },
+  "/listings": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "listings",
+    "page": "/listings",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "errors": []
+  },
+  "/best/tier2-cities": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "best",
+    "page": "/best/tier2-cities",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "errors": []
+  },
+  "/guide-subsidy": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "guide",
+    "page": "/guide-subsidy",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "errors": []
+  },
+  "/emi": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/trending": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/compare": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/launches": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/electric-scooter-price": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/hi": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "home",
+    "page": "/hi",
+    "lang": "hi"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "brandClick": true,
+   "errors": []
+  },
+  "/match": {
+   "pageView": true,
+   "quizStart": true,
+   "quizAnswer": true,
+   "errors": []
+  }
+ },
+ "failures": []
+}

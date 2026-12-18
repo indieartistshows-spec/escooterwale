@@ -24,7 +24,7 @@
 <meta name="description" id="pgDesc" content="EV scooter and scooty prices in Mumbai: 78 models from ₹67,110 on-road, plus Maharashtra subsidy and road tax (road tax exempt). Showrooms near you and real range.">
 <meta name="keywords" content="electric scooter mumbai, ev scooter price mumbai, ev dealer mumbai, electric scooter bangalore, ev scooter delhi price">
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/cities/mumbai">
-<link rel="stylesheet" href="/min/styles.css?v=a9c596ae">
+<link rel="stylesheet" href="/min/styles.css?v=57162fc0">
 <style>
 .city-hero{background:var(--ink);padding:48px 0 36px;background-size:cover;background-position:center;position:relative}
 .city-hero::before{content:'';position:absolute;inset:0;background:rgba(13,17,23,.85)}
@@ -101,6 +101,11 @@
         <a href="/" class="nav-link" role="listitem">Home</a><a href="/listings" class="nav-link" role="listitem">All Scooters</a><a href="/compare" class="nav-link" role="listitem">Compare</a><a href="/best" class="nav-link" role="listitem">Best For</a><a href="/trending" class="nav-link" role="listitem">Trending</a><a href="/launches" class="nav-link" role="listitem">Launches</a><a href="/emi" class="nav-link" role="listitem">EMI Calc</a>
       </div>
       <label class="lang-sel-wrap" translate="no"><select class="lang-sel" aria-label="Language" onchange="swLang(this.value)"><option value="en" selected="">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="gu">ગુજરાતી</option><option value="bn">বাংলা</option><option value="or">ଓଡ଼ିଆ</option></select></label>
+      <div class="nav-tools">
+        <button type="button" class="nav-ic" id="rdLangBtn" aria-label="Language: English" aria-haspopup="dialog" onclick="rdOpen('rdLangSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"></path></svg><span translate="no">EN</span></button>
+        <button type="button" class="nav-ic" id="rdSearchBtn" aria-label="Search" aria-haspopup="dialog" onclick="rdOpen('rdSearchSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+        <button type="button" class="nav-price sw-onroad-btn" data-cta-location="nav-price">Get best price</button>
+      </div>
       <button class="hamburger" id="navToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -109,6 +114,14 @@
       <a href="/" class="mob-link">Home</a><a href="/listings" class="mob-link">All Scooters</a><a href="/compare" class="mob-link">Compare</a><a href="/best" class="mob-link">Best For</a><a href="/trending" class="mob-link">Trending</a><a href="/launches" class="mob-link">Launches</a><a href="/emi" class="mob-link">EMI Calc</a>
     </div>
   </nav>
+  <div class="rd-sheet" id="rdLangSheet" hidden="" onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdLangH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdLangH">Choose your language</p><p>The whole site switches. Prices and specs stay the same.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdLangSheet')">×</button></div>
+      <div class="rd-langs" translate="no"><button type="button" class="rd-lang" lang="en" aria-current="true" onclick="swLang('en')">English<small>English</small></button><button type="button" class="rd-lang" lang="hi" aria-current="false" onclick="swLang('hi')">हिन्दी<small>Hindi</small></button><button type="button" class="rd-lang" lang="mr" aria-current="false" onclick="swLang('mr')">मराठी<small>Marathi</small></button><button type="button" class="rd-lang" lang="ta" aria-current="false" onclick="swLang('ta')">தமிழ்<small>Tamil</small></button><button type="button" class="rd-lang" lang="te" aria-current="false" onclick="swLang('te')">తెలుగు<small>Telugu</small></button><button type="button" class="rd-lang" lang="kn" aria-current="false" onclick="swLang('kn')">ಕನ್ನಡ<small>Kannada</small></button><button type="button" class="rd-lang" lang="gu" aria-current="false" onclick="swLang('gu')">ગુજરાતી<small>Gujarati</small></button><button type="button" class="rd-lang" lang="bn" aria-current="false" onclick="swLang('bn')">বাংলা<small>Bengali</small></button><button type="button" class="rd-lang" lang="or" aria-current="false" onclick="swLang('or')">ଓଡ଼ିଆ<small>Odia</small></button></div>
+    </div></div>
+    <div class="rd-sheet" id="rdSearchSheet" hidden="" onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdSearchH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdSearchH">Search scooters</p><p>A model, a brand, or what you need, like family or best range.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdSearchSheet')">×</button></div>
+      <form class="rd-search" action="/listings" method="get" role="search"><input type="search" name="q" id="rdSearchQ" aria-label="Search a scooter or brand" placeholder="Search a scooter or brand" autocomplete="off"><button type="submit">Search</button></form>
+    </div></div>
   <nav class="mob-tab-bar" aria-label="Mobile tab navigation">
     <a href="/" class="mob-tab">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"></path><path d="M9 21V12h6v9"></path></svg>
@@ -210,7 +223,7 @@
   </div>
 
   <!-- POPULAR WITH BUYERS HERE -->
-  <div id="cityPopular"><div class="mv-strip"><div class="mv-hd"><div><div class="eyebrow">Most viewed by visitors in Mumbai</div><div class="mv-sub">With the approximate on-road price here</div></div></div><div class="mv-row"><a class="mv-card" href="/scooters/ather-energy-450x-3point7-kwh"><img src="/images/cards/ather-energy-450x-3point7-kwh.webp?v=tq4zlm" alt="Ather 450X 3.5 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">450X 3.5 kWh</span><span class="mv-price">₹1,69,930 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ola-electric-s1-pro-4-kwh"><img src="/images/cards/ola-electric-s1-pro-4-kwh.webp?v=tq4zlm" alt="Ola S1 Pro 4 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ola</span><span class="mv-name" translate="no">S1 Pro 4 kWh</span><span class="mv-price">₹1,56,700 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ather-energy-rizta-z-3point7-kwh"><img src="/images/cards/ather-energy-rizta-z-3point7-kwh.webp?v=tq4zlm" alt="Ather Rizta Z 3.5 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">Rizta Z 3.5 kWh</span><span class="mv-price">₹1,63,820 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ather-energy-rizta-s-2point9-kwh"><img src="/images/cards/ather-energy-rizta-s-2point9-kwh.webp?v=tq4zlm" alt="Ather Rizta S 2.9 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">Rizta S 2.9 kWh</span><span class="mv-price">₹1,28,190 <small>on-road</small></span></a><a class="mv-card" href="/scooters/tvs-motor-iqube-st-5point3-kwh"><img src="/images/cards/tvs-motor-iqube-st-5point3-kwh.webp?v=tq4zlm" alt="TVS iQube ST 5.3 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">TVS</span><span class="mv-name" translate="no">iQube ST 5.3 kWh</span><span class="mv-price">₹1,86,100 <small>on-road</small></span></a></div></div></div>
+  <div id="cityPopular"><div class="mv-strip"><div class="mv-hd"><div><div class="eyebrow">Most viewed by visitors in Mumbai</div><div class="mv-sub">With the approximate on-road price here</div></div></div><div class="mv-row"><a class="mv-card" href="/scooters/ather-energy-450x-3point7-kwh"><img src="/images/cards/ather-energy-450x-3point7-kwh.webp?v=tppwhv" alt="Ather 450X 3.5 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">450X 3.5 kWh</span><span class="mv-price">₹1,69,930 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ola-electric-s1-pro-4-kwh"><img src="/images/cards/ola-electric-s1-pro-4-kwh.webp?v=tppwhv" alt="Ola S1 Pro 4 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ola</span><span class="mv-name" translate="no">S1 Pro 4 kWh</span><span class="mv-price">₹1,56,700 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ather-energy-rizta-z-3point7-kwh"><img src="/images/cards/ather-energy-rizta-z-3point7-kwh.webp?v=tppwhv" alt="Ather Rizta Z 3.5 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">Rizta Z 3.5 kWh</span><span class="mv-price">₹1,63,820 <small>on-road</small></span></a><a class="mv-card" href="/scooters/ather-energy-rizta-s-2point9-kwh"><img src="/images/cards/ather-energy-rizta-s-2point9-kwh.webp?v=tppwhv" alt="Ather Rizta S 2.9 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">Ather</span><span class="mv-name" translate="no">Rizta S 2.9 kWh</span><span class="mv-price">₹1,28,190 <small>on-road</small></span></a><a class="mv-card" href="/scooters/tvs-motor-iqube-st-5point3-kwh"><img src="/images/cards/tvs-motor-iqube-st-5point3-kwh.webp?v=tppwhv" alt="TVS iQube ST 5.3 kWh" loading="lazy" width="120" height="120"><span class="mv-brand" translate="no">TVS</span><span class="mv-name" translate="no">iQube ST 5.3 kWh</span><span class="mv-price">₹1,86,100 <small>on-road</small></span></a></div></div></div>
 
   <!-- ON-ROAD PRICES IN CITY -->
   <div class="sec-hd" style="margin-bottom:12px">
@@ -232,7 +245,7 @@
   <div class="grid-3" id="cityPicksGrid">
   <div class="scooter-card " data-id="ather-energy-450x-3point7-kwh" onclick="window.location='/scooters/ather-energy-450x-3point7-kwh'" role="button" tabindex="0" style="cursor:pointer">
     <div class="sc-img-wrap">
-      <img src="/images/cards/ather-energy-450x-3point7-kwh.webp?v=tq4zlm" alt="Ather Energy 450X 3.5 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
+      <img src="/images/cards/ather-energy-450x-3point7-kwh.webp?v=tppwhv" alt="Ather Energy 450X 3.5 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
       <div class="sc-img-fb" style="display:none;background:linear-gradient(135deg,#2563eb22,#2563eb08)">
         <svg width="140" height="86" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
     <ellipse cx="38" cy="88" rx="20" ry="20" stroke="#2563eb" stroke-width="4" fill="#2563eb" fill-opacity=".1"></ellipse>
@@ -301,7 +314,7 @@
   </div>
   <div class="scooter-card " data-id="tvs-motor-iqube-st-5point3-kwh" onclick="window.location='/scooters/tvs-motor-iqube-st-5point3-kwh'" role="button" tabindex="0" style="cursor:pointer">
     <div class="sc-img-wrap">
-      <img src="/images/cards/tvs-motor-iqube-st-5point3-kwh.webp?v=tq4zlm" alt="TVS Motor iQube ST 5.3 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
+      <img src="/images/cards/tvs-motor-iqube-st-5point3-kwh.webp?v=tppwhv" alt="TVS Motor iQube ST 5.3 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
       <div class="sc-img-fb" style="display:none;background:linear-gradient(135deg,#f59e0b22,#f59e0b08)">
         <svg width="140" height="86" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
     <ellipse cx="38" cy="88" rx="20" ry="20" stroke="#f59e0b" stroke-width="4" fill="#f59e0b" fill-opacity=".1"></ellipse>
@@ -370,7 +383,7 @@
   </div>
   <div class="scooter-card " data-id="bajaj-chetak-chetak-3501-3point5-kwh" onclick="window.location='/scooters/bajaj-chetak-chetak-3501-3point5-kwh'" role="button" tabindex="0" style="cursor:pointer">
     <div class="sc-img-wrap">
-      <img src="/images/cards/bajaj-chetak-chetak-3501-3point5-kwh.webp?v=tq4zlm" alt="Bajaj Chetak Chetak C3501 3.5 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
+      <img src="/images/cards/bajaj-chetak-chetak-3501-3point5-kwh.webp?v=tppwhv" alt="Bajaj Chetak Chetak C3501 3.5 kWh electric scooter price India 2026" loading="lazy" onerror="this.onerror=null;this.style.display='none';var fb=this.parentElement.querySelector('.sc-img-fb');if(fb){fb.style.display='flex';}" class="sc-photo">
       <div class="sc-img-fb" style="display:none;background:linear-gradient(135deg,#7c3aed22,#7c3aed08)">
         <svg width="140" height="86" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
     <ellipse cx="38" cy="88" rx="20" ry="20" stroke="#7c3aed" stroke-width="4" fill="#7c3aed" fill-opacity=".1"></ellipse>
@@ -693,8 +706,6 @@
             <img src="/images/escooterwale_logo-72.webp" alt="EScooterwale" class="footer-logo-img" loading="lazy" width="32" height="32">
             <span><strong>EScooter</strong><em>wale</em></span>
           </div>
-          <p style="font-size:13px;line-height:1.7;color:rgba(255,255,255,.45);max-width:240px;margin:10px 0 12px">India's most honest EV scooter platform. Real-world range tests, zero brand bias, independent editorial.</p>
-          <div class="footer-tagline">₹0 commission · 100% independent</div>
         </div>
 
         <!-- Explore -->
@@ -745,6 +756,7 @@
 
       </div>
 
+      <div class="rd-foot-langs" translate="no" role="group" aria-label="Language"><a href="#" role="button" lang="en" aria-current="true" onclick="swLang('en');return false">English</a><a href="#" role="button" lang="hi" aria-current="false" onclick="swLang('hi');return false">हिन्दी</a><a href="#" role="button" lang="mr" aria-current="false" onclick="swLang('mr');return false">मराठी</a><a href="#" role="button" lang="ta" aria-current="false" onclick="swLang('ta');return false">தமிழ்</a><a href="#" role="button" lang="te" aria-current="false" onclick="swLang('te');return false">తెలుగు</a><a href="#" role="button" lang="kn" aria-current="false" onclick="swLang('kn');return false">ಕನ್ನಡ</a><a href="#" role="button" lang="gu" aria-current="false" onclick="swLang('gu');return false">ગુજરાતી</a><a href="#" role="button" lang="bn" aria-current="false" onclick="swLang('bn');return false">বাংলা</a><a href="#" role="button" lang="or" aria-current="false" onclick="swLang('or');return false">ଓଡ଼ିଆ</a></div>
       <div class="footer-bottom">
         <span>© 2026 EScooterwale. Prices are ex-showroom<span data-sw="priceCityIn"></span>. Data updated <span data-sw="updated">December 2026</span>.</span>
         <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
@@ -759,10 +771,10 @@
 <div id="compareTrayMount"></div>
 </div>
 
-<script src="/min/data.js?v=374efe2d"></script>
+<script src="/min/data.js?v=d05b4087"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=ea7f37e9"></script>
+<script src="/min/components.js?v=caad68cd"></script>
 <script>
 document.getElementById('navMount').innerHTML=navHTML('');
 document.getElementById('footerMount').innerHTML=footerHTML();

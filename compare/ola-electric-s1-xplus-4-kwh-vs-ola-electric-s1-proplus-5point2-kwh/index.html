@@ -27,11 +27,11 @@
 <meta property="og:title" id="ogTitle" content="Ola S1 X+ 4 kWh vs S1 Pro+ 5.2 kWh: Difference, Price and Range (2026)">
 <meta property="og:description" id="ogDesc" content="Ola S1 X+ 4 kWh vs S1 Pro+ 5.2 kWh: what is the difference? ₹1,24,999 vs ₹1,74,999, real range 180 to 200 km vs 240 to 270 km, specs and which one to buy.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="/min/styles.css?v=a9c596ae">
-<script src="/min/data.js?v=374efe2d"></script>
+<link rel="stylesheet" href="/min/styles.css?v=57162fc0">
+<script src="/min/data.js?v=d05b4087"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=ea7f37e9"></script>
+<script src="/min/components.js?v=caad68cd"></script>
 <script src="/min/videos-db.js?v=c657076a"></script>
 <style>
 .cmp-header{background:var(--ink);padding:40px 0 32px;background-image:url('https://images.unsplash.com/photo-1571333250630-f0230c320b6d?auto=format&fit=crop&w=1400&q=80');background-size:cover;background-position:center;position:relative}
@@ -153,6 +153,11 @@
         <a href="/" class="nav-link" role="listitem">Home</a><a href="/listings" class="nav-link" role="listitem">All Scooters</a><a href="/compare" class="nav-link active" role="listitem">Compare</a><a href="/best" class="nav-link" role="listitem">Best For</a><a href="/trending" class="nav-link" role="listitem">Trending</a><a href="/launches" class="nav-link" role="listitem">Launches</a><a href="/emi" class="nav-link" role="listitem">EMI Calc</a>
       </div>
       <label class="lang-sel-wrap" translate="no"><select class="lang-sel" aria-label="Language" onchange="swLang(this.value)"><option value="en" selected="">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="gu">ગુજરાતી</option><option value="bn">বাংলা</option><option value="or">ଓଡ଼ିଆ</option></select></label>
+      <div class="nav-tools">
+        <button type="button" class="nav-ic" id="rdLangBtn" aria-label="Language: English" aria-haspopup="dialog" onclick="rdOpen('rdLangSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"></path></svg><span translate="no">EN</span></button>
+        <button type="button" class="nav-ic" id="rdSearchBtn" aria-label="Search" aria-haspopup="dialog" onclick="rdOpen('rdSearchSheet')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+        <button type="button" class="nav-price sw-onroad-btn" data-cta-location="nav-price">Get best price</button>
+      </div>
       <button class="hamburger" id="navToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -161,6 +166,14 @@
       <a href="/" class="mob-link">Home</a><a href="/listings" class="mob-link">All Scooters</a><a href="/compare" class="mob-link active">Compare</a><a href="/best" class="mob-link">Best For</a><a href="/trending" class="mob-link">Trending</a><a href="/launches" class="mob-link">Launches</a><a href="/emi" class="mob-link">EMI Calc</a>
     </div>
   </nav>
+  <div class="rd-sheet" id="rdLangSheet" hidden="" onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdLangH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdLangH">Choose your language</p><p>The whole site switches. Prices and specs stay the same.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdLangSheet')">×</button></div>
+      <div class="rd-langs" translate="no"><button type="button" class="rd-lang" lang="en" aria-current="true" onclick="swLang('en')">English<small>English</small></button><button type="button" class="rd-lang" lang="hi" aria-current="false" onclick="swLang('hi')">हिन्दी<small>Hindi</small></button><button type="button" class="rd-lang" lang="mr" aria-current="false" onclick="swLang('mr')">मराठी<small>Marathi</small></button><button type="button" class="rd-lang" lang="ta" aria-current="false" onclick="swLang('ta')">தமிழ்<small>Tamil</small></button><button type="button" class="rd-lang" lang="te" aria-current="false" onclick="swLang('te')">తెలుగు<small>Telugu</small></button><button type="button" class="rd-lang" lang="kn" aria-current="false" onclick="swLang('kn')">ಕನ್ನಡ<small>Kannada</small></button><button type="button" class="rd-lang" lang="gu" aria-current="false" onclick="swLang('gu')">ગુજરાતી<small>Gujarati</small></button><button type="button" class="rd-lang" lang="bn" aria-current="false" onclick="swLang('bn')">বাংলা<small>Bengali</small></button><button type="button" class="rd-lang" lang="or" aria-current="false" onclick="swLang('or')">ଓଡ଼ିଆ<small>Odia</small></button></div>
+    </div></div>
+    <div class="rd-sheet" id="rdSearchSheet" hidden="" onclick="if(event.target===this)rdClose(this.id)"><div class="rd-sheet-in" role="dialog" aria-modal="true" aria-labelledby="rdSearchH">
+      <div class="rd-sheet-hd"><div><p class="rd-sheet-t" id="rdSearchH">Search scooters</p><p>A model, a brand, or what you need, like family or best range.</p></div><button type="button" class="rd-x" aria-label="Close" onclick="rdClose('rdSearchSheet')">×</button></div>
+      <form class="rd-search" action="/listings" method="get" role="search"><input type="search" name="q" id="rdSearchQ" aria-label="Search a scooter or brand" placeholder="Search a scooter or brand" autocomplete="off"><button type="submit">Search</button></form>
+    </div></div>
   <nav class="mob-tab-bar" aria-label="Mobile tab navigation">
     <a href="/" class="mob-tab">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"></path><path d="M9 21V12h6v9"></path></svg>
@@ -289,7 +302,7 @@
         <span>Ola Electric</span>
       </div>
       <div class="cmp-col-name">S1 X+ 4 kWh</div>
-      <div class="cmp-hero-img"><img src="/images/cards/ola-electric-s1-xplus-4-kwh.webp?v=tq4zlm" alt="Ola Electric S1 X+ 4 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="cmp-hero-img"><img src="/images/cards/ola-electric-s1-xplus-4-kwh.webp?v=tppwhv" alt="Ola Electric S1 X+ 4 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
       <div class="cmp-col-price">₹1,24,999</div>
       <div style="margin-bottom:12px"><span class="stars">★★★★☆</span><span style="font-size:13px;font-weight:700;margin-left:4px">8.5/10 ScootScore</span></div>
       <a href="/scooters/ola-electric-s1-xplus-4-kwh" style="display:block;margin-bottom:8px"><button class="cmp-col-cta cmp-secondary" style="border:1.5px solid var(--border)">Full review →</button></a>
@@ -308,7 +321,7 @@
         <span>Ola Electric</span>
       </div>
       <div class="cmp-col-name">S1 Pro+ 5.2 kWh</div>
-      <div class="cmp-hero-img"><img src="/images/cards/ola-electric-s1-proplus-5point2-kwh.webp?v=tq4zlm" alt="Ola Electric S1 Pro+ 5.2 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="cmp-hero-img"><img src="/images/cards/ola-electric-s1-proplus-5point2-kwh.webp?v=tppwhv" alt="Ola Electric S1 Pro+ 5.2 kWh electric scooter" loading="lazy" onerror="this.style.display='none'"></div>
       <div class="cmp-col-price">₹1,74,999</div>
       <div style="margin-bottom:12px"><span class="stars">★★★★☆</span><span style="font-size:13px;font-weight:700;margin-left:4px">8.5/10 ScootScore</span></div>
       <a href="/scooters/ola-electric-s1-proplus-5point2-kwh" style="display:block;margin-bottom:8px"><button class="cmp-col-cta cmp-secondary" style="border:1.5px solid var(--border)">Full review →</button></a>
@@ -449,8 +462,6 @@
             <img src="/images/escooterwale_logo-72.webp" alt="EScooterwale" class="footer-logo-img" loading="lazy" width="32" height="32">
             <span><strong>EScooter</strong><em>wale</em></span>
           </div>
-          <p style="font-size:13px;line-height:1.7;color:rgba(255,255,255,.45);max-width:240px;margin:10px 0 12px">India's most honest EV scooter platform. Real-world range tests, zero brand bias, independent editorial.</p>
-          <div class="footer-tagline">₹0 commission · 100% independent</div>
         </div>
 
         <!-- Explore -->
@@ -501,6 +512,7 @@
 
       </div>
 
+      <div class="rd-foot-langs" translate="no" role="group" aria-label="Language"><a href="#" role="button" lang="en" aria-current="true" onclick="swLang('en');return false">English</a><a href="#" role="button" lang="hi" aria-current="false" onclick="swLang('hi');return false">हिन्दी</a><a href="#" role="button" lang="mr" aria-current="false" onclick="swLang('mr');return false">मराठी</a><a href="#" role="button" lang="ta" aria-current="false" onclick="swLang('ta');return false">தமிழ்</a><a href="#" role="button" lang="te" aria-current="false" onclick="swLang('te');return false">తెలుగు</a><a href="#" role="button" lang="kn" aria-current="false" onclick="swLang('kn');return false">ಕನ್ನಡ</a><a href="#" role="button" lang="gu" aria-current="false" onclick="swLang('gu');return false">ગુજરાતી</a><a href="#" role="button" lang="bn" aria-current="false" onclick="swLang('bn');return false">বাংলা</a><a href="#" role="button" lang="or" aria-current="false" onclick="swLang('or');return false">ଓଡ଼ିଆ</a></div>
       <div class="footer-bottom">
         <span>© 2026 EScooterwale. Prices are ex-showroom<span data-sw="priceCityIn"></span>. Data updated <span data-sw="updated">December 2026</span>.</span>
         <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
