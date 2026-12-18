@@ -21,256 +21,274 @@
 <meta property="og:image:alt" content="EScooterwale"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://www.escooterwale.in/images/og/scooter-detail.jpg?v=217239b4"/>
-<meta name="description" id="pgDesc" content="Price, real-world range from our tests, specs, subsidy and our verdict for every electric scooter sold in India."/>
+<meta name="description" id="pgDesc" content="Price, real range, specs, subsidy and our verdict for every electric scooter sold in India."/>
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/scooter-detail"/>
 <meta property="og:type" content="product"/>
-<link rel="stylesheet" href="/min/styles.css?v=96cd96b4"/>
+<link rel="stylesheet" href="/min/styles.css?v=f778c3bd"/>
 <script type="application/ld+json" id="pgSchema">{"@context":"https://schema.org","@type":"WebPage"}</script>
-<link rel="stylesheet" href="/min/scooter-detail.css?v=ca4af85e"/>
+<link rel="stylesheet" href="/min/scooter-detail.css?v=cbf2d787"/>
 
 <!-- Favicon -->
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body>
+<body class="rd-scooter">
 <div id="navMount"></div>
 <div class="page-wrap">
 
-<div class="breadcrumb">
-  <div class="container">
-    <div class="breadcrumb-inner" id="bcInner">
-      <a href="/">Home</a><span class="bc-sep">›</span>
-      <a href="/listings">Electric Scooters</a><span class="bc-sep">›</span>
-      <span id="bcBrand">Ola Electric</span><span class="bc-sep">›</span>
-      <span id="bcName">S1 Pro Gen 2</span>
+<!-- FOLD 1: product first (Scooter1 / DScooter top) -->
+<section class="sd-hero" id="sdOverview">
+  <div class="container sd-wrap">
+    <div class="breadcrumb-inner sd-bc" id="bcInner">
+      <a href="/">Home</a><span class="bc-sep" aria-hidden="true">›</span>
+      <a href="/listings">Electric Scooters</a><span class="bc-sep" aria-hidden="true">›</span>
+      <a href="/listings" id="bcBrand">Brand</a><span class="bc-sep" aria-hidden="true">›</span>
+      <span id="bcName">Model</span>
     </div>
-  </div>
-</div>
-
-<div class="container">
-<div class="detail-layout">
-
-<!-- LEFT COLUMN -->
-<div class="left-col">
-
-  <!-- PRODUCT HERO CARD -->
-  <div class="product-hero-card">
-    <div class="product-hero-img" id="heroImgWrap">
-      <img id="heroImg" src="" alt="" loading="eager"/>
-      <div class="product-hero-img-overlay"></div>
+    <div class="sd-mtop">
+      <button type="button" class="sd-rbtn" id="sdBack" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button type="button" class="sd-rbtn sd-share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
     </div>
-    <div class="gallery-thumbs" id="galleryThumbs"></div>
-    <div class="product-hero-body">
-      <div class="product-brand" id="dBrand"></div>
-      <h1 class="product-title" id="dName"></h1>
-      <p class="product-lede" id="dLede" style="margin:4px 0 10px;font-size:14px;line-height:1.5;color:var(--ink-2)"></p>
-      <div class="product-meta-row">
-        <div id="dRatingRow"></div>
-        <span class="badge badge-outline">Updated <span data-sw="updated">December 2026</span></span>
-      </div>
-      <div class="badge-strip" id="dBadgeStrip"></div>
-      <div class="variant-row" id="variantRow"></div>
-      <div class="colour-row">
-        <span style="font-size:12px;color:var(--ink-3);white-space:nowrap">Colour:</span>
-        <div id="colourDots"></div>
-        <span class="colour-label" id="colourName"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SCOOT SCORE HERO -->
-  <div class="scoot-score-hero" id="scootScoreHero">
-    <div class="ssh-score-ring">
-      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <circle class="ring-bg" cx="50" cy="50" r="40"/>
-        <circle class="ring-fill" id="scoreRingFill" cx="50" cy="50" r="40"
-          stroke-dasharray="251.2"
-          stroke-dashoffset="251.2"/>
-      </svg>
-      <div class="ssh-score-inner">
-        <div class="ssh-score-num" id="dScore">—</div>
-        <div class="ssh-score-denom">out of 10</div>
-      </div>
-    </div>
-    <div class="ssh-content">
-      <div class="ssh-title">EScooterwale Scoot Score</div>
-      <p class="ssh-verdict" id="dVerdict"></p>
-      <div class="ssh-score-bars" id="scoreBarsMini"></div>
-    </div>
-  </div>
-
-  <!-- KEY METRICS -->
-  <div class="metrics-section">
-    <div class="metrics-row" id="dMetrics"></div>
-  </div>
-
-  <!-- LEAD + MATCH: name and mobile form, and the match quiz button -->
-  <div class="lead-box-wrap">
-  <section class="lead-box" id="modelLead" data-cta-location="model_lead" data-lead-form="scooter">
-    <div class="cl-box cl-form">
-      <div class="eyebrow">Get matched</div>
-      <h2 class="cl-h">Give us your details</h2>
-      <p class="cl-sub">We will try to match you with the best scooter.</p>
-      <form id="clForm" novalidate>
-        <div class="cl-fields">
-          <label class="cl-field"><span>Name</span><input id="clName" name="name" autocomplete="name" maxlength="80" placeholder="Your name"/></label>
-          <label class="cl-field"><span>Mobile number</span><input id="clMobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" placeholder="10-digit mobile number"/></label>
+    <div class="sd-hgrid">
+      <div class="sd-gal">
+        <div class="sd-gal-img" id="heroImgWrap">
+          <span class="sd-word" id="sdWord" aria-hidden="true"></span>
+          <img id="heroImg" src="" alt="" loading="eager"/>
+          <span class="sd-gal-acts">
+            <button type="button" class="sd-rbtn sd-cmp-btn" aria-label="Add to compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <button type="button" class="sd-rbtn sd-share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+          </span>
         </div>
-        <div class="cl-hp" aria-hidden="true"><label for="clWeb">Website</label><input id="clWeb" name="website" tabindex="-1" autocomplete="off"/></div>
-        <button class="btn btn-primary" type="submit" id="clSubmit">Submit</button>
-        <p class="cl-consent" id="clConsentRow"><span id="clConsentText">By submitting, I agree that EScooterwale and its partner scooter brands and dealers may contact me about on-road prices, test rides, offers and the EScooterwale newsletter. I can unsubscribe any time.</span></p>
-        <p class="cl-err" id="clErrName" hidden>Please enter your name.</p>
-        <p class="cl-err" id="clErrMobile" hidden>Please enter a valid 10-digit mobile number.</p>
-        <p class="cl-err" id="clErrSave" hidden>Could not save right now. Please try again.</p>
-      </form>
-      <div class="cl-done" id="clDone" hidden>Thanks, we have your details. We will try to match you with the best scooter.</div>
-    </div>
-    <div class="cl-box cl-match">
-      <div class="eyebrow">Not sure which scooter?</div>
-      <h2 class="cl-h">Find your perfect match</h2>
-      <p class="cl-sub">Answer a few quick questions about your budget and daily ride, and see the scooters that suit you best.</p>
-      <a class="btn btn-primary cl-match-btn" href="/match" id="clMatchBtn">Match with your dream scooter</a>
-    </div>
-  </section>
-  </div>
-
-  <!-- BEST FOR / AVOID IF — redesigned -->
-  <div class="decision-section">
-    <div class="decision-two-col" id="dDecision"></div>
-  </div>
-
-  <!-- HEAD-TO-HEAD: links to every comparison page this model is in (filled by scooter-detail.js) -->
-  <div class="h2h-links" id="dH2H" hidden></div>
-
-  <!-- OWNER VOICES (videos + community links) -->
-  <div class="amazon-widget">
-    <div class="amazon-widget-header">
-      <div class="amazon-widget-title">What owners say</div>
-    </div>
-    <div id="amazonRatingBody">
-
+        <div class="sd-dots" id="galleryThumbs"></div>
+      </div>
+      <div class="sd-info">
+        <div class="sd-top">
+          <div class="sd-top-l">
+            <div class="sd-meta"><span id="dBrand"></span><i aria-hidden="true"></i><span class="sd-star" id="dRatingRow"></span></div>
+            <h1 class="sd-h1" id="dName"></h1>
+          </div>
+          <button type="button" class="sd-plus sd-cmp-btn" aria-label="Add to compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+        <p class="sd-lede" id="sdShort"></p>
+        <div class="sd-stats" id="sdStats"></div>
+        <div class="sd-pbox">
+          <div class="sd-pbox-top">
+            <span class="sd-pbox-p"><b id="sdPrice"></b><small id="sdPriceNote"></small></span>
+            <a class="sd-black" href="#sdCityPrices">Check my city<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div id="sdLeadMount" class="sd-lead"></div>
+        </div>
+      </div>
     </div>
   </div>
+</section>
 
-  <!-- TABS -->
-  <div class="tabs-card">
-    <div class="tab-nav">
-      <button class="tab-btn active" onclick="swTab(this,'specs')">Full Specs</button>
-      <button class="tab-btn" onclick="swTab(this,'emi')">EMI Calculator</button>
-    </div>
-    <div class="tab-body">
-      <div class="tab-panel active" id="tab-specs"><div id="specTable"></div></div>
-      <div class="tab-panel" id="tab-emi"><div id="emiBody"></div></div>
+<!-- FOLDS 2 to 4: specs, range, rivals (Scooter2, Scooter3, Scooter4 / DScooter dark part) -->
+<section class="sd-dark">
+  <div class="sd-sub" id="sdSub">
+    <div class="container sd-sub-in">
+      <div class="sd-sub-hd">
+        <button type="button" class="sd-gbtn" id="sdBack2" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <span class="sd-sub-t" id="sdSubName" translate="no"></span>
+        <button type="button" class="sd-gbtn sd-share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+      </div>
+      <nav class="sd-tabs" aria-label="On this page">
+        <a href="#sdOverview" data-tab="sdOverview" class="sd-tab-on">Overview</a>
+        <a href="#sdSpecs" data-tab="sdSpecs">Specs</a>
+        <a href="#sdRange" data-tab="sdRange">Range</a>
+        <a href="#sdRivals" data-tab="sdRivals">Rivals</a>
+      </nav>
+      <div class="sd-sub-buy" data-no-onroad>
+        <span class="sd-sub-n" id="sdSubName2" translate="no"></span>
+        <b class="sd-sub-p" id="sdSubPrice"></b>
+        <button type="button" class="sd-green sw-onroad-btn" data-cta-location="model_subbar">Get best price<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
     </div>
   </div>
 
-  <!-- QUIZ PROMPT -->
-  <a class="qp-card" id="quizPrompt" href="/match" data-cta-location="model-quiz-prompt">
-    
-    <span class="qp-txt"><span class="qp-model" id="qpModel" translate="no"></span><b>Is it right for you?</b><span>Answer 7 quick questions and see how it ranks for the way you ride.</span></span>
-    <span class="qp-btn">Take the 1-minute match</span>
-  </a>
-
-  <a class="lang-city-link" id="langCityLink" hidden></a>
-  <div id="lineupMount"></div>
-
-  <!-- SIMILAR -->
-  <div>
-    <h2 style="font-size:20px;font-weight:800;margin-bottom:16px">Compare with similar EV scooters</h2>
-    <div class="similar-grid" id="similarGrid"></div>
-  </div>
-
-  <!-- PEOPLE ALSO COMPARED -->
-  <div id="alsoComparedWrap" hidden>
-    <h2 style="font-size:20px;font-weight:800;margin:28px 0 14px">People also compared</h2>
-    <div class="also-cmp" id="alsoCompared"></div>
-  </div>
-
-</div><!-- /left-col -->
-
-<!-- RIGHT STICKY PANEL -->
-<div class="sticky-buy" id="stickyBuy">
-
-  <div class="buy-card">
-    <div class="buy-price-label" id="buyPriceLabel">Ex-showroom price</div>
-    <div class="buy-price-main" id="buyPrice">₹1,39,999</div>
-    <div class="buy-price-note" id="buyNote">+ on-road charges · EMI from <span id="buyEMI">₹3,820</span>/mo</div>
-    <div class="cp-box" id="cityPriceBox"></div>
-    <div class="emi-strip mt-12">
-      <div class="emi-strip-label">EMI starting from</div>
-      <div class="emi-strip-val" id="emiStrip">₹3,820 <span style="font-size:14px;font-weight:400;color:var(--ink-3)">/month</span></div>
-      <div class="emi-strip-note" id="emiStripNote">48 mo · 12% · no down payment</div>
+  <div class="container sd-folds">
+    <div class="sd-orc">
+      <span class="sd-orc-word" id="sdOrcWord" aria-hidden="true"></span>
+      <img id="sdOrcImg" src="" alt="" loading="lazy"/>
+      <div class="sd-orc-t">
+        <b>Your on-road price</b>
+        <span id="sdOrcFrom"></span>
+        <a class="sd-black" href="#sdCityPrices">Check my city<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <a href="#" id="buyBrandLink" target="_blank" rel="noopener">
-        <button class="btn-brand">
-          <span id="buyBtnLogo" style="flex-shrink:0"></span>
-          <span id="buyBrandText">Buy on Ola Electric</span>
-          <span style="font-size:18px">↗</span>
-          <div class="btn-brand-note">You'll be redirected to the official brand website</div>
-        </button>
+
+    <div class="sd-sec" id="sdSpecs">
+      <div class="sd-hd"><h2>Specs</h2><a class="sd-more" id="sdAllSpecs" href="#sdFull">All specs<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+      <div class="sd-tiles" id="sdTiles"></div>
+    </div>
+
+    <div class="sd-sec" id="sdRange">
+      <div class="sd-hd"><h2>Range</h2></div>
+      <div class="sd-rgrid">
+        <div class="sd-card sd-rcard">
+          <div><h3>Claimed vs real range</h3><p>Per full charge</p></div>
+          <div class="sd-bar-row"><span class="sd-bar-l"><span id="sdClaimL">Claimed</span><b id="sdClaimV"></b></span><span class="sd-bar"><span id="sdClaimBar" class="sd-bar-grey"></span></span></div>
+          <div class="sd-bar-row"><span class="sd-bar-l"><span>Real range</span><b id="sdRealV"></b></span><span class="sd-bar"><span id="sdRealBar"></span></span></div>
+          <p class="sd-rnote" id="sdRangeNote"></p>
+        </div>
+        <div class="sd-fits" id="dDecision"></div>
+      </div>
+    </div>
+
+    <div class="sd-sec" id="sdRivals">
+      <div class="sd-hd"><h2>Compare with rivals</h2><a class="sd-more" href="/compare">All<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+      <div class="sd-rivals" id="sdRivalGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MORE ABOUT THIS SCOOTER: every section the page had before the redesign, restyled -->
+<section class="sd-light" id="sdMore">
+  <div class="container">
+    <div class="sd-more-hd"><span class="sd-eyebrow">More about this scooter</span><p class="sd-more-t" id="sdMoreName" translate="no"></p></div>
+
+    <div class="sd-lsec" id="sdVerdict">
+      <div class="sd-lhd"><h2>Our verdict</h2></div>
+      <div class="sd-lcard sd-score">
+        <div class="ssh-score-ring">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle class="ring-bg" cx="50" cy="50" r="40"/><circle class="ring-fill" id="scoreRingFill" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="251.2"/></svg>
+          <div class="ssh-score-inner"><div class="ssh-score-num" id="dScore">0</div><div class="ssh-score-denom">out of 10</div></div>
+        </div>
+        <div class="ssh-content">
+          <div class="ssh-title">EScooterwale Scoot Score</div>
+          <p class="ssh-verdict" id="dVerdict"></p>
+          <p class="sd-fact" id="dLede"></p>
+          <div class="sd-badges" id="dBadgeStrip"></div>
+          <div class="ssh-score-bars" id="scoreBarsMini"></div>
+          <p class="sd-upd">Updated <span data-sw="updated">December 2026</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sd-lsec" id="sdPrice">
+      <div class="sd-lhd"><h2>Price and variants</h2></div>
+      <div class="sd-pgrid">
+        <div class="sd-lcard">
+          <div class="buy-price-label" id="buyPriceLabel">Ex-showroom price</div>
+          <div class="buy-price-main" id="buyPrice"></div>
+          <div class="buy-price-note" id="buyNote"></div>
+          <div class="emi-strip">
+            <div class="emi-strip-label">EMI starting from</div>
+            <div class="emi-strip-val" id="emiStrip"></div>
+            <div class="emi-strip-note" id="emiStripNote"></div>
+          </div>
+          <div class="sd-sublbl">Variants</div>
+          <div class="variant-row" id="variantRow"></div>
+          <div class="colour-row">
+            <span class="sd-sublbl">Colour</span>
+            <div id="colourDots"></div>
+            <span class="colour-label" id="colourName"></span>
+          </div>
+          <div class="sd-buy">
+            <a href="#" id="buyBrandLink" class="sd-brandlink" target="_blank" rel="noopener"><span id="buyBtnLogo"></span><span id="buyBrandText">Visit brand site</span><span aria-hidden="true">↗</span></a>
+            <a href="#" id="testRideBtn" class="sd-soft" target="_blank" rel="noopener" data-out="test-ride" style="display:none">Book a test ride ↗</a>
+            <a href="#" id="dealerBtn" class="sd-soft" target="_blank" rel="noopener" data-out="dealer">Find nearest dealer ↗</a>
+            <a href="/compare" id="addCompareBtn" class="sd-soft">+ Add to comparison</a>
+          </div>
+          <p class="sd-small">These links open the brand's official website.</p>
+        </div>
+        <div class="sd-lcard" id="sdCityPrices">
+          <h3 class="sd-h3">On-road price by city</h3>
+          <div class="cp-box" id="cityPriceBox"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sd-lsec">
+      <div class="sd-lhd"><h2>Key numbers</h2></div>
+      <div class="metrics-row" id="dMetrics"></div>
+    </div>
+
+    <div class="sd-lsec" id="sdFull">
+      <div class="sd-lhd"><h2>Full specs</h2></div>
+      <div class="sd-lcard" id="specTable"></div>
+    </div>
+
+    <div class="sd-lsec" id="sdEmi">
+      <div class="sd-lhd"><h2>EMI calculator</h2></div>
+      <div class="sd-lcard" id="tab-emi"></div>
+    </div>
+
+    <div class="sd-lsec" id="sdCompare">
+      <div class="sd-lhd"><h2>Comparisons</h2></div>
+      <div class="h2h-links" id="dH2H" hidden></div>
+      <div id="alsoComparedWrap" hidden>
+        <h3 class="sd-h3">People also compared</h3>
+        <div class="also-cmp" id="alsoCompared"></div>
+      </div>
+      <div class="sd-lcard sd-qcmp">
+        <h3 class="sd-h3">Quick compare</h3>
+        <div class="sd-qcmp-row"><div id="vsA"></div><span>VS</span><a href="/compare" class="sd-qcmp-add">+ Add scooter</a></div>
+        <a href="/compare" class="sd-dkbtn">Full comparison<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <a class="lang-city-link" id="langCityLink" hidden></a>
+    <div class="sd-lsec" id="lineupMount"></div>
+
+    <div class="sd-lsec">
+      <div class="sd-lhd"><h2>What owners say</h2></div>
+      <div class="sd-lcard" id="amazonRatingBody"></div>
+    </div>
+
+    <div class="sd-lsec sd-matchrow">
+      <a class="qp-card" id="quizPrompt" href="/match" data-cta-location="model-quiz-prompt">
+        <span class="qp-txt"><span class="qp-model" id="qpModel" translate="no"></span><b>Is it right for you?</b><span>Answer 7 quick questions and see how it ranks for the way you ride.</span></span>
+        <span class="qp-btn">Take the 1-minute match</span>
       </a>
-      <a href="/compare" id="addCompareBtn"><button class="buy-secondary-btn">+ Add to comparison</button></a>
-      <a href="#" id="testRideBtn" target="_blank" rel="noopener" data-out="test-ride" style="display:none"><button class="buy-secondary-btn">Book a test ride ↗</button></a>
-      <a href="#" id="dealerBtn" target="_blank" rel="noopener" data-out="dealer"><button class="buy-secondary-btn">Find nearest dealer ↗</button></a>
+      <div id="sdMatchMount"></div>
     </div>
-    <p style="font-size:11px;color:var(--ink-4);text-align:center;margin-top:10px">You'll be redirected to the brand's official website</p>
-  </div>
 
-  <!-- SCORE CARD -->
-  <div class="score-card">
-    <div class="label-sm mb-12">EScooterwale score breakdown</div>
-    <div id="scoreRows"></div>
-  </div>
-
-  <!-- COMPARE WIDGET -->
-  <div class="compare-widget-card">
-    <h4 class="mb-12">Quick compare</h4>
-    <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-      <div id="vsA" style="flex:1;background:var(--surf-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:10px;text-align:center;font-size:12px;font-weight:700"></div>
-      <span style="font-size:11px;font-weight:700;color:var(--ink-3)">VS</span>
-      <div style="flex:1;background:var(--surf-2);border:1.5px dashed var(--border);border-radius:var(--r-sm);padding:10px;text-align:center;font-size:12px;color:var(--ink-3);cursor:pointer" onclick="window.location='/compare'">+ Add scooter</div>
+    <div class="sd-lsec">
+      <div class="sd-lhd"><h2>Compare with similar EV scooters</h2></div>
+      <div class="similar-grid" id="similarGrid"></div>
     </div>
-    <a href="/compare"><button class="btn btn-primary btn-full">Full comparison →</button></a>
-  </div>
 
-  <!-- TRUST -->
-  <div class="card" style="padding:18px">
-    <div class="label-sm mb-12">Why trust EScooterwale?</div>
-    <div style="display:flex;flex-direction:column;gap:8px">
-      <div class="trust-item"><span class="trust-icon">✓</span><span style="font-size:13px">Real-world test data, not manufacturer claims</span></div>
-      <div class="trust-item"><span class="trust-icon">✓</span><span style="font-size:13px">Independent reviews, not paid by brands</span></div>
-      <div class="trust-item"><span class="trust-icon">✓</span><span style="font-size:13px">Prices checked every week</span></div>
-      <div class="trust-item"><span class="trust-icon">✓</span><span style="font-size:13px">₹0 commission from any brand</span></div>
+    <div class="sd-lsec">
+      <div class="sd-lcard sd-about">
+        <h3 class="sd-h3">About these numbers</h3>
+        <ul>
+          <li>Real range is worked out from the claimed range.</li>
+          <li>Prices are ex-showroom. On-road adds road tax, insurance and handling.</li>
+          <li>Data updated <span data-sw="updated">December 2026</span>.</li>
+        </ul>
+      </div>
     </div>
   </div>
+</section>
 
-</div><!-- /sticky-buy -->
-</div><!-- /detail-layout -->
-</div><!-- /container -->
+<!-- END (ScooterEnd board) -->
+<div class="sd-end">
+  <p>End of <span id="sdEndName" translate="no"></span></p>
+  <a href="#" class="sd-end-btn" id="sdTop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Back to top</a>
+</div>
 
 <div id="footerMount"></div>
 <div id="compareTrayMount"></div>
 </div>
-<!-- STICKY BUY BAR -->
-<div id="stickyBuyBar">
+
+<!-- price bar on phones (in place of the tab bar, as in the design) -->
+<div id="stickyBuyBar" data-no-onroad>
   <div class="sbar-info">
-    <div class="sbar-name" id="sbarName">Electric Scooter</div>
-    <div class="sbar-price" id="sbarPrice">₹—</div>
-    <div class="sbar-emi" id="sbarEmi">EMI from —/mo</div>
+    <div class="sbar-name" id="sbarName" translate="no"></div>
+    <div class="sbar-price" id="sbarPrice"></div>
+    <div class="sbar-emi" id="sbarEmi">ex-showroom</div>
   </div>
-  <a href="#" id="sbarLink" target="_blank" rel="noopener" class="sbar-btn">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-    Buy on Brand Site
-  </a>
+  <a href="#" id="sbarLink" class="sbar-call" target="_blank" rel="noopener" data-out="dealer" aria-label="Find a dealer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+  <button type="button" class="sbar-btn sw-onroad-btn" data-cta-location="model_pricebar">Get best price<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 </div>
 
 <script src="/min/data.js?v=d05b4087"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
 <script src="/min/trending-data.js?v=745f990e"></script>
-<script src="/min/components.js?v=caad68cd"></script>
+<script src="/min/components.js?v=15154f2e"></script>
 <script src="/min/videos-db.js?v=c657076a"></script>
-<script src="/min/scooter-detail.js?v=b0b4be19"></script>
+<script src="/min/scooter-detail.js?v=dc21cf86"></script>
 </body>
 </html>
