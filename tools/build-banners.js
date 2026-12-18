@@ -73,4 +73,19 @@ if (!next.includes('<!--hero-preload-->')) next = next.replace('<link rel="canon
 if (next === page && !page.includes(block)) throw new Error('banner markers missing in index.html');
 fs.writeFileSync(f, next);
 console.log(`homepage carousel: ${slides.length} slides, ${cfg.intervalMs || 3000} ms`);
+// redesign 2026: the city pages show the same carousel (city.html, same markers), and each brand page
+// opens on that brand's own banners (brand.html reads window.SW_BANNERS between <!--brand-banners--> markers)
+if (fs.existsSync('city.html')) {
+  const cp = fs.readFileSync('city.html', 'utf8');
+  if (cp.includes('<!--banners-->')) fs.writeFileSync('city.html', cp.replace(/<!--banners-->[\s\S]*?<!--\/banners-->/, block.replace(/utm_campaign=home_banner/g, 'utm_campaign=city_banner')));
+}
+if (fs.existsSync('brand.html')) {
+  const bp = fs.readFileSync('brand.html', 'utf8');
+  const list = slides.map(s => {
+    const m = s.img.m && fs.existsSync('.' + s.img.m) ? s.img.m : s.img.d;
+    const u = new URL(s.url || s.home);
+    return { brand: s.brandId, name: s.brand + ' ' + s.model, url: u.toString(), d: `${webp(s.img.d, 1280)}?v=${ver(webp(s.img.d, 1280))}`, m: `${m === s.img.d ? webp(m, 1280) : webp(m)}?v=${ver(m === s.img.d ? webp(m, 1280) : webp(m))}` };
+  });
+  if (bp.includes('<!--brand-banners-->')) fs.writeFileSync('brand.html', bp.replace(/<!--brand-banners-->[\s\S]*?<!--\/brand-banners-->/, `<!--brand-banners--><script>window.SW_BANNERS=${JSON.stringify(list).replace(/</g, '\\u003c')};</script><!--/brand-banners-->`));
+}
 })();
