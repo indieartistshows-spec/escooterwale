@@ -1250,3 +1250,11 @@ body.rd-home .cr-highlight{background:var(--g);border-radius:20px}
  body.rd-home .rd-visit{height:44px;font-size:14px}
  .rd-way,body.rd-home .match-cta{height:48px;font-size:14px;padding:0 16px}
 }
+/* desktop: the banner name and Visit site sit on the banner, bottom left and right (GK, Dec 2026) */
+@media(min-width:901px){
+ body.rd-home .rd-bcap{position:absolute;left:0;right:0;top:calc(clamp(248px,36vw,560px) - 96px);z-index:4;background:none;border:0;pointer-events:none}
+ body.rd-home .rd-bcap-in{height:72px}
+ body.rd-home .rd-bname{pointer-events:auto;height:52px;display:inline-flex;align-items:center;padding:0 22px;border-radius:26px;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:var(--rd-btn-sh);font-size:24px;max-width:50%}
+ body.rd-home .rd-visit{pointer-events:auto;height:52px}
+ body.rd-home .rd-bname:empty{display:none}
+}
