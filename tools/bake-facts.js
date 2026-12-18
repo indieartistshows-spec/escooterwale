@@ -24,6 +24,7 @@ const facts = {
   bestRange: Math.max(...S.map(s => num(s.range))) + ' km',
   fastestCharge: Math.min(...S.map(s => num(s.charging)).filter(x => x > 0)) + ' hrs',
   maxCentral: SU ? inr(SU.central.cap) : '',
+  cities: (D.CITIES_DB || []).length || '',
 };
 let changed = 0;
 for (const f of fs.readdirSync(ROOT).filter(f => f.endsWith('.html'))) {

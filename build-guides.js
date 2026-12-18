@@ -148,7 +148,7 @@ const SIDEBAR_SUBSIDY = `
   </div>`;
 
 // real range tested by us or estimated (same markup as components.js rrTag)
-const rrTag = s => `<small class="rr-tag${s.realRangeEstimated ? ' rr-est' : ''}">${s.realRangeEstimated ? 'Estimated' : 'Tested'}</small>`;
+const rrTag = s => ''; // no tested or estimated marks (GK, Dec 2026)
 module.exports = { rrTag, page, SHELL, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB };
 
 if (require.main === module) {

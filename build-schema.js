@@ -22,7 +22,7 @@ const ORG = {
   url: `${BASE}/`,
   logo: { '@type': 'ImageObject', url: `${BASE}/images/escooterwale_logo.png` },
   image: `${BASE}/og-image.jpg`,
-  description: `Independent electric scooter comparison and review platform for India. Real-world range testing, ScootScore ratings and buyer guides across ${SCOOTERS_DB.length} models from ${BRANDS_DB.length} brands.`,
+  description: `Electric scooter comparison and review platform for India. Real-world range, ScootScore ratings and buyer guides across ${SCOOTERS_DB.length} models from ${BRANDS_DB.length} brands.`,
   areaServed: { '@type': 'Country', name: 'India' },
   knowsAbout: ['Electric scooters','Electric two-wheelers','EV range testing','PM e-Drive subsidy','Indian EV market']
   // TODO Abhishek: add "sameAs": ["https://instagram.com/...","https://youtube.com/..."] once profiles are live

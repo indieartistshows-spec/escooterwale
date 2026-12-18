@@ -574,7 +574,7 @@ const band = (label, lo, hi) => {
   const cheapest = list[0], best = [...list].sort((a, b) => b.score - a.score)[0];
   return `  <h3>${label} <span style="font-weight:500;color:var(--ink-3);font-size:15px">(${list.length} models)</span></h3>
   <p>Cheapest is the <a href="/scooters/${cheapest.id}">${cheapest.brand} ${cheapest.name}</a> at ${inr(cheapest.price)}. Highest ScootScore in this band is the <a href="/scooters/${best.id}">${best.brand} ${best.name}</a> at ${best.score}/10, ${inr(best.price)}.</p>
-  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range (${s.realRangeEstimated ? 'estimated' : 'tested by us'}), ScootScore ${s.score}</li>`).join('')}</ul>`;
+  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
 };
 
 page({
@@ -891,19 +891,29 @@ ${chemRows}
   </div>`
 });
 
-// homepage "Electric scooter price by brand" links, written into the page so crawlers that do not
-// run scripts see them too (components.js fills the same box in the browser when it is empty)
-{ const fs = require('fs'), D = require('./data.js'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+// "Electric scooter price by brand" links, written into the page so crawlers that do not run scripts
+// see them too (components.js fills the same box in the browser when it is empty). Redesign 2026: this
+// block moved from the homepage to /know-before-you-buy with the rest of the old lower homepage.
+{ const fs = require('fs'), D = require('./data.js'), f = 'know-before-you-buy.html', h0 = fs.readFileSync(f, 'utf8');
   const name = b => ({ 'bajaj-chetak': 'Bajaj Chetak' })[b.id] || b.shortName || b.name;
   const rows = D.BRANDS_DB.map(b => { const ms = D.SCOOTERS_DB.filter(x => x.brandSlug === b.id); return ms.length ? { b, n: ms.length, lo: Math.min(...ms.map(x => x.nationalPrice || x.price)) } : null; }).filter(Boolean).sort((x, y) => y.n - x.n);
   const html = `<section class="sw-brand-prices"><h2>Electric scooter price by brand</h2><div class="sw-bp-row">${rows.map(r => `<a class="sw-bp" href="/brands/${r.b.id}"><b>${name(r.b)} electric scooter price</b><span>from ${inr(r.lo)}</span></a>`).join('')}</div></section>`;
   const h1 = h0.replace(/<div id="swBrandPriceLinks">[\s\S]*?<\/div><!--\/swBrandPriceLinks-->|<div id="swBrandPriceLinks"><\/div>/, `<div id="swBrandPriceLinks">${html}</div><!--/swBrandPriceLinks-->`);
   if (h1 !== h0) fs.writeFileSync(f, h1); }
 
-// homepage price table, under ₹1 lakh block and on-road prices by city, written into the page
-{ const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+// price table, under ₹1 lakh block and on-road prices by city (the same three blocks are on
+// /electric-scooter-price); redesign 2026: on /know-before-you-buy, the homepage shows "Prices today" below
+{ const fs = require('fs'), f = 'know-before-you-buy.html', h0 = fs.readFileSync(f, 'utf8');
   const html = `<div class="container">${priceGlanceHTML()}${under1LakhHTML()}${cityOnroadHTML()}</div>`;
   const h1 = h0.replace(/<div id="swHomePrices">[\s\S]*?<\/div><!--\/swHomePrices-->|<div id="swHomePrices"><\/div>/, `<div id="swHomePrices">${html}</div><!--/swHomePrices-->`);
+  if (h1 !== h0) fs.writeFileSync(f, h1); }
+
+// homepage "Prices today" (redesign 2026): the five cheapest scooters with real range, ex-showroom and on-road,
+// written into the page so crawlers see the prices too; the page script only switches ex-showroom / on-road
+{ const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+  const five = byPrice.slice(0, 5);
+  const html = `<div class="rd-plist">${five.map((s, i) => `<a class="rd-prow" href="/scooters/${s.id}"><span class="rd-pimg"><img src="${s.cardImg}" alt="${s.fullName}" width="96" height="72" loading="lazy" decoding="async"/><b>${i + 1}</b></span><span class="rd-pname"><span translate="no">${s.fullName}</span><small>${sp(s.realRange)}</small></span><span class="rd-pval"><b data-ex="${inr(s.nationalPrice || s.price)}" data-or="${inr(s.onRoad)}">${inr(s.nationalPrice || s.price)}</b><small class="rd-pkind">ex-showroom</small></span></a>`).join('')}</div>`;
+  const h1 = h0.replace(/<div id="rdPrices">[\s\S]*?<\/div><!--\/rdPrices-->|<div id="rdPrices"><\/div>/, `<div id="rdPrices">${html}</div><!--/rdPrices-->`);
   if (h1 !== h0) fs.writeFileSync(f, h1); }
 
 // homepage title: the month and the starting price follow the data every build

@@ -122,10 +122,10 @@ function brandLogoHTML(slug, sz=28){
 // ── SCOOTER CARD HTML (CarWale-style, ScootScore prominent) ──
 // Real range: our own test, or an estimate until we test it (data/scooters.json realRangeEstimated)
 function rrEst(s){return !!(s&&s.realRangeEstimated)}
-function rrLabel(s){return rrEst(s)?'Real range, estimated':'Real range, tested by us'}
-function rrShort(s){return rrEst(s)?'Estimated range':'Tested range'}
-function rrTag(s){return `<small class="rr-tag${rrEst(s)?' rr-est':''}">${rrEst(s)?'Estimated':'Tested'}</small>`}
-const RR_NOTE='Worked out from the claimed range. Not yet tested by us.';
+function rrLabel(s){return 'Real range'} // no tested or estimated marks (GK, Dec 2026: no claims anywhere)
+function rrShort(s){return 'Real range'}
+function rrTag(s){return ''}
+const RR_NOTE='Worked out from the claimed range.';
 
 function scooterCardHTML(s, opts={}){
   const {showCompare=true, extraClass=''} = opts;
@@ -397,6 +397,7 @@ function footerHTML(){
             <img src="/images/escooterwale_logo-72.webp" alt="EScooterwale" class="footer-logo-img" loading="lazy" width="32" height="32" />
             <span><strong>EScooter</strong><em>wale</em></span>
           </div>
+          <p style="font-size:13px;line-height:1.7;color:rgba(255,255,255,.55);max-width:260px;margin:10px 0 12px">Compare electric scooter prices, range and specs across India, and get the on-road price from dealers near you.</p>
         </div>
 
         <!-- Explore -->
