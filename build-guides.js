@@ -8,10 +8,13 @@ const fs = require('fs');
 const { SCOOTERS_DB } = require('./data.js');
 
 const BASE = 'https://www.escooterwale.in';
-// "Verified" date comes from the subsidy data file, so it moves only when the facts are re-checked
+// the "Updated" date comes from the subsidy data file, so it moves only when the facts are re-checked
 const SUBSIDY_DATA = JSON.parse(fs.readFileSync('data/subsidy.json', 'utf8'));
 const VERIFIED = new Date(SUBSIDY_DATA.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const SHELL = fs.readFileSync('guide-shell.template', 'utf8');
+const LAYOUT = require('./guide-layout.js');
+// guides written as data (data/guides.json) join the buyer guides grid too
+const hubExtra = () => { try { return (JSON.parse(fs.readFileSync('data/guides.json', 'utf8')).guides || []).map(g => ({ href: `/guide-${g.slug}`, t: g.crumb, s: g.hubLine || g.eyebrow || 'Buying guide', c: g.hubCat || 'all', i: 'doc' })); } catch (e) { return []; } };
 
 /* ── shared helpers ─────────────────────────────────────── */
 const kwh = s => parseFloat(String(s.battery).match(/[\d.]+/)[0]);
@@ -36,7 +39,8 @@ function leadAfterFirstSection(body) {
   const first = body.indexOf('<h2'), second = first < 0 ? -1 : body.indexOf('<h2', first + 3);
   return second < 0 ? body + '\n' + LEAD_MOUNT : body.slice(0, second) + LEAD_MOUNT + '\n' + body.slice(second);
 }
-function page({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, crumb, body, sidebar, schema }) {
+// pages still on the old shell (launches, upcoming models): unchanged markup
+function legacyHTML({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, crumb, body, sidebar, schema }) {
   // the shell already closes </head>; drop it so we can inject schema first
   const openHead = SHELL.replace(/<\/head>\s*$/, '')
     .replace('{{TITLE}}', `<title>${title}</title>`)
@@ -98,6 +102,41 @@ document.getElementById('footerMount').innerHTML=footerHTML();
 </body>
 </html>
 `;
+  return html;
+}
+
+// redesign 2026: guides, the price list and brand comparisons (guide-*, <a>-vs-<b>; electric-scooter-price is another template)
+const RD_FILE = f => /^(guide-[a-z0-9-]+|[a-z]+-vs-[a-z]+)\.html$/.test(f);
+function page({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, crumb, body, sidebar, schema, answer, facts, top, parent, meta }) {
+  if (!RD_FILE(file)) return writePage(file, legacyHTML({ file, title, desc, canon, eyebrow, h1, standfirst, readTime, crumb, body, sidebar, schema }));
+  // the shell already closes </head>; drop it so we can inject schema first (the old guide styles stay out)
+  const openHead = SHELL.replace(/<\/head>\s*$/, '').replace(/<style>[\s\S]*?<\/style>\n?/, '')
+    .replace('{{TITLE}}', `<title>${title}</title>`)
+    .replace('{{DESC}}', `<meta name="description" content="${desc}"/>`)
+    .replace('{{CANON}}', `<link rel="canonical" href="${BASE}${canon}"/>`);
+  // redesign 2026 (boards Guide1..7, DGuide): guide-layout.js builds the page, guide.js runs it
+  const html = openHead
+    + (schema ? `<script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n</script>\n` : '')
+    + `</head>
+<body class="rd-guide">
+${LAYOUT.layout({ crumb, parent, eyebrow, h1, standfirst, meta: meta || `EScooterwale Editorial · Updated ${VERIFIED} · ${readTime}`,
+    answer, facts, top, sidebar, current: canon, hubExtra: hubExtra(), body: leadAfterFirstSection(body) })}
+
+<script src="data.js"></script>
+<script src="seo.js"></script>
+<script src="outbound.js"></script>
+<script src="components.js"></script>
+<script>
+document.getElementById('navMount').innerHTML=navHTML('news');
+document.getElementById('footerMount').innerHTML=footerHTML();
+</script>
+<script src="guide.js"></script>
+</body>
+</html>
+`;
+  writePage(file, html);
+}
+function writePage(file, html) {
   const heads = (html.match(/<\/head>/g) || []).length;
   if (heads !== 1) throw new Error(`${file}: expected exactly one </head>, found ${heads}`);
   fs.writeFileSync(file, html);
@@ -135,7 +174,7 @@ const SIDEBAR_SUBSIDY = `
   </div>
   <div class="sidebar-card">
     <h4>Other guides</h4>
-    <a href="/guide-real-range" class="toc-link">Real range test results</a>
+    <a href="/guide-real-range" class="toc-link">Real range, claimed vs what you get</a>
     <a href="/guide-battery-types" class="toc-link">LFP vs NMC battery</a>
     <a href="/guide-service-network" class="toc-link">Service network guide</a>
     <a href="/electric-scooter-price" class="toc-link">All ${SCOOTERS_DB.length} scooter prices</a>
@@ -149,7 +188,7 @@ const SIDEBAR_SUBSIDY = `
 
 // real range tested by us or estimated (same markup as components.js rrTag)
 const rrTag = s => ''; // no tested or estimated marks (GK, Dec 2026)
-module.exports = { rrTag, page, SHELL, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB };
+module.exports = { LAYOUT, rrTag, page, SHELL, BASE, VERIFIED, kwh, exFactory, inr, subsidyFor, ORG, crumbs, article, faq, SIDEBAR_SUBSIDY, SCOOTERS_DB };
 
 if (require.main === module) {
   require('./build-guide-pages.js');

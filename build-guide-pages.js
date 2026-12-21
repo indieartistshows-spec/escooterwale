@@ -750,7 +750,7 @@ page({
   file: 'guide-battery-chemistry.html',
   canon: '/guide-battery-chemistry',
   title: `Which Electric Scooters Use LFP vs NMC Batteries in India? All ${withChem.length} Models | EScooterwale`,
-  desc: 'Battery cell chemistry for every electric scooter sold in India. Which use LFP, which use NMC, which brands refuse to say, and which have removable packs. Verified 24 August 2026.',
+  desc: 'Battery cell chemistry for every electric scooter sold in India. Which use LFP, which use NMC, which brands refuse to say, and which have removable packs. Updated 24 August 2026.',
   eyebrow: 'Battery Guide',
   crumb: 'LFP vs NMC by model',
   h1: 'Which electric scooters use LFP batteries, and which use NMC?',
@@ -811,7 +811,7 @@ ${chemRows}
   <ul>${brandList(nmc)}</ul>
 
   <h2>The brands that will not tell you</h2>
-  <p>This is the honest part of the page, and the reason it exists. <strong>${undisclosed.length} of ${withChem.length} models</strong> come from manufacturers who do not publish cell chemistry anywhere in their public specifications.</p>
+  <p>This is the key part of the page, and the reason it exists. <strong>${undisclosed.length} of ${withChem.length} models</strong> come from manufacturers who do not publish cell chemistry anywhere in their public specifications.</p>
   <ul>${brandList(undisclosed)}</ul>
   <p>Bajaj is the most notable. Its FAQs say only "advanced chemistry Lithium Ion cells sourced from reputed manufacturers". Plenty of websites will confidently tell you the Chetak uses NMC. That claim traces back to aggregator sites copying each other, not to Bajaj, so we will not repeat it. Hero Vida and Pure EV are the same. If chemistry matters to your purchase, ask the dealer to put the answer in writing on the invoice.</p>
 
@@ -859,7 +859,7 @@ ${chemRows}
     </a>
     <a href="/guide-real-range" class="guide-nav-card" style="text-align:right">
       <div class="gnc-label">Next →</div>
-      <div class="gnc-title">Real range test: 8 scooters measured</div>
+      <div class="gnc-title">Real range: claimed vs what you get</div>
     </a>
   </div>`,
   sidebar: `
@@ -879,7 +879,7 @@ ${chemRows}
   <div class="sidebar-card">
     <h4>Battery guides</h4>
     <a href="/guide-battery-types" class="toc-link">LFP vs NMC explained</a>
-    <a href="/guide-real-range" class="toc-link">Real range test results</a>
+    <a href="/guide-real-range" class="toc-link">Real range, claimed vs what you get</a>
     <a href="/guide-service-network" class="toc-link">Service network guide</a>
     <a href="/electric-scooter-price" class="toc-link">All ${SCOOTERS_DB.length} scooter prices</a>
   </div>
@@ -890,6 +890,109 @@ ${chemRows}
     <a href="/compare"><button class="btn btn-primary btn-full">Compare now →</button></a>
   </div>`
 });
+
+/* ═══════════════════════════════════════════════════════════
+   REAL RANGE (redesign 2026: no "we tested" premise; every figure is the
+   claimed range and the real range worked out from it, from data.js)
+   ═══════════════════════════════════════════════════════════ */
+{
+  const km = v => (String(v || '').match(/\d+/g) || []).map(Number);
+  const claimed = s => km(s.range)[0] || 0;
+  const rLo = s => km(s.realRange)[0] || 0, rHi = s => { const k = km(s.realRange); return k[k.length - 1] || 0; };
+  const mid = s => (rLo(s) + rHi(s)) / 2;
+  const ok = SCOOTERS_DB.filter(s => claimed(s) && rLo(s));
+  const pct = s => Math.round(mid(s) / claimed(s) * 100);
+  const avgPct = Math.round(ok.reduce((a, s) => a + mid(s) / claimed(s), 0) / ok.length * 100);
+  const byPct = [...ok].sort((a, b) => pct(b) - pct(a));
+  const popular = [...ok].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 8).sort((a, b) => rHi(b) - rHi(a));
+  const maxC = Math.max(...popular.map(claimed));
+  const bar = (label, w, v, cls) => `<div class="rr-row"><span>${label}</span><i><b class="${cls}" style="width:${Math.round(w)}%"></b></i><em>${v}</em></div>`;
+  const cards = popular.map((s, i) => `  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">${i + 1}</span><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></div>
+    ${bar('Claimed', claimed(s) / maxC * 100, s.range, 'rr-c')}
+    ${bar('Real range', rHi(s) / maxC * 100, sp(s.realRange), 'rr-r')}
+    <p>${s.verdict || ''}</p>
+  </div>`).join('\n');
+  const need = [[40, 'under 40 km'], [70, '40 to 70 km'], [100, '70 to 100 km']].map(([d, l]) => {
+    const n = Math.ceil(d * 1.4), list = ok.filter(s => rLo(s) >= n).sort((a, b) => a.price - b.price);
+    return `<li><strong>Daily ride ${l}:</strong> look for a real range of ${n} km or more, which keeps a 40% buffer. ${list.length} of the ${SCOOTERS_DB.length} models do that; the cheapest are ${list.slice(0, 3).map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${sp(s.realRange)}, ${inr(s.price)})`).join(', ')}.</li>`;
+  }).join('\n      ');
+  const all = [...ok].sort((a, b) => rHi(b) - rHi(a));
+  page({
+    file: 'guide-real-range.html',
+    canon: '/guide-real-range',
+    title: 'Electric Scooter Real Range: Claimed vs Real, Every Model | EScooterwale',
+    desc: `Claimed range and real range for all ${SCOOTERS_DB.length} electric scooters in India. On average the real range is about ${avgPct}% of the claimed (IDC) range.`,
+    eyebrow: 'Range',
+    crumb: 'Real range',
+    h1: 'Real range of electric scooters: claimed range vs what you get',
+    standfirst: 'Brands quote the IDC range, a test cycle at low speed with one light rider. The real range on this site is worked out from that claimed range for everyday riding, so you can plan a daily ride with room to spare.',
+    readTime: '6 min read',
+    answer: { big: `${avgPct}%`, label: 'of the claimed range,<br>on average', text: `<p>Take the claimed range and plan on about ${avgPct}% of it in daily riding. Riding mode, a pillion, speed and heat move it up or down.</p>`, btn: { label: 'Compare two scooters', href: '/compare' } },
+    facts: [['Models', '', String(SCOOTERS_DB.length)], ['Average real range', 'share of the claimed range', `${avgPct}%`],
+      ['Closest to its claim', byPct[0].fullName, `${pct(byPct[0])}%`], ['Furthest from its claim', byPct[byPct.length - 1].fullName, `${pct(byPct[byPct.length - 1])}%`],
+      ['Longest real range', all[0].fullName, sp(all[0].realRange)]],
+    body: `
+  <h2>How the real range is worked out</h2>
+  <p>Every brand quotes an IDC range. The Indian Driving Cycle is a lab test at low speed with one light rider, so it reads high. The real range shown on every model page here starts from that claimed figure and is worked out for everyday riding: normal mode, city traffic, one rider.</p>
+  <div class="callout-box">
+    <h4>What these numbers mean</h4>
+    <p>The real range is a starting point for a normal mode ride with one rider in city traffic. Eco mode adds range. A pillion, sport mode, sustained high speed and very hot days take range away. Your own number will vary; use these figures to compare models on the same basis.</p>
+  </div>
+
+  <h2>Popular scooters: claimed range vs real range</h2>
+  <p>The ${popular.length} most viewed models on the site, ranked by real range. Figures from each model page, updated ${MONTH_YEAR}.</p>
+  <div class="rr-cards">
+${cards}
+  </div>
+
+  <h2>What the gap between claimed and real range tells you</h2>
+  <p>Across all ${ok.length} models, the real range is on average <strong>${avgPct}% of the claimed range</strong>. So a scooter claiming 150 km is worth about ${Math.round(150 * avgPct / 100)} km in daily riding.</p>
+  <p>The gap is not the same for every brand. Closest to its claim: ${byPct.slice(0, 3).map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${pct(s)}%)`).join(', ')}. Furthest from its claim: ${byPct.slice(-3).reverse().map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${pct(s)}%)`).join(', ')}.</p>
+
+  <h2>How much real range you need</h2>
+  <ul>
+      ${need}
+  </ul>
+  <p>Riding 100 km or more a day? See the <a href="/guide-100-km-daily">100 km a day guide</a>.</p>
+
+  <h2>Every model: claimed range and real range</h2>
+  <div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Claimed range</th><th>Real range</th><th>Real vs claimed</th><th>Ex-showroom</th></tr></thead><tbody>
+${all.map(s => `<tr><td><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></td><td>${s.range}</td><td class="amt">${sp(s.realRange)}</td><td>${pct(s)}%</td><td>${inr(s.nationalPrice || s.price)}</td></tr>`).join('\n')}
+  </tbody></table></div>
+
+  <h2>Common questions</h2>
+  <h3>What is the real range of an electric scooter?</h3>
+  <p>The range you can plan on in daily riding. On this site it is worked out from the claimed (IDC) range and is on average about ${avgPct}% of it.</p>
+  <h3>Which electric scooter has the longest real range?</h3>
+  <p>The <a href="/scooters/${all[0].id}">${all[0].fullName}</a>, at ${sp(all[0].realRange)} against ${all[0].range} claimed.</p>
+  <h3>Why is the claimed range so much higher?</h3>
+  <p>The IDC test runs at low speed with one light rider and no stops for traffic. Real roads mean higher speeds, a pillion now and then, hills and heat, all of which use more charge.</p>
+
+  <div class="guide-nav">
+    <a href="/guide-battery-types" class="guide-nav-card">
+      <div class="gnc-label">Previous guide</div>
+      <div class="gnc-title">LFP vs NMC battery types</div>
+    </a>
+    <a href="/compare" class="guide-nav-card" style="text-align:right">
+      <div class="gnc-label">Next</div>
+      <div class="gnc-title">Compare any two scooters</div>
+    </a>
+  </div>`,
+    sidebar: `
+  <div class="sidebar-card">
+    <h4>Other guides</h4>
+    <a href="/guide-subsidy" class="toc-link">PM E-DRIVE subsidy</a>
+    <a href="/guide-service-network" class="toc-link">Service network guide</a>
+    <a href="/guide-battery-types" class="toc-link">LFP vs NMC battery</a>
+    <a href="/emi" class="toc-link">EMI calculator</a>
+  </div>
+  <div class="sidebar-card">
+    <h4>Compare head-to-head</h4>
+    <a href="/compare" class="toc-link">Compare scooters</a>
+  </div>`
+  });
+}
 
 // "Electric scooter price by brand" links, written into the page so crawlers that do not run scripts
 // see them too (components.js fills the same box in the browser when it is empty). Redesign 2026: this
