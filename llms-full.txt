@@ -1,7 +1,7 @@
 # EScooterwale — full electric scooter dataset for India
 
 Source: https://www.escooterwale.in
-Last updated: 2026-12-16
+Last updated: 2026-12-21
 Models: 78 | Brands: 17
 
 Prices are ex-showroom in Indian rupees unless stated. "Claimed range (IDC)" is the
@@ -253,8 +253,8 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 4 kWh
 - Claimed range (IDC): 242 km
 - Real-world range (tested by EScooterwale): 155–165 km
-- Top speed: 130 km/h
-- Charging time: 4 hrs
+- Top speed: 125 km/h
+- Charging time: 4.8 hrs
 - Kerb weight: 113 kg
 - Boot space: 34 L
 - Ground clearance: 160 mm
@@ -272,7 +272,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 5.2 kWh
 - Claimed range (IDC): 320 km
 - Real-world range (tested by EScooterwale): 240–270 km
-- Top speed: 141 km/h
+- Top speed: 130 km/h
 - Charging time: 4.5 hrs
 - Kerb weight: 118 kg
 - Boot space: 34 L
@@ -441,7 +441,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,24,190 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3109/month
 - Battery: 2.3 kWh
-- Claimed range (IDC): 94 km
+- Claimed range (IDC): 114 km
 - Real-world range (tested by EScooterwale): 70–82 km
 - Top speed: 68 km/h
 - Charging time: 2.4 hrs
@@ -513,9 +513,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Bajaj Chetak Chetak C3001 3.0 kWh
 - URL: https://www.escooterwale.in/scooters/bajaj-chetak-chetak-3001-3point0-kwh
-- Ex-showroom price: ₹1,16,483
-- Estimated on-road price from: ₹1,22,580 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹3067/month
+- Ex-showroom price: ₹1,11,983
+- Estimated on-road price from: ₹1,18,000 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹2949/month
 - Battery: 3 kWh
 - Claimed range (IDC): 127 km
 - Real-world range (tested by EScooterwale): 95–108 km
@@ -538,7 +538,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Battery: 3.5 kWh
 - Claimed range (IDC): 153 km
 - Real-world range (tested by EScooterwale): 115–130 km
-- Top speed: 73 km/h
+- Top speed: 80 km/h
 - Charging time: 3 hrs
 - Kerb weight: 125 kg
 - Boot space: 35 L
@@ -551,9 +551,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Bajaj Chetak Chetak C3502 3.5 kWh
 - URL: https://www.escooterwale.in/scooters/bajaj-chetak-chetak-3502-3point5-kwh
-- Ex-showroom price: ₹1,38,588
-- Estimated on-road price from: ₹1,45,080 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹3650/month
+- Ex-showroom price: ₹1,39,588
+- Estimated on-road price from: ₹1,46,100 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹3676/month
 - Battery: 3.5 kWh
 - Claimed range (IDC): 153 km
 - Real-world range (tested by EScooterwale): 115–130 km
@@ -612,7 +612,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,47,530 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3713/month
 - Battery: 3.4 kWh
-- Claimed range (IDC): 142 km
+- Claimed range (IDC): 146 km
 - Real-world range (tested by EScooterwale): 105–120 km
 - Top speed: 80 km/h
 - Charging time: 3 hrs
@@ -745,7 +745,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,29,170 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3238/month
 - Battery: 3.6 kWh
-- Claimed range (IDC): 137 km
+- Claimed range (IDC): 139 km
 - Real-world range (EScooterwale estimate, not yet tested): 103–117 km
 - Top speed: 56 km/h
 - Charging time: 4.5 hrs
@@ -1011,7 +1011,7 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 - Estimated on-road price from: ₹1,42,200 (lowest across our 12 cities; varies by state road tax)
 - EMI from: ₹3575/month
 - Battery: 3.1 kWh
-- Claimed range (IDC): 121 km
+- Claimed range (IDC): 123 km
 - Real-world range (EScooterwale estimate, not yet tested): 91–103 km
 - Top speed: 82 km/h
 - Charging time: 3.5 hrs
@@ -1406,9 +1406,9 @@ Normal-mode city estimate, 0.9 for Eco mode, 0.65 for aggressive riding.
 
 ### Suzuki e-Access 3.07 kWh
 - URL: https://www.escooterwale.in/scooters/suzuki-e-access-3point07-kwh
-- Ex-showroom price: ₹1,88,490
-- Estimated on-road price from: ₹1,95,880 (lowest across our 12 cities; varies by state road tax)
-- EMI from: ₹4964/month
+- Ex-showroom price: ₹1,75,200
+- Estimated on-road price from: ₹1,82,350 (lowest across our 12 cities; varies by state road tax)
+- EMI from: ₹4614/month
 - Battery: 3.072 kWh
 - Claimed range (IDC): 95 km
 - Real-world range (EScooterwale estimate, not yet tested): 70–80 km
