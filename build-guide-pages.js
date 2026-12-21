@@ -577,21 +577,9 @@ const band = (label, lo, hi) => {
   <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
 };
 
-page({
-  file: 'electric-scooter-price.html',
-  canon: '/electric-scooter-price',
-  // search terms that bring people here (Search Console, Oct 2026): ev scooter price, electric scooty price,
-  // electric scooter price in india, electric two wheeler price, cheapest / lowest price, charging scooty price
-  // Dec 2026 (Search Console: "electric scooter price" and "electric scooty price" at position 9 with 0.4% clicks):
-  // the month, the model count and the starting price in the title
-  title: `Electric Scooter Price List ${MONTH_YEAR}: All ${SCOOTERS_DB.length} Models from ${inr(byPrice[0].price)} | EScooterwale`,
-  desc: `Electric scooter (EV scooty) price list for India: all ${SCOOTERS_DB.length} models from ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom, with on-road price for your city, EMI, real range and subsidy. Updated every week.`,
-  eyebrow: 'Price List',
-  crumb: 'Electric scooter prices',
-  h1: `EV scooter price in India 2026: all ${SCOOTERS_DB.length} electric scooter and scooty prices`,
-  standfirst: `The price of every electric scooter (EV scooty) on sale in India: ex-showroom, estimated on-road, EMI, real-world range and the central subsidy. Prices run from ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)}.`,
-  readTime: '8 min read',
-  schema: { '@context': 'https://schema.org', '@graph': [
+// Redesign 2026: the price page has its own layout (tools/build-price.js, boards Price1 to Price6 and DPrice);
+// the schema stays here with the price data it is built from.
+const PRICE_SCHEMA = { '@context': 'https://schema.org', '@graph': [
     ORG,
     crumbs([{ name: 'Home', url: `${BASE}/` }, { name: 'Electric scooter prices' }]),
     article('/electric-scooter-price', `Electric scooter price in India 2026: all ${SCOOTERS_DB.length} models`,
@@ -630,91 +618,8 @@ page({
       ['What is the lowest price electric scooter?',
        `The lowest price electric scooter we track is the ${byPrice[0].fullName} at ${inr(byPrice[0].price)}. The lowest priced full-speed scooter (above 25 km/h) is the ${fullSpeed[0].fullName} at ${inr(fullSpeed[0].price)}.`]
     ])
-  ]},
-  body: `
-  ${priceGlanceHTML()}
-  ${under1LakhHTML()}
-
-  <div class="callout-box green">
-    <h4>The short answer</h4>
-    <p style="margin:0;font-size:15px">EV scooter prices in India run from <strong>${inr(byPrice[0].price)}</strong> (${byPrice[0].fullName}) to <strong>${inr(byPrice[byPrice.length-1].price)}</strong> (${byPrice[byPrice.length-1].fullName}) ex-showroom. The lowest price full-speed electric scooter is the ${fullSpeed[0].fullName} at ${inr(fullSpeed[0].price)}. The mainstream band is ₹90,000 to ₹1.5 lakh. On-road adds roughly 8 to 10%, less than for petrol scooters because registration fees are waived nationwide and many states also waive road tax. Most eligible scooters get <strong>₹5,000 off</strong> via PM E-DRIVE.</p>
-  </div>
-
-  <h2>Full price list, cheapest first</h2>
-  <p>All ${SCOOTERS_DB.length} models we track, with ex-showroom price, our estimated on-road price in the cheapest of our cities (pick a city on any model page for yours), the starting EMI, battery size, our measured or estimated real-world range, and the central subsidy each attracts.</p>
-  <div style="overflow-x:auto">
-  <table class="subsidy-table">
-    <thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from (est.)</th><th>EMI from</th><th>Battery</th><th>Real range</th><th>Subsidy</th></tr></thead>
-    <tbody>
-${priceRows}
-    </tbody>
-  </table>
-  </div>
-  <p style="font-size:13px;color:var(--ink-4)">On-road prices are estimates and vary by state depending on road tax and insurance. Real-world range is our own figure and is consistently lower than the manufacturer IDC claim. See the <a href="/guide-real-range">real range test</a> for how we measure it.</p>
-
-  ${cityOnroadHTML()}
-
-  <h2>Prices by budget</h2>
-${band('Under ₹80,000', 0, 80000)}
-${band('₹80,000 to ₹1 lakh', 80000, 100000)}
-${band('₹1 lakh to ₹1.25 lakh', 100000, 125000)}
-${band('₹1.25 lakh to ₹1.5 lakh', 125000, 150000)}
-${band('Above ₹1.5 lakh', 150000, 99999999)}
-
-  <div class="callout-box">
-    <h4>The price you pay is not the price advertised</h4>
-    <p style="margin:0;font-size:14px">Three things move the number between the advertisement and your invoice. <strong>The central subsidy</strong> takes ₹5,000 off most eligible scooters at the point of sale. <strong>State subsidies</strong> can take up to ₹30,000 more off in Delhi, ₹10,000 in Maharashtra, Madhya Pradesh and Bihar, and nothing at all in most other states. <strong>Road tax</strong> is waived in most states, which is why the on-road gap is smaller than for petrol. Our <a href="/guide-subsidy">subsidy guide</a> has the verified state-by-state position.</p>
-  </div>
-
-  <h2>Common questions</h2>
-
-  <h3>What is the price of an electric scooter in India?</h3>
-  <p>From ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom across the ${SCOOTERS_DB.length} models we track. The mainstream band is ₹90,000 to ₹1.5 lakh, where most buyers end up.</p>
-
-  <h3>Which is the cheapest electric scooter in India?</h3>
-  <p>The <a href="/scooters/${byPrice[0].id}">${byPrice[0].brand} ${byPrice[0].name}</a> at ${inr(byPrice[0].price)} ex-showroom, with a ${byPrice[0].battery} pack and around ${byPrice[0].realRange} of real range. Bear in mind that the cheapest models are often low-speed, which changes what you can legally do with them.</p>
-
-  <h3>What is the difference between ex-showroom and on-road price?</h3>
-  <p>Ex-showroom includes GST but excludes registration, insurance and local levies. On-road adds those. For EVs the gap is smaller than for petrol because registration fees are waived nationwide and many states waive road tax too.</p>
-
-  <h3>What is the price of an EV scooty or electric two wheeler?</h3>
-  <p>The same as an electric scooter: ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom. ${SCOOTERS_DB.filter(s => s.price < 100000).length} models cost under ₹1 lakh (<a href="/best/under-1-lakh">best electric scooters under ₹1 lakh</a>) and ${SCOOTERS_DB.filter(s => s.price < 150000).length} under ₹1.5 lakh (<a href="/best/under-1-5l">under ₹1.5 lakh</a>).</p>
-
-  <h3>How much does a charging (battery) scooty cost?</h3>
-  <p>A battery or charging scooty is just another name for an electric scooter. The price depends mostly on battery size: around ${inr(Math.min(...SCOOTERS_DB.filter(s => parseFloat(s.battery) <= 2).map(s => s.price)))} upward with a pack of 2 kWh or less and ${inr(Math.min(...SCOOTERS_DB.filter(s => parseFloat(s.battery) >= 3.5).map(s => s.price)))} upward for 3.5 kWh or more. A bigger battery buys more real range, not more speed.</p>
-
-  <h3>Are electric scooter prices coming down?</h3>
-  <p>Not obviously. The central subsidy halved in April 2025, which raised effective prices by up to ₹5,000, and several state subsidies have expired. Falling cell costs have mostly gone into bigger batteries rather than lower prices.</p>
-
-  <div class="guide-nav">
-    <a href="/listings" class="guide-nav-card">
-      <div class="gnc-label">← Browse</div>
-      <div class="gnc-title">All ${SCOOTERS_DB.length} scooters with filters</div>
-    </a>
-    <a href="/emi" class="guide-nav-card" style="text-align:right">
-      <div class="gnc-label">Next →</div>
-      <div class="gnc-title">Work out your monthly EMI</div>
-    </a>
-  </div>`,
-  sidebar: `
-  <div class="sidebar-card" style="background:var(--ink);border-color:rgba(22,166,99,.2)">
-    <h4 style="color:#fff">Price range</h4>
-    <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Cheapest</span><strong style="color:#16c964">${inr(byPrice[0].price)}</strong></div>
-    <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Most expensive</span><strong style="color:#fff">${inr(byPrice[byPrice.length-1].price)}</strong></div>
-    <div style="display:flex;justify-content:space-between;padding:8px 0">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Models tracked</span><strong style="color:#fff">${SCOOTERS_DB.length}</strong></div>
-  </div>
-  <div class="sidebar-card">
-    <h4>Filter by budget</h4>
-    <a href="/best/under-1-lakh" class="toc-link">Under ₹1 lakh</a>
-    <a href="/best/under-1-5l" class="toc-link">Under ₹1.5 lakh</a>
-    <a href="/best/best-range" class="toc-link">Best range</a>
-    <a href="/best/daily-commute" class="toc-link">Best for commuting</a>
-  </div>
-  ${SIDEBAR_SUBSIDY}`
-});
+  ]};
+require('./tools/build-price.js')({ G, DD, priceGlanceHTML, SCOOTERS_DB, byPrice, fullSpeed, ineligible, priceRows, band, cityOnroadHTML, under1L, under1LFull, best1L, cheap1L, popular, UPDATED, MONTH_YEAR, SIDEBAR_SUBSIDY, schema: PRICE_SCHEMA });
 
 /* ═══════════════════════════════════════════════════════════
    5. BATTERY CHEMISTRY — which scooter uses LFP vs NMC
