@@ -3287,3 +3287,75 @@ h2.rd-cmp-tool-h{font-size:26px}
  .rd-cmp-popc>svg{display:none}
  .rd-cmp-all{columns:3;column-gap:32px;padding:16px 28px;border-radius:28px;box-shadow:var(--rd-sh)}
 }
+
+/* ---------- uniformity layer (GK, Dec 2026): one type scale and one lead form size on every page ----------
+   Page title H1: Outfit 600, 30px phone / 46px desktop. Hero titles on image or dark heroes: 40px / 64px.
+   Section headings: Outfit 600, 26px / 34px (two-tone brand headings keep their light first part).
+   Reading headings inside guides and articles: 26px / 32px.
+   Lead form: heading Barlow 600 26px, fields 50px tall, button 52px, box radius 26px; on phones name on its
+   own row, mobile and city side by side, full-width button. Kept last in the file so it wins. */
+html body .rd-intro h1,html body .sd-h1,html body .rdc-h1row h1,html body h1.rdc-h1row,html body .rl-head h1,html body h1.rl-head,
+html body .rd-cmp-tool-h,html body .rd-g-head h1,html body h1.rd-g-head,html body .bx-hero h1,html body h1.bx-hero,
+html body.rd-emi .page-wrap h1,html body .al-top h1,html body h1.al-top,html body .art-title,html body h1.art-title,
+html body.rd-demand .page-wrap h1,html body.kbb .page-wrap h1,html body .lc-up-h1,html body h1.lc-up-h1
+{font-family:var(--rd-f)!important;font-weight:600!important;font-size:30px!important;line-height:1.12!important;letter-spacing:-.02em!important}
+html body .rdb-h1-d,html body .lc-hero-t,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t
+{font-family:var(--rd-f)!important;font-weight:600!important;font-size:40px!important;line-height:1.05!important;letter-spacing:-.03em!important}
+html body .rd-hd h2,html body .rdc-hd h2,html body .sd-hd h2,html body .sd-lhd h2,html body .lu-h,html body.rd-city .seo-faq h2,html body.rd-brandpg .seo-faq h2,
+html body.rd-list .page-wrap h2:not(.cl-h),html body .rd-cmp-sec,html body .emi-h2,html body .lc-hd h2,html body .lc-log-h h2,html body .lc-prose h2,
+html body .pr-hd h2,html body .pr-faq-w h2,html body .bx-hd h2,html body .mq-h2,html body .art-h2,html body .rdb-score-hd,
+html body.rd-launch .container>h2,html body.rd-matchpg .container>h2,html body.kbb .page-wrap h2:not(.cl-h)
+{font-family:var(--rd-f)!important;font-size:26px!important;line-height:1.15!important;letter-spacing:-.02em!important}
+html body .rd-hd h2,html body.rd-city .rdc-hd h2,html body .sd-hd h2,html body .sd-lhd h2,html body .lu-h,html body .rd-cmp-sec,html body .emi-h2,html body .lc-hd h2,
+html body .lc-log-h h2,html body .pr-hd h2,html body .pr-faq-w h2,html body .bx-hd h2,html body .mq-h2,html body .art-h2,html body.kbb .page-wrap h2:not(.cl-h),
+html body.rd-list .page-wrap h2:not(.cl-h),html body.rd-launch .container>h2,html body.rd-matchpg .container>h2{font-weight:600!important}
+html body .rd-g-h,html body .art-content h2{font-family:var(--rd-f)!important;font-weight:600!important;font-size:26px!important;line-height:1.2!important}
+html body .cl-form .cl-h{font-family:var(--rd-d)!important;font-weight:600!important;font-size:26px!important;line-height:1.12!important;letter-spacing:-.01em!important}
+html body .cl-match .cl-h{font-family:var(--rd-f)!important;font-weight:600!important;font-size:20px!important;line-height:1.2!important}
+html body .cl-form{border-radius:26px!important}
+html body .cl-form .cl-field input,html body .cl-form .cl-field select{height:50px!important;border-radius:25px!important;font-size:15px!important;box-sizing:border-box!important}
+html body .cl-form #clSubmit{height:52px!important;min-height:52px!important;border-radius:26px!important;font-size:16px!important;font-weight:600!important}
+@media(max-width:900px){
+ html body .cl-form{padding:22px 20px!important}
+ html body .cl-form .cl-fields-3{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:10px!important}
+ html body .cl-form .cl-fields-3>.cl-field:first-child{grid-column:1/-1}
+ html body .cl-form #clSubmit{width:100%!important;margin-top:12px}
+}
+@media(min-width:901px){
+ html body .rd-intro h1,html body .sd-h1,html body .rdc-h1row h1,html body h1.rdc-h1row,html body .rl-head h1,html body h1.rl-head,
+ html body .rd-cmp-tool-h,html body .rd-g-head h1,html body h1.rd-g-head,html body .bx-hero h1,html body h1.bx-hero,
+ html body.rd-emi .page-wrap h1,html body .al-top h1,html body h1.al-top,html body .art-title,html body h1.art-title,
+ html body.rd-demand .page-wrap h1,html body.kbb .page-wrap h1,html body .lc-up-h1,html body h1.lc-up-h1{font-size:46px!important}
+ html body .rdb-h1-d,html body .lc-hero-t,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t{font-size:64px!important}
+ html body .rd-hd h2,html body .rdc-hd h2,html body .sd-hd h2,html body .sd-lhd h2,html body .lu-h,html body.rd-city .seo-faq h2,html body.rd-brandpg .seo-faq h2,
+ html body.rd-list .page-wrap h2:not(.cl-h),html body .rd-cmp-sec,html body .emi-h2,html body .lc-hd h2,html body .lc-log-h h2,html body .lc-prose h2,
+ html body .pr-hd h2,html body .pr-faq-w h2,html body .bx-hd h2,html body .mq-h2,html body .art-h2,html body .rdb-score-hd,
+ html body.rd-launch .container>h2,html body.rd-matchpg .container>h2,html body.kbb .page-wrap h2:not(.cl-h){font-size:34px!important}
+ html body .rd-g-h,html body .art-content h2{font-size:32px!important}
+ html body .cl-form{padding:28px!important}
+}
+@media(max-width:900px){
+ html body .cl-form form{flex-wrap:wrap!important}
+ html body .cl-form #clSubmit{flex:0 0 100%!important;padding:0 22px!important;display:flex!important;align-items:center;justify-content:center;gap:8px}
+ html body.rd-list .rl-lead #clSubmit span{display:inline!important}
+}
+html body .lc-hero-t h1,html body h1.lc-hero-t,html body .lc-hero h1{font-family:var(--rd-f)!important;font-weight:600!important;font-size:40px!important;line-height:1.05!important;letter-spacing:-.03em!important}
+@media(min-width:901px){html body .lc-hero-t h1,html body h1.lc-hero-t,html body .lc-hero h1{font-size:64px!important}}
+/* uniformity layer, part 2: same field look and order in every lead form */
+html body .cl-form .cl-field>span:first-child{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+html body .cl-form .cl-field input,html body .cl-form .cl-field select{background-color:#ffffff!important;color:#0d1117!important;border:1px solid #d0d7de!important;padding:0 18px!important;box-shadow:none!important;width:100%!important}
+html body .cl-form .cl-field input::placeholder{color:#8c959f!important}
+html body .cl-form #clSubmit{background:#16a663!important;color:#ffffff!important;border:0!important}
+html body .cl-form #clSubmit span{display:inline!important}
+@media(max-width:900px){
+ html body .cl-form #clForm{display:block!important}
+ html body .cl-form .cl-fields-3,html body .cl-form .rl-lead-f,html body .cl-form .pr-lead-f,html body .cl-form .lc-lead-f{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:10px!important;align-items:stretch!important}
+ html body .cl-form .rl-lead-f>.cl-field:first-child,html body .cl-form .pr-lead-f>.cl-field:first-child{grid-column:1/-1!important}
+ html body .cl-form .rl-lead-f>#clSubmit,html body .cl-form .pr-lead-f>#clSubmit,html body .cl-form .lc-lead-f>#clSubmit{grid-column:1/-1!important;margin-top:2px!important}
+ html body .cl-form .cl-field{margin:0!important;min-width:0!important}
+}
+@media(max-width:900px){
+ html body .cl-form .cl-fields-3>.cl-field:nth-child(n+2),html body .cl-form .rl-lead-f>.cl-field:nth-child(n+2),html body .cl-form .pr-lead-f>.cl-field:nth-child(n+2),html body .cl-form .lc-lead-f>.cl-field{grid-column:auto!important;width:auto!important}
+ html body .pr-lead .cl-form{display:block!important}
+ html body .pr-lead .pr-free{display:none!important}
+}
