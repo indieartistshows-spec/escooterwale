@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://www.escooterwale.in/images/og/brand.jpg?v=e3e40610"/>
 <meta name="description" id="pgDesc" content="Every electric scooter model from India's leading EV brands. Prices, real range, specs and ScootScore ratings."/>
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/brand"/>
-<link rel="stylesheet" href="/min/styles.css?v=1b11765e"/>
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6"/>
 
 
 <!-- Favicon -->
@@ -40,7 +40,7 @@
   <div class="rdb-hero-in rdc-wrap">
     <nav class="rdc-crumb rdb-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/listings">Brands</a><span aria-hidden="true">›</span><span id="bcBrand">Ola Electric</span></nav>
     <span class="rdb-logo rdb-logo-d" id="brandLogoBox"></span>
-    <h1 class="rdb-h1-d" id="brandHeroTitle">Ola Electric</h1>
+    <p class="rdb-h1-d" id="brandHeroTitle"><span id="brandHeroName" translate="no">Ola Electric</span><span class="rdb-h1-s">electric scooter price</span></p>
     <span class="rdb-meta-d" id="bsHQ">India · EV Brand</span>
   <div class="rdb-cap"><div class="rdb-cap-l"><span class="rdb-slide-name" id="rdbSlideName" translate="no"></span><span class="rdc-dots" id="rdbDots" aria-hidden="true"></span></div>
   <a class="rdb-visit" href="#" id="brandWebsiteLink" target="_blank" rel="noopener" data-out="brand"><span id="rdbVisitT">Visit official site</span><span class="rdb-visit-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
@@ -48,7 +48,7 @@
 </section>
 <div class="rdc-wrap rdb-idrow">
   <span class="rdb-logo" id="rdbLogoM" aria-hidden="true"></span>
-  <div class="rdb-id"><span class="rdb-name" id="rdbNameM" translate="no">Ola Electric</span><span class="rdb-meta" id="rdbMetaM"></span></div>
+  <div class="rdb-id"><h1 class="rdb-name" id="rdbNameM"><span id="rdbNameMT" translate="no">Ola Electric</span><span class="rdb-h1-s">electric scooter price</span></h1><span class="rdb-meta" id="rdbMetaM"></span></div>
   <a class="rdb-count" href="#rdbModels" id="rdbCountM"></a>
 </div>
 
@@ -156,7 +156,7 @@ const best=ms.slice().sort((a,b)=>(b.score||0)-(a.score||0)||a.price-b.price)[0]
   // the banner's own page when we show one, else the brand's site (outbound.js adds UTM tags, outbound_click and brand_click)
   const link=$('brandWebsiteLink'); link.href=(ban[0]&&ban[0].url)||brand.website; $('rdbVisitT').textContent=host?`Visit ${host}`:'Visit official site';
   $('brandLogoBox').innerHTML=brandLogoHTML(bid,52); $('rdbLogoM').innerHTML=brandLogoHTML(bid,52);
-  $('brandHeroTitle').textContent=brand.name; $('rdbNameM').textContent=brand.name; $('bcBrand').textContent=sn;
+  $('brandHeroName').textContent=brand.name; $('rdbNameMT').textContent=brand.name; $('bcBrand').textContent=sn;
   const meta=[brand.hq||'India',brand.founded?'since '+brand.founded:''].filter(Boolean).join(' · ');
   $('rdbMetaM').textContent=meta; $('bsHQ').textContent=meta+` · ${models.length} models`;
   $('rdbCountM').textContent=`${models.length} model${models.length===1?'':'s'}`;

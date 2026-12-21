@@ -24,7 +24,7 @@
 <meta name="description" id="pgDesc" content="EV scooter and scooty prices in Chennai: 78 models from ₹67,110 on-road, plus Tamil Nadu subsidy and road tax (road tax exempt). Showrooms near you and real range.">
 <meta name="keywords" content="electric scooter mumbai, ev scooter price mumbai, ev dealer mumbai, electric scooter bangalore, ev scooter delhi price">
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/cities/chennai">
-<link rel="stylesheet" href="/min/styles.css?v=1b11765e">
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6">
 <style>
 /* city page: the hub cards (/city). Everything else is in styles.css (body.rd-city) */
 .hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -131,7 +131,7 @@
 <section class="rdc-intro"><div class="rdc-wrap">
   <nav class="rdc-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/city" id="bcHub">Prices by city</a><span aria-hidden="true" id="bcSep2">›</span><span id="bcCity">Chennai</span></nav>
   <div class="rdc-h1row">
-    <h1 id="cityHeroTitle">Electric scooters in Chennai</h1>
+    <h1 id="cityHeroTitle">Electric scooter price in Chennai</h1>
     <label class="rdc-pick" id="rdcPickD"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span class="rdc-pick-name" id="rdcPickName">Chennai</span><svg class="rdc-pick-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg><select class="rdc-pick-sel" aria-label="Pick your city" data-city-pick=""><option value="mumbai">Mumbai</option><option value="delhi">Delhi</option><option value="bangalore">Bengaluru</option><option value="hyderabad">Hyderabad</option><option value="chennai" selected="">Chennai</option><option value="pune">Pune</option><option value="ahmedabad">Ahmedabad</option><option value="kolkata">Kolkata</option><option value="jaipur">Jaipur</option><option value="lucknow">Lucknow</option><option value="surat">Surat</option><option value="chandigarh">Chandigarh</option><option value="patna">Patna</option><option value="indore">Indore</option><option value="bhopal">Bhopal</option><option value="nagpur">Nagpur</option><option value="bhubaneswar">Bhubaneswar</option></select></label>
   </div>
   <p class="rdc-desc" id="cityHeroDesc">On-road prices for all 78 models, Tamil Nadu subsidy and road tax rules, and where to find dealers in Chennai.</p>
@@ -526,7 +526,7 @@ function loadCity(cityId){
   $('pgTitle').textContent=_seo.title; document.title=_seo.title;
   $('pgDesc').setAttribute('content',_seo.desc);
   $('pgCanon').setAttribute('href',`https://www.escooterwale.in${(location.pathname.match(/^\/(hi|mr|ta|te|kn|gu|bn|or)(?=\/|$)/)||[''])[0]}/cities/${c.id}`);
-  $('cityHeroTitle').textContent=`Electric scooters in ${c.name}`;
+  $('cityHeroTitle').textContent=`Electric scooter price in ${c.name}`;
   $('cityHeroDesc').textContent=`On-road prices for all ${SCOOTERS_DB.length} models, ${st.name} subsidy and road tax rules, and where to find dealers in ${c.name}.`;
   $('bcCity').textContent=c.name;
   $('cityLeadH').textContent=`Get the on-road price in ${c.name}`;
@@ -691,7 +691,7 @@ function loadHub(){
   $('pgTitle').textContent=t; document.title=t;
   $('pgDesc').setAttribute('content',d);
   $('pgCanon').setAttribute('href',`https://www.escooterwale.in${(location.pathname.match(/^\/(hi|mr|ta|te|kn|gu|bn|or)(?=\/|$)/)||[''])[0]}/city`);
-  $('cityHeroTitle').textContent='Electric scooters by city';
+  $('cityHeroTitle').textContent='Electric scooter price by city';
   $('cityHeroDesc').textContent='Pick your city to see on-road prices, the state subsidy and road tax, the scooters people there look at most, and dealers near you. Prices below are national until you choose.';
   $('rdcWays').innerHTML=`<label class="rd-way rd-way-on rdc-way-city"><span class="rd-way-ic">${svg('pin')}</span><span>Pick your city</span><select class="rdc-pick-sel" aria-label="Pick your city" data-city-pick></select></label><a class="rd-way" href="#cityHub"><span class="rd-way-ic">${svg('map')}</span>All ${CITIES_DB.length} cities</a><a class="rd-way" href="${LP}/listings"><span class="rd-way-ic">${svg('scooter')}</span>All ${SCOOTERS_DB.length} scooters</a>`;
   fillPickers(mine);

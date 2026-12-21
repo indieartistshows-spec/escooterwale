@@ -46,7 +46,7 @@ const hero = `<section class="lc-hero"><div class="container">
   <nav class="lc-crumb" aria-label="Breadcrumb"><a href="/">Home</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span>Launches</span></nav>
   <div class="lc-hero-g">
     <div class="lc-hero-t">
-      <h1>New and upcoming <span>scooters to watch</span></h1>
+      <h1>Upcoming electric scooters <span>and new launches in India</span></h1>
       <p class="lc-sub">Checked on every brand's own site, weekly. Last checked ${fmt(checkedISO)}.</p>
     </div>
     <dl class="lc-stats">

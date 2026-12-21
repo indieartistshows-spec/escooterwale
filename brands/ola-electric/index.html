@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://www.escooterwale.in/images/og/brands-ola-electric.jpg?v=e3e40610"/>
 <meta name="description" id="pgDesc" content="Ola electric scooter price list: all 8 models from ₹89,999 to ₹1,74,999 ex-showroom. Top model S1 Pro+ 5.2 kWh at ₹1,74,999, on-road prices, real range and ScootScore for each.">
 <link rel="canonical" id="pgCanon" href="https://www.escooterwale.in/brands/ola-electric">
-<link rel="stylesheet" href="/min/styles.css?v=1b11765e">
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6">
 
 
 <!-- Favicon -->
@@ -106,7 +106,7 @@
     <span class="rdb-logo rdb-logo-d" id="brandLogoBox"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#111111;box-shadow:0 0 0 1.5px rgba(255,255,255,.10), 0 1px 5px rgba(0,0,0,.35)">
       <img src="/images/logos/ola-electric-48.webp" width="52" height="52" alt="OLA" loading="lazy" decoding="async" style="width:52px;height:52px;object-fit:contain;display:block">
     </span></span>
-    <h1 class="rdb-h1-d" id="brandHeroTitle">Ola Electric</h1>
+    <p class="rdb-h1-d" id="brandHeroTitle"><span id="brandHeroName" translate="no">Ola Electric</span><span class="rdb-h1-s">electric scooter price</span></p>
     <span class="rdb-meta-d" id="bsHQ">Bengaluru · since 2017 · 8 models</span>
   <div class="rdb-cap"><div class="rdb-cap-l"><span class="rdb-slide-name" id="rdbSlideName" translate="no">Ola S1 X+</span><span class="rdc-dots" id="rdbDots" aria-hidden="true"></span></div>
   <a class="rdb-visit" href="https://www.olaelectric.com/?utm_source=escooterwale&amp;utm_medium=referral&amp;utm_campaign=brand" id="brandWebsiteLink" target="_blank" rel="noopener" data-out="brand" data-sw-tagged="1" data-brand="ola-electric"><span id="rdbVisitT">Visit olaelectric.com</span><span class="rdb-visit-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a></div>
@@ -116,7 +116,7 @@
   <span class="rdb-logo" id="rdbLogoM" aria-hidden="true"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#111111;box-shadow:0 0 0 1.5px rgba(255,255,255,.10), 0 1px 5px rgba(0,0,0,.35)">
       <img src="/images/logos/ola-electric-48.webp" width="52" height="52" alt="OLA" loading="lazy" decoding="async" style="width:52px;height:52px;object-fit:contain;display:block">
     </span></span>
-  <div class="rdb-id"><span class="rdb-name" id="rdbNameM" translate="no">Ola Electric</span><span class="rdb-meta" id="rdbMetaM">Bengaluru · since 2017</span></div>
+  <div class="rdb-id"><h1 class="rdb-name" id="rdbNameM"><span id="rdbNameMT" translate="no">Ola Electric</span><span class="rdb-h1-s">electric scooter price</span></h1><span class="rdb-meta" id="rdbMetaM">Bengaluru · since 2017</span></div>
   <a class="rdb-count" href="#rdbModels" id="rdbCountM">8 models</a>
 </div>
 
@@ -409,7 +409,7 @@ const best=ms.slice().sort((a,b)=>(b.score||0)-(a.score||0)||a.price-b.price)[0]
   // the banner's own page when we show one, else the brand's site (outbound.js adds UTM tags, outbound_click and brand_click)
   const link=$('brandWebsiteLink'); link.href=(ban[0]&&ban[0].url)||brand.website; $('rdbVisitT').textContent=host?`Visit ${host}`:'Visit official site';
   $('brandLogoBox').innerHTML=brandLogoHTML(bid,52); $('rdbLogoM').innerHTML=brandLogoHTML(bid,52);
-  $('brandHeroTitle').textContent=brand.name; $('rdbNameM').textContent=brand.name; $('bcBrand').textContent=sn;
+  $('brandHeroName').textContent=brand.name; $('rdbNameMT').textContent=brand.name; $('bcBrand').textContent=sn;
   const meta=[brand.hq||'India',brand.founded?'since '+brand.founded:''].filter(Boolean).join(' · ');
   $('rdbMetaM').textContent=meta; $('bsHQ').textContent=meta+` · ${models.length} models`;
   $('rdbCountM').textContent=`${models.length} model${models.length===1?'':'s'}`;

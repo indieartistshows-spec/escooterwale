@@ -3299,7 +3299,7 @@ html body .rd-cmp-tool-h,html body .rd-g-head h1,html body h1.rd-g-head,html bod
 html body.rd-emi .page-wrap h1,html body .al-top h1,html body h1.al-top,html body .art-title,html body h1.art-title,
 html body.rd-demand .page-wrap h1,html body.kbb .page-wrap h1,html body .lc-up-h1,html body h1.lc-up-h1
 {font-family:var(--rd-f)!important;font-weight:600!important;font-size:30px!important;line-height:1.12!important;letter-spacing:-.02em!important}
-html body .rdb-h1-d,html body .lc-hero-t,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t
+html body .rdb-h1-d,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t
 {font-family:var(--rd-f)!important;font-weight:600!important;font-size:40px!important;line-height:1.05!important;letter-spacing:-.03em!important}
 html body .rd-hd h2,html body .rdc-hd h2,html body .sd-hd h2,html body .sd-lhd h2,html body .lu-h,html body.rd-city .seo-faq h2,html body.rd-brandpg .seo-faq h2,
 html body.rd-list .page-wrap h2:not(.cl-h),html body .rd-cmp-sec,html body .emi-h2,html body .lc-hd h2,html body .lc-log-h h2,html body .lc-prose h2,
@@ -3326,7 +3326,7 @@ html body .cl-form #clSubmit{height:52px!important;min-height:52px!important;bor
  html body .rd-cmp-tool-h,html body .rd-g-head h1,html body h1.rd-g-head,html body .bx-hero h1,html body h1.bx-hero,
  html body.rd-emi .page-wrap h1,html body .al-top h1,html body h1.al-top,html body .art-title,html body h1.art-title,
  html body.rd-demand .page-wrap h1,html body.kbb .page-wrap h1,html body .lc-up-h1,html body h1.lc-up-h1{font-size:46px!important}
- html body .rdb-h1-d,html body .lc-hero-t,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t{font-size:64px!important}
+ html body .rdb-h1-d,html body .mq-intro-l h1,html body h1.mq-intro-l,html body .tr-head h1,html body h1.tr-head,html body .pr-u1-t{font-size:64px!important}
  html body .rd-hd h2,html body .rdc-hd h2,html body .sd-hd h2,html body .sd-lhd h2,html body .lu-h,html body.rd-city .seo-faq h2,html body.rd-brandpg .seo-faq h2,
  html body.rd-list .page-wrap h2:not(.cl-h),html body .rd-cmp-sec,html body .emi-h2,html body .lc-hd h2,html body .lc-log-h h2,html body .lc-prose h2,
  html body .pr-hd h2,html body .pr-faq-w h2,html body .bx-hd h2,html body .mq-h2,html body .art-h2,html body .rdb-score-hd,
@@ -3368,3 +3368,12 @@ html body .cl-form #clSubmit span{display:inline!important}
 }
 @media(max-width:900px){html body.rd-home .rd-banner .hero-dots{top:calc(100vw * 4 / 3 - 36px)!important}}
 @media(max-width:900px){html body.rd-home .rd-banner .hero-dots{background:rgba(13,17,23,.28);padding:7px 10px;border-radius:14px}}
+
+/* search words under the page title (Search Console, Dec 2026: these pages rank on "price" searches) */
+.rd-h1-sub,.rdb-h1-s{display:block;font:500 15px/1.35 var(--rd-f)!important;letter-spacing:0!important;color:var(--ink-3);margin-top:6px}
+.rdb-h1-d .rdb-h1-s{color:rgba(255,255,255,.85);font-size:22px!important}
+.rdb-is-prod .rdb-h1-d .rdb-h1-s{color:var(--ink-3)}
+h1.rdb-name{margin:0}
+@media(min-width:901px){.rd-h1-sub{font-size:18px!important}}
+
+html body .lc-hero-t h1 span{display:block;font-size:.55em!important;letter-spacing:-.01em!important;text-transform:none!important;margin-top:4px}
