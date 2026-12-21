@@ -224,7 +224,7 @@
     },
     {
       "source": "/article",
-      "destination": "/",
+      "destination": "/articles",
       "permanent": true
     },
     {

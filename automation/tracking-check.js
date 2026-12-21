@@ -22,8 +22,10 @@ const GA_ID = 'G-NZ5QX4MXYX';
 const PAGES = [
   ['/', 'home', true], ['/cities/delhi', 'city', true], ['/scooters/ather-energy-450x-3point7-kwh', 'scooter', true],
   ['/brands/ather-energy', 'brand', true], ['/listings', 'listings', false], ['/best/tier2-cities', 'best', false],
-  ['/guide-subsidy', 'guide', false], ['/emi', null, false], ['/trending', null, false], ['/compare', null, false],
-  ['/launches', null, false], ['/electric-scooter-price', null, false], ['/hi', 'home', true]
+  ['/guide-subsidy', 'guide', false], ['/emi', 'emi', false], ['/trending', null, false], ['/compare', 'compare', false],
+  ['/launches', 'launches', false], ['/electric-scooter-price', 'price', false], ['/hi', 'home', true],
+  ['/articles/ev-running-costs', 'article', false], ['/articles', null, false], ['/demand-mein-hai', 'demand', false],
+  ['/know-before-you-buy', null, false], ['/city', null, false], ['/best', 'best', false]
 ];
 
 (async () => {

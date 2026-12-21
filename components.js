@@ -441,9 +441,9 @@ function footerHTML(){
         <div class="footer-col">
           <h3>Community</h3>
           <a href="/yellow-brother" class="footer-yb-link">Yellow Brother</a>
-          <a href="/trending">Brand Socials</a>
-          <a href="/trending">YouTube Reviews</a>
-          <a href="/trending">Read Before You Buy</a>
+          <a href="/trending#socials">Brand Socials</a>
+          <a href="/trending#videos">YouTube Reviews</a>
+          <a href="/trending#read">Read Before You Buy</a>
         </div>
 
       </div>
@@ -510,7 +510,7 @@ function lineupHTML(brandSlug, currentId){
   const seen=new Set(), quick=picks.filter(([l,s])=>{const k=l+s.id;if(seen.has(k))return false;seen.add(k);return true});
   for(const d of [30,60,90]){const s=ms.find(x=>lo(x)>=d*1.1);if(s) quick.push([`For rides up to ${d} km a day`,s]);}
   const fam=(N.families||[]).filter(f=>ms.some(s=>s.id.includes(f.match)));
-  return `<section class="lu"><h2 class="lu-h">Which ${bn} should you buy?</h2><p class="lu-sub">Every model side by side, with our real range figures. Pick by the way you ride.</p>
+  return `<section class="lu"><h2 class="lu-h">Which ${bn} should you buy?</h2><p class="lu-sub">Every model side by side, with real range figures. Pick by the way you ride.</p>
   <div class="lu-scroll"><table class="lu-t"><thead><tr><th>Model</th><th>Ex-showroom</th><th>Real range</th><th>Top speed</th><th>Boot</th></tr></thead><tbody>
   ${ms.map(s=>`<tr${s.id===currentId?' class="lu-cur"':''}><td>${link(s)}</td><td>${s.priceDisplay}</td><td>${(s.realRange||'').replace(/\s*[–—-]\s*/,' to ')} ${rrTag(s)}</td><td>${s.speed}</td><td>${s.bootSpace}</td></tr>`).join('')}
   </tbody></table></div>

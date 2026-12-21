@@ -1,7 +1,7 @@
 {
  "base": "http://127.0.0.1:8877",
  "live": false,
- "ranAt": "2026-12-18T01:32:26.330Z",
+ "ranAt": "2026-12-21T10:33:01.406Z",
  "pages": {
   "/": {
    "pageView": true,
@@ -167,6 +167,13 @@
     "footer": true,
     "fab": true
    },
+   "form": true,
+   "leadSent": {
+    "form": "emi",
+    "page": "/emi",
+    "lang": "en"
+   },
+   "thanks": true,
    "navPrice": true,
    "errors": []
   },
@@ -195,6 +202,13 @@
     "footer": true,
     "fab": true
    },
+   "form": true,
+   "leadSent": {
+    "form": "compare",
+    "page": "/compare",
+    "lang": "en"
+   },
+   "thanks": true,
    "navPrice": true,
    "errors": []
   },
@@ -209,6 +223,13 @@
     "footer": true,
     "fab": true
    },
+   "form": true,
+   "leadSent": {
+    "form": "launches",
+    "page": "/launches",
+    "lang": "en"
+   },
+   "thanks": true,
    "navPrice": true,
    "errors": []
   },
@@ -223,6 +244,13 @@
     "footer": true,
     "fab": true
    },
+   "form": true,
+   "leadSent": {
+    "form": "price",
+    "page": "/electric-scooter-price",
+    "lang": "en"
+   },
+   "thanks": true,
    "navPrice": true,
    "errors": []
   },
@@ -246,6 +274,111 @@
    "thanks": true,
    "navPrice": true,
    "brandClick": true,
+   "errors": []
+  },
+  "/articles/ev-running-costs": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "article",
+    "page": "/articles/ev-running-costs",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "errors": []
+  },
+  "/articles": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/demand-mein-hai": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "demand",
+    "page": "/demand-mein-hai",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
+   "errors": []
+  },
+  "/know-before-you-buy": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/city": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "navPrice": true,
+   "errors": []
+  },
+  "/best": {
+   "pageView": true,
+   "shared": {
+    "nav": true,
+    "lang": true,
+    "search": true,
+    "price": true,
+    "tabs": true,
+    "footer": true,
+    "fab": true
+   },
+   "form": true,
+   "leadSent": {
+    "form": "best",
+    "page": "/best",
+    "lang": "en"
+   },
+   "thanks": true,
+   "navPrice": true,
    "errors": []
   },
   "/match": {

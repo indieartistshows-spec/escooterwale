@@ -28,7 +28,7 @@
 <meta property="og:site_name" content="EScooterwale"/>
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="/min/styles.css?v=96cd96b4"/>
+<link rel="stylesheet" href="/min/styles.css?v=725318e2"/>
 <style>
 /* ---------- match quiz (redesign): body.rd-matchpg. Mobile first, desktop from 901px ---------- */
 body.rd-matchpg{font-family:var(--rd-f);background:var(--surf-2);color:var(--ink)}
@@ -638,10 +638,10 @@ body.rd-matchpg #mtBack[hidden]{display:flex!important}
   <span>Your answers so far</span><span>Why it fits you</span><span>Good for</span><span>Price</span><span>Best fit</span><span>Shortlist</span><span>Skip</span><span>1 of 6 · 0 shortlisted</span><span>Up next</span><span>3 matched</span><span>3 scooters on your shortlist.</span><span>3 scooters on your shortlist. Dealers near 500032 can share their best price.</span><span>Side by side, with on-road prices</span><span>Get dealer offers in</span><span>Remove</span><span>Ex-showroom ₹1,12,000</span>
 </div>
 
-<script src="/min/data.js?v=d05b4087"></script>
+<script src="/min/data.js?v=a9cb8f80"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=caad68cd"></script>
+<script src="/min/components.js?v=8ae414c0"></script>
 <script>
 document.getElementById('navMount').innerHTML=navHTML('match');
 document.getElementById('footerMount').innerHTML=footerHTML();
@@ -984,7 +984,7 @@ function showList(){
   try{sessionStorage.setItem('swShortlist',JSON.stringify(liked.map(r=>r.x.id)))}catch(e){}
   const n=liked.length, sub=pin?`${n} scooters on your shortlist. Dealers near ${pin} can share their best price.`:`${n} scooters on your shortlist.`;
   $('mqLk').textContent=`${n} matched`;$('mqMSub').textContent=sub;$('mqLsub').textContent=sub;
-  $('mqFan3').innerHTML=liked.slice(0,3).map(r=>`<span><img src="${esc(r.x.s.heroImg||r.x.s.cardImg)}" data-card="${esc(r.x.s.cardImg||'')}" alt=""/></span>`).join('')+'<i>'+SVGI('<path d="M5 12l5 5 9-10"/>')+'</i>';
+  $('mqFan3').innerHTML=liked.slice(0,3).map(r=>`<span><img loading="lazy" decoding="async" src="${esc(r.x.s.heroImg||r.x.s.cardImg)}" data-card="${esc(r.x.s.cardImg||'')}" alt=""/></span>`).join('')+'<i>'+SVGI('<path d="M5 12l5 5 9-10"/>')+'</i>';
   $('mqFan3').querySelectorAll('span').forEach(sp=>photoFix(sp,sp.querySelector('img')));
   const canKeep=queue.length>0&&n<MAXLIKES;document.querySelectorAll('.mq-keepsw').forEach(b=>b.hidden=!canKeep);
   const top=$('mtTopActs');
