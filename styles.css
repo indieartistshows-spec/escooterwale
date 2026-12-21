@@ -3359,3 +3359,12 @@ html body .cl-form #clSubmit span{display:inline!important}
  html body .pr-lead .cl-form{display:block!important}
  html body .pr-lead .pr-free{display:none!important}
 }
+/* mobile banners: the phone images are 3:4, show the whole picture so the scooter and riders are never cut */
+@media(max-width:900px){
+ html body.rd-home .rd-banner .hero-slides{height:auto!important;aspect-ratio:3/4}
+ html body.rd-home .rd-banner .hero-slide picture,html body.rd-home .rd-banner .hero-slide img{object-fit:cover!important;object-position:50% 50%!important}
+ html body .rdc-banner-img{height:auto!important;aspect-ratio:3/4}
+ html body.rd-city .hero-slide picture,html body.rd-city .hero-slide img{object-position:50% 50%!important}
+}
+@media(max-width:900px){html body.rd-home .rd-banner .hero-dots{top:calc(100vw * 4 / 3 - 36px)!important}}
+@media(max-width:900px){html body.rd-home .rd-banner .hero-dots{background:rgba(13,17,23,.28);padding:7px 10px;border-radius:14px}}
