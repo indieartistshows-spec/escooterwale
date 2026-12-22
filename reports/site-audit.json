@@ -1,6 +1,47 @@
 {
- "pages": 2579,
- "brokenLinks": {},
+ "pages": 2598,
+ "brokenLinks": {
+  "/bn/articles": [
+   "/bn/articles/ev-running-costs",
+   "/bn/articles/fame-3-guide",
+   "/bn/articles/ola-s1-pro-review"
+  ],
+  "/gu/articles": [
+   "/gu/articles/ev-running-costs",
+   "/gu/articles/fame-3-guide",
+   "/gu/articles/ola-s1-pro-review"
+  ],
+  "/hi/articles": [
+   "/hi/articles/ev-running-costs",
+   "/hi/articles/fame-3-guide",
+   "/hi/articles/ola-s1-pro-review"
+  ],
+  "/kn/articles": [
+   "/kn/articles/ev-running-costs",
+   "/kn/articles/fame-3-guide",
+   "/kn/articles/ola-s1-pro-review"
+  ],
+  "/mr/articles": [
+   "/mr/articles/ev-running-costs",
+   "/mr/articles/fame-3-guide",
+   "/mr/articles/ola-s1-pro-review"
+  ],
+  "/or/articles": [
+   "/or/articles/ev-running-costs",
+   "/or/articles/fame-3-guide",
+   "/or/articles/ola-s1-pro-review"
+  ],
+  "/ta/articles": [
+   "/ta/articles/ev-running-costs",
+   "/ta/articles/fame-3-guide",
+   "/ta/articles/ola-s1-pro-review"
+  ],
+  "/te/articles": [
+   "/te/articles/ev-running-costs",
+   "/te/articles/fame-3-guide",
+   "/te/articles/ola-s1-pro-review"
+  ]
+ },
  "redirectLinks": {},
  "redirectLinkCount": 0,
  "hreflang": [],
@@ -9,33 +50,30 @@
  "schema": [],
  "schemaTypes": {
   "WebPage": 11,
-  "Article": 180,
-  "Organization": 5596,
+  "Article": 188,
+  "Organization": 5571,
   "ImageObject": 81,
+  "CollectionPage": 19,
   "BreadcrumbList": 270,
   "ListItem": 5516,
   "FAQPage": 495,
   "Question": 2304,
   "Answer": 2304,
   "ItemList": 1601,
-  "Product": 4354,
-  "Brand": 4354,
-  "Offer": 4354,
-  "Review": 3652,
-  "Rating": 3652,
+  "Product": 4338,
+  "Brand": 4338,
+  "Offer": 4338,
+  "Review": 3636,
+  "Rating": 3636,
   "TechArticle": 153,
   "Country": 54,
   "WebSite": 63,
   "SearchAction": 54,
   "EntryPoint": 54,
   "Thing": 9,
-  "Dataset": 9,
-  "Place": 9,
-  "PropertyValue": 10503,
-  "Observation": 72,
   "HowTo": 9,
   "HowToSupply": 36,
   "HowToStep": 45,
-  "CollectionPage": 18
+  "PropertyValue": 10476
  }
 }
