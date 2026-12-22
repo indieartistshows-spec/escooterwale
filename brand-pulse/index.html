@@ -618,7 +618,7 @@ const MAIL = 'contact@escooterwale.in';
 let RAW = null, ME = null, A = null, L = null;
 const TABS = [['overview', 'Overview', 'grid'], ['brands', 'Brands', 'bars'], ['cities', 'Cities', 'pin'], ['leads', 'Leads', 'user'], ['account', 'Account', 'gear']];
 const tabFromHash = () => { const h = (location.hash || '').slice(1); return TABS.some(t => t[0] === h) ? h : 'overview'; };
-const st = { range: null, compare: true, brand: -1, city: null, sort: { brands: ['share', -1], cities: ['idx', -1] }, showAllCities: false, tab: tabFromHash(), unit: null, metric: 'share', insight: 0, openBrand: null, showAllBrands: false, fullTable: false };
+const st = { range: null, compare: true, brand: -1, city: null, sort: { brands: ['share', -1], cities: ['market', -1] }, showAllCities: false, tab: tabFromHash(), unit: null, metric: 'share', insight: 0, openBrand: null, showAllBrands: false, fullTable: false };
 
 async function fetchData() {
   const r = await fetch('/api/brand-manager', { cache: 'no-store' });
@@ -1088,14 +1088,14 @@ function render() {
       const total = crows.length, best = bestOf(crows.slice());
       const [k0, d0] = st.sort.cities;
       if (k0 === 'idx' && d0 > 0) crows = crows.filter(c => c.market > 0);
-      crows.sort((x, y) => (typeof x[k0] === 'string' ? x[k0].localeCompare(y[k0]) : x[k0] - y[k0]) * d0);
+      crows.sort((x, y) => (k0 === 'idx' && x.low !== y.low ? (x.low ? 1 : -1) : 0) || (typeof x[k0] === 'string' ? x[k0].localeCompare(y[k0]) : x[k0] - y[k0]) * d0);
       const LIM = 10, list = st.showAllCities ? crows : crows.slice(0, LIM);
       const on = (v, n) => Math.round(Math.min(v, 200) / 200 * n);
       const bestCard = best ? `<section class="card best"><div class="chead"><span class="ct">${DESK ? esc(best.name) : 'Against your India share'}</span>${best.low ? '<span class="lowd">Low data</span>' : ''}</div>
         <div class="ix"><b class="${best.idx >= 100 ? '' : 'lo'}">${Math.round(best.idx)}</b><span>/ 100</span></div>${tks(on(best.idx, 26), 26, DESK ? 38 : 30, best.idx >= 100 ? '' : 'var(--grey)')}
         <div class="trio"><div><b>${N(best.market)}</b><span>Scooter views</span></div><div><b>${P(best.share)}</b><span>Your share</span></div>${L ? `<div><b>${N(best.myLeads)}</b><span>Your leads</span></div>` : ''}</div>
         <div class="expl"><b>100</b><span>is the same share as all India. <em>Above 100</em> you do better in that city.</span></div></section>` : '';
-      const CS = [['best', 'Best for you', ['idx', -1]], ['views', 'Most views', ['market', -1]], ['weak', 'Weakest', ['idx', 1]]];
+      const CS = [['views', 'Most views', ['market', -1]], ['weak', 'Weakest', ['idx', 1]]];
       const chips = `<div class="csort" role="group" aria-label="Sort cities">${CS.map(([id, t, s]) => `<button type="button" class="chip" data-csort="${id}" aria-pressed="${k0 === s[0] && d0 === s[1]}">${t}</button>`).join('')}<span class="r">${total} cities</span></div>`;
       const rows = list.map(r => `<div class="cr"><div class="h"><span class="n">${esc(r.name)}</span>${r.low ? '<span class="lowd">Low data</span>' : ''}<span class="y">you ${P(r.share)}</span><b class="${r.idx >= 100 ? 'hi' : ''}">${r.market ? Math.round(r.idx) : ''}</b></div>${r.market ? tks(on(r.idx, DESK ? 22 : 20), DESK ? 22 : 20, DESK ? 14 : 10, r.idx >= 100 ? '' : 'var(--grey)') : ''}<span class="s">${N(r.market)} scooter views, ${N(r.mine)} yours${L ? ` · ${N(r.myLeads)} of ${N(r.leads)} leads picked you` : ''}</span></div>`).join('');
       const more = total > LIM ? `<button class="more" id="moreCities" type="button">${st.showAllCities ? `Show top ${LIM}` : `Show all ${total} cities`}</button>` : '';
@@ -1168,7 +1168,7 @@ function wire() {
   app.querySelectorAll('[data-ins]').forEach(b => b.addEventListener('click', () => { st.insight = +b.dataset.ins; render(); const n = app.querySelector(`[data-ins="${b.dataset.ins}"]`); if (n) n.focus(); }));
   app.querySelectorAll('[data-metric]').forEach(b => b.addEventListener('click', () => { st.metric = b.dataset.metric; st.sort.brands = [b.dataset.metric, -1]; render(); const n = app.querySelector(`[data-metric="${b.dataset.metric}"]`); if (n) n.focus(); }));
   app.querySelectorAll('[data-ob]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.ob; st.openBrand = st.openBrand === i ? null : i; render(); const n = app.querySelector(`[data-ob="${i}"]`); if (n) n.focus(); }));
-  app.querySelectorAll('[data-csort]').forEach(b => b.addEventListener('click', () => { st.sort.cities = { best: ['idx', -1], views: ['market', -1], weak: ['idx', 1] }[b.dataset.csort]; render(); const n = app.querySelector(`[data-csort="${b.dataset.csort}"]`); if (n) n.focus(); }));
+  app.querySelectorAll('[data-csort]').forEach(b => b.addEventListener('click', () => { st.sort.cities = { views: ['market', -1], weak: ['idx', 1] }[b.dataset.csort]; render(); const n = app.querySelector(`[data-csort="${b.dataset.csort}"]`); if (n) n.focus(); }));
   app.querySelectorAll('[data-allbrands]').forEach(b => b.addEventListener('click', () => { st.showAllBrands = !st.showAllBrands; render(); }));
   app.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => { st.fullTable = !st.fullTable; render(); const n = app.querySelector('[data-full]'); if (n) n.focus(); }));
   app.querySelectorAll('[data-allindia]').forEach(b => b.addEventListener('click', () => { st.city = ''; render(); }));
