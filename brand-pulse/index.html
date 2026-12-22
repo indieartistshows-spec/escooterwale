@@ -1091,18 +1091,18 @@ function render() {
       crows.sort((x, y) => (k0 === 'idx' && x.low !== y.low ? (x.low ? 1 : -1) : 0) || (typeof x[k0] === 'string' ? x[k0].localeCompare(y[k0]) : x[k0] - y[k0]) * d0);
       const LIM = 10, list = st.showAllCities ? crows : crows.slice(0, LIM);
       const on = (v, n) => Math.round(Math.min(v, 200) / 200 * n);
-      const bestCard = best ? `<section class="card best"><div class="chead"><span class="ct">${DESK ? esc(best.name) : 'Against your India share'}</span>${best.low ? '<span class="lowd">Low data</span>' : ''}</div>
-        <div class="ix"><b class="${best.idx >= 100 ? '' : 'lo'}">${Math.round(best.idx)}</b><span>/ 100</span></div>${tks(on(best.idx, 26), 26, DESK ? 38 : 30, best.idx >= 100 ? '' : 'var(--grey)')}
+      const bestCard = best ? `<section class="card best"><div class="chead"><span class="ct">${DESK ? esc(best.name) : 'Times your India share'}</span>${best.low ? '<span class="lowd">Low data</span>' : ''}</div>
+        <div class="ix"><b class="${best.idx >= 100 ? '' : 'lo'}">${(best.idx / 100).toFixed(2)}×</b><span>your India share</span></div>${tks(on(best.idx, 26), 26, DESK ? 38 : 30, best.idx >= 100 ? '' : 'var(--grey)')}
         <div class="trio"><div><b>${N(best.market)}</b><span>Scooter views</span></div><div><b>${P(best.share)}</b><span>Your share</span></div>${L ? `<div><b>${N(best.myLeads)}</b><span>Your leads</span></div>` : ''}</div>
-        <div class="expl"><b>100</b><span>is the same share as all India. <em>Above 100</em> you do better in that city.</span></div></section>` : '';
+        <div class="expl"><b>1×</b><span>is the same share as all India. Your ${P(best.share)} in ${esc(best.name)} is ${(best.idx / 100).toFixed(2)} times your ${P(natShare)} across India. <em>Above 1×</em> you do better in that city.</span></div></section>` : '';
       const CS = [['views', 'Most views', ['market', -1]], ['weak', 'Weakest', ['idx', 1]]];
       const chips = `<div class="csort" role="group" aria-label="Sort cities">${CS.map(([id, t, s]) => `<button type="button" class="chip" data-csort="${id}" aria-pressed="${k0 === s[0] && d0 === s[1]}">${t}</button>`).join('')}<span class="r">${total} cities</span></div>`;
-      const rows = list.map(r => `<div class="cr"><div class="h"><span class="n">${esc(r.name)}</span>${r.low ? '<span class="lowd">Low data</span>' : ''}<span class="y">you ${P(r.share)}</span><b class="${r.idx >= 100 ? 'hi' : ''}">${r.market ? Math.round(r.idx) : ''}</b></div>${r.market ? tks(on(r.idx, DESK ? 22 : 20), DESK ? 22 : 20, DESK ? 14 : 10, r.idx >= 100 ? '' : 'var(--grey)') : ''}<span class="s">${N(r.market)} scooter views, ${N(r.mine)} yours${L ? ` · ${N(r.myLeads)} of ${N(r.leads)} leads picked you` : ''}</span></div>`).join('');
+      const rows = list.map(r => `<div class="cr"><div class="h"><span class="n">${esc(r.name)}</span>${r.low ? '<span class="lowd">Low data</span>' : ''}<span class="y">you ${P(r.share)}</span><b class="${r.idx >= 100 ? 'hi' : ''}">${r.market ? (r.idx / 100).toFixed(1) + '×' : ''}</b></div>${r.market ? tks(on(r.idx, DESK ? 22 : 20), DESK ? 22 : 20, DESK ? 14 : 10, r.idx >= 100 ? '' : 'var(--grey)') : ''}<span class="s">${N(r.market)} scooter views, ${N(r.mine)} yours${L ? ` · ${N(r.myLeads)} of ${N(r.leads)} leads picked you` : ''}</span></div>`).join('');
       const more = total > LIM ? `<button class="more" id="moreCities" type="button">${st.showAllCities ? `Show top ${LIM}` : `Show all ${total} cities`}</button>` : '';
-      const foot = `<p class="foot">${esc(w.label)}. Cities come from Google Analytics (where the visitor's connection is) and, for leads, the city the buyer chose. "Against your India share": 100 means the same share as all India; above 100 you do better in that city. Low data: fewer than ${LOW_CITY} scooter views.</p>`;
+      const foot = `<p class="foot">${esc(w.label)}. Cities come from Google Analytics (where the visitor's connection is) and, for leads, the city the buyer chose. "Times your India share": your share in the city divided by your share across India. 1× is the same; 1.5× is one and a half times; below 1× you do worse there. Low data: fewer than ${LOW_CITY} scooter views.</p>`;
       const listCard = `<section class="card clist"><div class="cgrid">${rows || '<p class="muted">No city data in these dates.</p>'}</div>${more}</section>`;
       h = DESK ? `${errNote}<div class="cw">${bestCard || '<span></span>'}<div class="col" style="display:flex;flex-direction:column;gap:14px">${chips}${listCard}${foot}</div></div>` : `${errNote}${bestCard}${chips}${listCard}${foot}`;
-      kick = `Against your all India share of ${P(natShare)}`; title = best ? 'Best in' : 'Cities'; grey = best ? best.name : null;
+      kick = `Your share across India is ${P(natShare)}`; title = best ? 'Best in' : 'Cities'; grey = best ? best.name : null;
     }
   }
 
