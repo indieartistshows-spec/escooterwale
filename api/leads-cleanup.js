@@ -121,7 +121,7 @@ function plan(rows, now = Date.now()) {
 async function run({ dry, sheets, now = Date.now() }) {
   const meta = await sheets('?fields=sheets.properties');
   const tabs = Object.fromEntries((meta.sheets || []).map(s => [s.properties.title, s.properties.sheetId]));
-  if (tabs[TAB] == null) return { ok: true, rows: 0, duplicateNumbers: 0, removed: 0, note: 'no Leads tab yet' };
+  if (tabs[TAB] == null) return { ok: true, rows: 0, duplicateNumbers: 0, removed: 0, note: 'no Leads tab yet', tabs: Object.keys(tabs) };
   const rows = ((await sheets(range(TAB, 'A2:W'))).values || []).map(r => { const x = r.slice(0, COLS); while (x.length < COLS) x.push(''); return x; });
   const p = plan(rows, now);
   const summary = { ok: true, dry: !!dry, rows: rows.length, duplicateNumbers: p.dupGroups, leftForNextRun: p.deferred + p.testsDeferred,
