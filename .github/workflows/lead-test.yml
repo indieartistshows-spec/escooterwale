@@ -11,6 +11,10 @@ on:
         description: 'Site to test, e.g. a preview URL (empty: the live site). A preview run only prints the result, it commits nothing.'
         required: false
         default: ''
+      only:
+        description: 'Only these page forms, comma separated (e.g. emi,compare). Empty: all'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths: ['.github/workflows/lead-test.yml', 'api/lead.js', 'automation/lead-test.js']
@@ -33,6 +37,7 @@ jobs:
       - name: Wait for the new deployment, then send a test lead from a real browser
         env:
           LEAD_TEST_BASE: ${{ github.event.inputs.base }}
+          LEAD_TEST_ONLY: ${{ github.event.inputs.only }}
         run: |
           if [ -z "$LEAD_TEST_BASE" ]; then sleep 100; fi   # let Vercel finish deploying this commit first
           node automation/lead-test.js

@@ -12,6 +12,7 @@ const { chromium } = require('playwright');
   const b = await chromium.launch();
   try {
     const p = await (await b.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36' })).newPage();
+    if (process.env.LEAD_TEST_ONLY) throw new Error('skipped: LEAD_TEST_ONLY set');
     await p.goto(BASE + '/match', { waitUntil: 'networkidle', timeout: 60000 });
     await p.waitForTimeout(4000);
     out.page = await p.title();
@@ -33,7 +34,9 @@ const { chromium } = require('playwright');
     ['brand', '/brands/ather-energy'], ['listings', '/listings'], ['best', '/best/family'], ['guide', '/guide-subsidy'], ['emi', '/emi'],
     ['compare', '/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh'], ['article', '/articles/ev-running-costs'],
     ['launches', '/launches'], ['price', '/electric-scooter-price'], ['demand', '/demand-mein-hai']];
-  for (const [label, path] of FORMS) { const url = BASE + path;
+  // LEAD_TEST_ONLY: a comma list of form labels (the API takes 5 sends per 10 minutes from one address)
+  const ONLY = (process.env.LEAD_TEST_ONLY || '').split(',').map(x => x.trim()).filter(Boolean);
+  for (const [label, path] of FORMS.filter(f => !ONLY.length || ONLY.includes(f[0]))) { const url = BASE + path;
     const r = { url };
     try {
       const ctx = await b.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36' });
