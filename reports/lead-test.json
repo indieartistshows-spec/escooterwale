@@ -1,67 +1,75 @@
 {
- "ranAt": "2026-12-22T10:32:17.056Z",
+ "ranAt": "2026-12-22T10:43:34.895Z",
  "error": "skipped: LEAD_TEST_ONLY set",
  "pageForms": {
-  "brand": {
-   "url": "https://www.escooterwale.in/brands/ather-energy",
+  "emi": {
+   "url": "https://www.escooterwale.in/emi",
    "formOnPage": true,
    "sent": {
-    "form": "brand",
+    "form": "emi",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/emi"
+   },
+   "status": 400,
+   "reply": "{\"ok\":false,\"error\":\"invalid\",\"fields\":[\"pincode\"]}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "compare": {
+   "url": "https://www.escooterwale.in/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh",
+   "formOnPage": true,
+   "sent": {
+    "form": "compare",
     "city": "Mumbai",
     "shortlist": [
-     "ather-energy-rizta-z-3point7-kwh"
+     "ather-energy-450x-3point7-kwh"
     ],
-    "page": "/brands/ather-energy"
+    "page": "/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh"
    },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:28.738Z_e1be21\",\"range\":\"Tests!A24:W24\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Brand page form\",\"added\":1,\"range\":\"'Tests: Brand page form'!A2:W2\"}}",
-   "thanksShown": true,
-   "errorShown": [],
+   "status": 400,
+   "reply": "{\"ok\":false,\"error\":\"invalid\",\"fields\":[\"pincode\"]}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
    "pageErrors": []
   },
-  "listings": {
-   "url": "https://www.escooterwale.in/listings",
+  "article": {
+   "url": "https://www.escooterwale.in/articles/ev-running-costs",
    "formOnPage": true,
    "sent": {
-    "form": "listings",
+    "form": "article",
     "city": "Mumbai",
     "shortlist": [],
-    "page": "/listings"
+    "page": "/articles/ev-running-costs"
    },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:43.261Z_a58510\",\"range\":\"Tests!A25:W25\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: All scooters page form\",\"added\":1,\"range\":\"'Tests: All scooters page form'!A2:W2\"}}",
-   "thanksShown": true,
-   "errorShown": [],
+   "status": 400,
+   "reply": "{\"ok\":false,\"error\":\"invalid\",\"fields\":[\"pincode\"]}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
    "pageErrors": []
   },
-  "best": {
-   "url": "https://www.escooterwale.in/best/family",
+  "launches": {
+   "url": "https://www.escooterwale.in/launches",
    "formOnPage": true,
    "sent": {
-    "form": "best",
-    "city": "Mumbai",
+    "form": "launches",
+    "city": "",
     "shortlist": [],
-    "page": "/best/family"
+    "page": "/launches"
    },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:58.913Z_59c5e3\",\"range\":\"Tests!A26:W26\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Best page form\",\"added\":1,\"range\":\"'Tests: Best page form'!A2:W2\"}}",
-   "thanksShown": true,
-   "errorShown": [],
-   "pageErrors": []
-  },
-  "guide": {
-   "url": "https://www.escooterwale.in/guide-subsidy",
-   "formOnPage": true,
-   "sent": {
-    "form": "guide",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/guide-subsidy"
-   },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:33:14.450Z_3a2b2d\",\"range\":\"Tests!A27:W27\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Guide page form\",\"added\":1,\"range\":\"'Tests: Guide page form'!A2:W2\"}}",
-   "thanksShown": true,
-   "errorShown": [],
+   "status": 400,
+   "reply": "{\"ok\":false,\"error\":\"invalid\",\"fields\":[\"pincode\"]}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
    "pageErrors": []
   }
  }
