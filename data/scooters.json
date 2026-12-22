@@ -354,7 +354,7 @@
   "emiFrom": 4550,
   "range": "320 km",
   "realRange": "240–270 km",
-  "speed": "141 km/h",
+  "speed": "130 km/h",
   "charging": "4.5 hrs",
   "battery": "5.2 kWh",
   "bootSpace": "34 L",
@@ -395,7 +395,7 @@
   "variants": [],
   "specs": {
    "performance": {
-    "Top speed": "141 km/h",
+    "Top speed": "130 km/h",
     "Battery capacity": "5.2 kWh",
     "Charging time": "4.5 hrs"
    },
@@ -1422,7 +1422,7 @@
   "slug": "bajaj-chetak-chetak-3001-3point0-kwh",
   "gaEvent": "bjc_c3001",
   "tagline": "Bajaj Chetak Chetak 3001 — 3.0 kWh | 127 km claimed | 73 km/h",
-  "price": 116483,
+  "price": 111983,
   "priceDisplay": "₹99,990",
   "onRoad": 109989,
   "onRoadDisplay": "₹109,989",
@@ -1560,7 +1560,7 @@
   "slug": "bajaj-chetak-chetak-3502-3point5-kwh",
   "gaEvent": "bjc_c3502",
   "tagline": "Bajaj Chetak Chetak 3502 — 3.5 kWh | 153 km claimed | 73 km/h",
-  "price": 138588,
+  "price": 139588,
   "priceDisplay": "₹127,626",
   "onRoad": 140388,
   "onRoadDisplay": "₹140,388",
@@ -2413,7 +2413,7 @@
   "onRoad": 98998,
   "onRoadDisplay": "₹98,998",
   "emiFrom": 2340,
-  "range": "137 km",
+  "range": "139 km",
   "realRange": "103–117 km",
   "speed": "56 km/h",
   "charging": "4.5 hrs",
@@ -2461,7 +2461,7 @@
     "Charging time": "4.5 hrs"
    },
    "battery": {
-    "Claimed range": "137 km",
+    "Claimed range": "139 km",
     "Real-world range": "103–117 km",
     "Charge time": "4.5 hrs"
    }
