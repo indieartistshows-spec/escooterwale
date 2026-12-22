@@ -9,10 +9,14 @@
    Nothing is lost: every deleted row is first copied to the "Removed duplicates" tab, with the
    lead id of the row that was kept and the time it was removed. Only after that copy succeeds
    are rows deleted, and only if they are still at the same place in the sheet.
+   Test leads in "Leads" are taken out too (GK, Dec 2026: a test sent through a real form should be gone
+   after the next clean up): a row whose name starts with the word "test", or whose mobile number is one
+   digit ten times (9999999999). Each is copied to the "Removed tests" tab first, then deleted from
+   "Leads" and from its form tab (for example "EMI page form"), so the form tabs stay in step.
    Safety rules:
      - a number with a lead from the last 2 hours is left until the next run, so a quiz still
        being filled in (its second save looks the row up by lead id) is never touched;
-     - only the "Leads" tab is changed; the form tabs and "Tests" are left as they are;
+     - only "Leads" is changed for duplicates; for test leads also the form tabs; "Tests" is left as it is;
      - every run is written to the "Cleanup log" tab (counts only).
    Env: GOOGLE_SA_KEY and LEADS_SHEET_ID (same as api/lead.js). CRON_SECRET is optional: when set in
    Vercel (and as a GitHub secret for the workflow), every other caller is refused. Without it, a real
@@ -20,7 +24,14 @@
    The reply never contains names, numbers or any other personal detail. */
 const crypto = require('crypto');
 
-const TAB = 'Leads', ARCHIVE = 'Removed duplicates', LOG = 'Cleanup log';
+const TAB = 'Leads', ARCHIVE = 'Removed duplicates', TESTS_ARCHIVE = 'Removed tests', LOG = 'Cleanup log';
+// the per-form copies of "Leads" (api/lead.js FORM_TABS)
+const FORM_TABS = ['Match quiz', 'Homepage form', 'City page form', 'Scooter page form', 'Guide page form', 'Best page form', 'On-road price button',
+  'Brand page form', 'All scooters page form', 'EMI page form', 'Article page form', 'Launches page form', 'Compare page form', 'Price list page form',
+  'Trending page form', 'Demand page form'];
+const HEADER = ['Submitted (IST)', 'Name', 'Mobile', 'Email', 'Pincode', 'City', 'State', 'Shortlist', 'Skipped (reason)',
+  'Budget', 'Daily km', 'Riders', 'Charging', 'Priority', 'Other answers', 'Consent', 'Consent text', 'Language',
+  'Source', 'Page', 'Device', 'Duplicate of earlier lead', 'Lead id'];
 const COLS = 23;                       // A..W, as in api/lead.js
 const C = { submitted: 0, mobile: 2, other: 14, leadId: 22 };
 const INFO = [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]; // Name, Email, Pincode, City, State, Shortlist .. Priority
@@ -81,10 +92,16 @@ function when(r) {
   const ist = Date.parse(String(r[C.submitted] || '').replace(' ', 'T') + '+05:30');
   return isNaN(ist) ? 0 : ist;
 }
+// a test lead: the name starts with the word "test", or the mobile number is one digit ten times
+const isTest = r => /^\s*test\b/i.test(String(r[1] || '')) || /^(\d)\1{9}$/.test(phone(r[C.mobile]));
 // rows: sheet rows without the header (rows[0] is sheet row 2). Returns the plan; changes nothing.
 function plan(rows, now = Date.now()) {
-  const groups = new Map();
-  rows.forEach((r, i) => { const p = phone(r[C.mobile]); if (p) (groups.get(p) || groups.set(p, []).get(p)).push(i); });
+  const groups = new Map(), tests = [];
+  let testsDeferred = 0;
+  rows.forEach((r, i) => {
+    if (isTest(r)) { if (now - when(r) < RECENT_MS) testsDeferred++; else tests.push(i); return; }
+    const p = phone(r[C.mobile]); if (p) (groups.get(p) || groups.set(p, []).get(p)).push(i);
+  });
   const remove = [], keptFor = {};
   let dupGroups = 0, deferred = 0;
   for (const idx of groups.values()) {
@@ -97,7 +114,7 @@ function plan(rows, now = Date.now()) {
     })[0];
     for (const i of idx) if (i !== best) { remove.push(i); keptFor[i] = best; }
   }
-  return { remove: remove.sort((a, b) => a - b), keptFor, dupGroups, deferred };
+  return { remove: remove.sort((a, b) => a - b), keptFor, dupGroups, deferred, tests, testsDeferred };
 }
 
 // ---- the run ----
@@ -107,27 +124,50 @@ async function run({ dry, sheets, now = Date.now() }) {
   if (tabs[TAB] == null) return { ok: true, rows: 0, duplicateNumbers: 0, removed: 0, note: 'no Leads tab yet' };
   const rows = ((await sheets(range(TAB, 'A2:W'))).values || []).map(r => { const x = r.slice(0, COLS); while (x.length < COLS) x.push(''); return x; });
   const p = plan(rows, now);
-  const summary = { ok: true, dry: !!dry, rows: rows.length, duplicateNumbers: p.dupGroups, leftForNextRun: p.deferred, removed: dry ? 0 : p.remove.length, wouldRemove: dry ? p.remove.length : undefined };
-  if (dry || !p.remove.length) { if (!dry) await log(sheets, now, summary); return summary; }
+  const summary = { ok: true, dry: !!dry, rows: rows.length, duplicateNumbers: p.dupGroups, leftForNextRun: p.deferred + p.testsDeferred,
+    removed: dry ? 0 : p.remove.length, wouldRemove: dry ? p.remove.length : undefined,
+    testsRemoved: dry ? 0 : p.tests.length, wouldRemoveTests: dry ? p.tests.length : undefined };
+  if (dry || (!p.remove.length && !p.tests.length)) { if (!dry) await log(sheets, now, summary); return summary; }
 
-  // 1. copy every row that will be deleted to the archive tab first
+  // 1. copy every row that will be deleted to its archive tab first
   const stamp = new Date(now + 5.5 * 3600e3).toISOString().replace('T', ' ').slice(0, 19);
-  await ensureTab(sheets, ARCHIVE, ['Submitted (IST)', 'Name', 'Mobile', 'Email', 'Pincode', 'City', 'State', 'Shortlist', 'Skipped (reason)',
-    'Budget', 'Daily km', 'Riders', 'Charging', 'Priority', 'Other answers', 'Consent', 'Consent text', 'Language',
-    'Source', 'Page', 'Device', 'Duplicate of earlier lead', 'Lead id', 'Kept lead id', 'Removed (IST)']);
-  const archived = p.remove.map(i => [...rows[i], rows[p.keptFor[i]][C.leadId] || ('sheet row ' + (p.keptFor[i] + 2)), stamp]);
-  await sheets(range(ARCHIVE, 'A1') + ':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: archived }) });
+  if (p.remove.length) {
+    await ensureTab(sheets, ARCHIVE, [...HEADER, 'Kept lead id', 'Removed (IST)']);
+    const archived = p.remove.map(i => [...rows[i], rows[p.keptFor[i]][C.leadId] || ('sheet row ' + (p.keptFor[i] + 2)), stamp]);
+    await sheets(range(ARCHIVE, 'A1') + ':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: archived }) });
+  }
+  if (p.tests.length) {
+    await ensureTab(sheets, TESTS_ARCHIVE, [...HEADER, 'Removed (IST)']);
+    await sheets(range(TESTS_ARCHIVE, 'A1') + ':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: p.tests.map(i => [...rows[i], stamp]) }) });
+  }
 
   // 2. delete only rows that are still where they were (same lead id and mobile at that row)
   const again = ((await sheets(range(TAB, 'A2:W'))).values || []);
   const same = i => again[i] && String(again[i][C.leadId] || '') === String(rows[i][C.leadId] || '') && String(again[i][C.mobile] || '') === String(rows[i][C.mobile] || '');
-  const del = p.remove.filter(same);
-  summary.removed = del.length;
-  if (del.length < p.remove.length) summary.skippedMoved = p.remove.length - del.length;
+  const delDup = p.remove.filter(same), delTest = p.tests.filter(same);
+  const del = [...delDup, ...delTest];
+  summary.removed = delDup.length; summary.testsRemoved = delTest.length;
+  if (del.length < p.remove.length + p.tests.length) summary.skippedMoved = p.remove.length + p.tests.length - del.length;
   if (del.length) {
     // bottom up, so earlier deletions never shift the rows still to delete
     const requests = del.slice().sort((a, b) => b - a).map(i => ({ deleteDimension: { range: { sheetId: tabs[TAB], dimension: 'ROWS', startIndex: i + 1, endIndex: i + 2 } } }));
     await sheets(':batchUpdate', { method: 'POST', body: JSON.stringify({ requests }) });
+  }
+  // 3. test leads also leave their form tab (matched by lead id), so no form tab keeps a test row
+  const testIds = new Set(delTest.map(i => String(rows[i][C.leadId] || '')).filter(Boolean));
+  if (testIds.size) {
+    let fromForms = 0; const reqs = [];
+    for (const name of FORM_TABS) {
+      if (tabs[name] == null) continue;
+      const ids = ((await sheets(range(name, 'W2:W'))).values || []).map(r => String(r[0] || ''));
+      ids.forEach((id, i) => { if (testIds.has(id)) reqs.push({ sheetId: tabs[name], i }); });
+    }
+    if (reqs.length) {
+      const requests = reqs.sort((a, b) => a.sheetId - b.sheetId || b.i - a.i).map(x => ({ deleteDimension: { range: { sheetId: x.sheetId, dimension: 'ROWS', startIndex: x.i + 1, endIndex: x.i + 2 } } }));
+      await sheets(':batchUpdate', { method: 'POST', body: JSON.stringify({ requests }) });
+      fromForms = reqs.length;
+    }
+    summary.testsRemovedFromFormTabs = fromForms;
   }
   await log(sheets, now, summary);
   return summary;
@@ -137,7 +177,7 @@ async function log(sheets, now, s) {
   try {
     await ensureTab(sheets, LOG, ['Ran (IST)', 'Rows checked', 'Numbers with duplicates', 'Left for next run (recent lead)', 'Rows removed', 'Note']);
     const ist = new Date(now + 5.5 * 3600e3).toISOString().replace('T', ' ').slice(0, 19);
-    await sheets(range(LOG, 'A1') + ':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: [[ist, s.rows, s.duplicateNumbers, s.leftForNextRun, s.removed, s.skippedMoved ? s.skippedMoved + ' moved during the run, left for next time' : '']] }) });
+    await sheets(range(LOG, 'A1') + ':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: [[ist, s.rows, s.duplicateNumbers, s.leftForNextRun, s.removed, [s.testsRemoved ? s.testsRemoved + ' test lead(s) removed' + (s.testsRemovedFromFormTabs ? ' (also ' + s.testsRemovedFromFormTabs + ' form tab rows)' : '') : '', s.skippedMoved ? s.skippedMoved + ' moved during the run, left for next time' : ''].filter(Boolean).join('; ')]] }) });
   } catch (e) { console.error('cleanup log failed', e.message); }
 }
 
@@ -167,4 +207,5 @@ module.exports = async (req, res) => {
   }
 };
 module.exports.plan = plan;
+module.exports.isTest = isTest;
 module.exports.run = run;
