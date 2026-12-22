@@ -1,65 +1,63 @@
 {
- "ranAt": "2026-12-22T11:03:45.042Z",
+ "ranAt": "2026-12-22T11:09:59.139Z",
  "error": "skipped: LEAD_TEST_ONLY set",
  "pageForms": {
-  "emi": {
-   "url": "https://www.escooterwale.in/emi",
+  "home": {
+   "url": "https://www.escooterwale.in/",
    "formOnPage": true,
    "sent": {
-    "form": "emi",
+    "form": "home",
     "city": "Mumbai",
     "shortlist": [],
-    "page": "/emi"
+    "page": "/"
    },
    "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:03:56.087Z_421995\",\"range\":\"Tests!A32:W32\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: EMI page form\",\"added\":1,\"range\":\"'Tests: EMI page form'!A2:W2\"}}",
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:10:08.899Z_7c4e58\",\"range\":\"Tests!A36:W36\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Homepage form\",\"added\":1,\"range\":\"'Tests: Homepage form'!A9:W9\"}}",
    "thanksShown": true,
    "errorShown": [],
    "pageErrors": []
   },
-  "compare": {
-   "url": "https://www.escooterwale.in/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh",
+  "city-hindi": {
+   "url": "https://www.escooterwale.in/hi/cities/patna",
    "formOnPage": true,
    "sent": {
-    "form": "compare",
-    "city": "Mumbai",
-    "shortlist": [
-     "ather-energy-450x-3point7-kwh"
-    ],
-    "page": "/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh"
+    "form": "city",
+    "city": "Patna",
+    "shortlist": [],
+    "page": "/hi/cities/patna"
    },
    "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:04:09.277Z_e27edb\",\"range\":\"Tests!A33:W33\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Compare page form\",\"added\":1,\"range\":\"'Tests: Compare page form'!A2:W2\"}}",
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:10:26.160Z_9e4b7b\",\"range\":\"Tests!A37:W37\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: City page form\",\"added\":1,\"range\":\"'Tests: City page form'!A7:W7\"}}",
    "thanksShown": true,
    "errorShown": [],
    "pageErrors": []
   },
-  "article": {
-   "url": "https://www.escooterwale.in/articles/ev-running-costs",
+  "price": {
+   "url": "https://www.escooterwale.in/electric-scooter-price",
    "formOnPage": true,
    "sent": {
-    "form": "article",
+    "form": "price",
     "city": "Mumbai",
     "shortlist": [],
-    "page": "/articles/ev-running-costs"
+    "page": "/electric-scooter-price"
    },
    "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:04:24.701Z_ded4c2\",\"range\":\"Tests!A34:W34\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Article page form\",\"added\":1,\"range\":\"'Tests: Article page form'!A2:W2\"}}",
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:10:42.666Z_b5173a\",\"range\":\"Tests!A38:W38\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Price list page form\",\"added\":1,\"range\":\"'Tests: Price list page form'!A2:W2\"}}",
    "thanksShown": true,
    "errorShown": [],
    "pageErrors": []
   },
-  "launches": {
-   "url": "https://www.escooterwale.in/launches",
+  "demand": {
+   "url": "https://www.escooterwale.in/demand-mein-hai",
    "formOnPage": true,
    "sent": {
-    "form": "launches",
-    "city": "",
+    "form": "demand",
+    "city": "Mumbai",
     "shortlist": [],
-    "page": "/launches"
+    "page": "/demand-mein-hai"
    },
    "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:04:40.960Z_3e5f0c\",\"range\":\"Tests!A35:W35\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Launches page form\",\"added\":1,\"range\":\"'Tests: Launches page form'!A2:W2\"}}",
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T11:10:59.064Z_b7ea05\",\"range\":\"Tests!A39:W39\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Demand page form\",\"added\":1,\"range\":\"'Tests: Demand page form'!A2:W2\"}}",
    "thanksShown": true,
    "errorShown": [],
    "pageErrors": []
