@@ -71,7 +71,7 @@ module.exports = async (req, res) => {
     repo.getFile('data/brand-manager/analytics.enc.json').then(f => { body.analytics = JSON.parse(f.text); }).catch(e => body.errors.push('analytics: ' + e.message)),
     (async () => {
       if (!process.env.GOOGLE_SA_KEY || !process.env.LEADS_SHEET_ID) throw new Error('not configured');
-      const r = await fetch(`https://sheets.googleapis.com/v4/spreadsheets/${sheetId()}/values/${encodeURIComponent('Leads')}!A2:W`, { headers: { authorization: 'Bearer ' + await token() } });
+      const r = await fetch(`https://sheets.googleapis.com/v4/spreadsheets/${sheetId()}/values/${encodeURIComponent('Main Leads')}!A2:W`, { headers: { authorization: 'Bearer ' + await token() } });
       if (!r.ok) throw new Error('sheet ' + r.status);
       body.leads = seal(countLeads((await r.json()).values || [], from, to), ACC);
     })().catch(e => body.errors.push('leads: ' + e.message))

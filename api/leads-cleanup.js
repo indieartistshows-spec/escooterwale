@@ -1,22 +1,22 @@
-/* api/leads-cleanup.js | daily clean up of the "Leads" tab in the leads Google Sheet.
+/* api/leads-cleanup.js | daily clean up of the "Main Leads" tab in the leads Google Sheet.
    Run every night at 11:59 PM IST by a Claude scheduled task that starts the GitHub workflow
    "Leads clean up" (.github/workflows/leads-cleanup.yml), which calls this endpoint. Also run on demand from Actions.
    Rows with the same mobile number are duplicates. Of each group, the row with the most
-   information is kept and the others are deleted from "Leads":
+   information is kept and the others are deleted from "Main Leads":
      score = filled answer columns (Name, Email, Pincode, City, State, Shortlist, Skipped, Budget,
              Daily km, Riders, Charging, Priority) + answers stored in "Other answers";
      a tie goes to the row with more text in total, then to the newest row.
    Nothing is lost: every deleted row is first copied to the "Removed duplicates" tab, with the
    lead id of the row that was kept and the time it was removed. Only after that copy succeeds
    are rows deleted, and only if they are still at the same place in the sheet.
-   Test leads in "Leads" are taken out too (GK, Dec 2026: a test sent through a real form should be gone
+   Test leads in "Main Leads" are taken out too (GK, Dec 2026: a test sent through a real form should be gone
    after the next clean up): a row whose name starts with the word "test", or whose mobile number is one
    digit ten times (9999999999). Each is copied to the "Removed tests" tab first, then deleted from
-   "Leads" and from its form tab (for example "EMI page form"), so the form tabs stay in step.
+   "Main Leads" and from its form tab (for example "EMI page form"), so the form tabs stay in step.
    Safety rules:
      - a number with a lead from the last 2 hours is left until the next run, so a quiz still
        being filled in (its second save looks the row up by lead id) is never touched;
-     - only "Leads" is changed for duplicates; for test leads also the form tabs; "Tests" is left as it is;
+     - only "Main Leads" is changed for duplicates; for test leads also the form tabs; "Tests" is left as it is;
      - every run is written to the "Cleanup log" tab (counts only).
    Env: GOOGLE_SA_KEY and LEADS_SHEET_ID (same as api/lead.js). CRON_SECRET is optional: when set in
    Vercel (and as a GitHub secret for the workflow), every other caller is refused. Without it, a real
@@ -24,8 +24,9 @@
    The reply never contains names, numbers or any other personal detail. */
 const crypto = require('crypto');
 
-const TAB = 'Leads', ARCHIVE = 'Removed duplicates', TESTS_ARCHIVE = 'Removed tests', LOG = 'Cleanup log';
-// the per-form copies of "Leads" (api/lead.js FORM_TABS)
+// the master tab (renamed from "Leads" to "Main Leads", 22 Dec 2026)
+const TAB = 'Main Leads', ARCHIVE = 'Removed duplicates', TESTS_ARCHIVE = 'Removed tests', LOG = 'Cleanup log';
+// the per-form copies of "Main Leads" (api/lead.js FORM_TABS)
 const FORM_TABS = ['Match quiz', 'Homepage form', 'City page form', 'Scooter page form', 'Guide page form', 'Best page form', 'On-road price button',
   'Brand page form', 'All scooters page form', 'EMI page form', 'Article page form', 'Launches page form', 'Compare page form', 'Price list page form',
   'Trending page form', 'Demand page form'];
@@ -121,7 +122,7 @@ function plan(rows, now = Date.now()) {
 async function run({ dry, sheets, now = Date.now() }) {
   const meta = await sheets('?fields=sheets.properties');
   const tabs = Object.fromEntries((meta.sheets || []).map(s => [s.properties.title, s.properties.sheetId]));
-  if (tabs[TAB] == null) return { ok: true, rows: 0, duplicateNumbers: 0, removed: 0, note: 'no Leads tab yet', tabs: Object.keys(tabs) };
+  if (tabs[TAB] == null) return { ok: true, rows: 0, duplicateNumbers: 0, removed: 0, note: 'no Main Leads tab yet', tabs: Object.keys(tabs) };
   const rows = ((await sheets(range(TAB, 'A2:W'))).values || []).map(r => { const x = r.slice(0, COLS); while (x.length < COLS) x.push(''); return x; });
   const p = plan(rows, now);
   const summary = { ok: true, dry: !!dry, rows: rows.length, duplicateNumbers: p.dupGroups, leftForNextRun: p.deferred + p.testsDeferred,

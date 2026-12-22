@@ -5,7 +5,7 @@
    Env (set in Vercel, never in the repo):
      GOOGLE_SA_KEY   the service account JSON key (the Sheet is shared with its client_email as Editor)
      LEADS_SHEET_ID  the spreadsheet id
-   Every lead goes to the "Leads" tab (the master list) and a copy goes to its form's own tab:
+   Every lead goes to the "Main Leads" tab (the master list) and a copy goes to its form's own tab:
    "Match quiz", "Homepage form", "City page form", "Scooter page form", "Guide page form", "Best page form"
    or "On-road price button" (the button beside links to brand sites). The quiz's second call
    updates the row in both. Each save also copies any of that form's leads missing from its tab
@@ -15,8 +15,9 @@
    Nothing personal is ever sent to Google Analytics; the page only fires a "lead_submitted" event. */
 const crypto = require('crypto');
 
-const TAB = 'Leads', TEST_TAB = 'Tests';
-// one tab per form, next to the master "Leads" tab
+// the master tab every real lead goes to (GK renamed it from "Leads" to "Main Leads", 22 Dec 2026)
+const TAB = 'Main Leads', TEST_TAB = 'Tests';
+// one tab per form, next to the master "Main Leads" tab
 const FORM_TABS = { quiz: 'Match quiz', home: 'Homepage form', city: 'City page form', scooter: 'Scooter page form',
   guide: 'Guide page form', best: 'Best page form', onroad: 'On-road price button',
   brand: 'Brand page form', listings: 'All scooters page form',
