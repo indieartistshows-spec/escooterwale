@@ -6,6 +6,11 @@ name: Lead form test
 
 on:
   workflow_dispatch:
+    inputs:
+      base:
+        description: 'Site to test, e.g. a preview URL (empty: the live site). A preview run only prints the result, it commits nothing.'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths: ['.github/workflows/lead-test.yml', 'api/lead.js', 'automation/lead-test.js']
@@ -26,11 +31,14 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
       - name: Wait for the new deployment, then send a test lead from a real browser
+        env:
+          LEAD_TEST_BASE: ${{ github.event.inputs.base }}
         run: |
-          sleep 100   # let Vercel finish deploying this commit first
+          if [ -z "$LEAD_TEST_BASE" ]; then sleep 100; fi   # let Vercel finish deploying this commit first
           node automation/lead-test.js
           echo "{\"ranAt\":\"$(date -u +%FT%TZ)\"}" > reports/lead-test-ran.json
       - name: Commit the reply
+        if: ${{ github.event.inputs.base == '' || github.event.inputs.base == null }}
         run: |
           git config user.name "escooterwale-bot"
           git config user.email "bot@escooterwale.in"

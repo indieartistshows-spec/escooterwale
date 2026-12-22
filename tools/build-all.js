@@ -31,6 +31,7 @@ function serve(port) {
   run('node tools/build-brand-vs.js'); // ola-vs-ather and the other brand pairs
   run('node tools/build-launches.js');
   run('node tools/build-upcoming.js'); // one page per upcoming model (data/upcoming-pages.json)
+  run('node tools/build-demand.js'); // /demand-mein-hai, the brand sales ranking (data/ev-sales*.json)
   run('node build-schema.js');
   run('node build-llms.js');
   const srv = serve(8877);

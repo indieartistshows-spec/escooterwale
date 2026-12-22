@@ -19,78 +19,16 @@
 
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>Real Range Test: 8 EV Scooters, Same Route, Honest Results</title>
+<title>Electric Scooter Real Range: Claimed vs Real, Every Model</title>
 <meta property="og:image" content="https://www.escooterwale.in/images/og/guide-real-range.jpg?v=f13f0316"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Real Range Test: 8 EV Scooters, Same Route, Honest Results"/>
+<meta property="og:image:alt" content="Electric Scooter Real Range: Claimed vs Real, Every Model | EScooterwale"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://www.escooterwale.in/images/og/guide-real-range.jpg?v=f13f0316"/>
-<meta name="description" content="We rode 8 popular EV scooters on the same Mumbai route until they stopped. Claimed range against what we actually got, and the brands that came closest."/>
+<meta name="description" content="Claimed range and real range for all 78 electric scooters in India. On average the real range is about 79% of the claimed (IDC) range."/>
 <link rel="canonical" href="https://www.escooterwale.in/guide-real-range"/>
-<link rel="stylesheet" href="/min/styles.css?v=a9c596ae"/>
-<style>
-.guide-hero{background:linear-gradient(135deg,#0d1117 0%,#0a0a2a 100%);padding:56px 0 48px;border-bottom:1px solid rgba(139,92,246,.2)}
-.guide-hero-inner{max-width:760px}
-.guide-eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-bottom:16px;display:flex;align-items:center;gap:8px}
-.guide-eyebrow::before{content:'';width:20px;height:2px;background:#a78bfa;border-radius:2px}
-.guide-hero h1{color:#fff;font-size:clamp(26px,4vw,42px);line-height:1.15;margin-bottom:16px;font-family:var(--f-head)}
-.guide-hero p{color:rgba(255,255,255,.6);font-size:16px;line-height:1.75;max-width:620px}
-.guide-meta{display:flex;gap:16px;margin-top:24px;flex-wrap:wrap}
-.guide-meta-item{font-size:13px;color:rgba(255,255,255,.45)}
-.guide-layout{display:grid;grid-template-columns:1fr 300px;gap:32px;padding:48px 0 80px;align-items:start}
-.guide-content h2{font-size:24px;font-weight:800;margin:36px 0 14px;color:var(--ink);font-family:var(--f-head);padding-bottom:10px;border-bottom:2px solid #f5f3ff}
-.guide-content h3{font-size:18px;font-weight:700;margin:24px 0 10px;color:var(--ink)}
-.guide-content p{font-size:16px;line-height:1.85;color:var(--ink-2);margin-bottom:18px}
-.guide-content ul{margin:0 0 18px 20px}
-.guide-content li{font-size:15px;line-height:1.7;color:var(--ink-2);margin-bottom:6px}
-.guide-content strong{color:var(--ink);font-weight:700}
-.guide-content blockquote{background:#f5f3ff;border-left:4px solid #8b5cf6;border-radius:0 var(--r-sm) var(--r-sm) 0;padding:16px 20px;margin:24px 0;color:var(--ink-2)}
-.callout-box{background:var(--surf-2);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:24px;margin:28px 0}
-.callout-box.purple{background:#f5f3ff;border-color:#c4b5fd}
-.callout-box.green{background:rgba(22,166,99,.06);border-color:rgba(22,166,99,.25)}
-.callout-box h4{font-size:15px;font-weight:700;margin-bottom:10px;font-family:var(--f-head)}
-.range-results{display:flex;flex-direction:column;gap:12px;margin:24px 0}
-.rr-item{background:var(--surf);border:1.5px solid var(--border);border-radius:var(--r-lg);overflow:hidden;transition:all .15s}
-.rr-item:hover{border-color:var(--g);box-shadow:var(--sh)}
-.rr-header{display:flex;align-items:center;gap:12px;padding:14px 18px;background:var(--surf-2);border-bottom:1px solid var(--border)}
-.rr-rank{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;font-family:var(--f-head)}
-.rr-rank-1{background:var(--g)}
-.rr-rank-2{background:#3b82f6}
-.rr-rank-3{background:#7c3aed}
-.rr-name{font-size:15px;font-weight:800;font-family:var(--f-head);flex:1}
-.rr-body{padding:14px 18px}
-.rr-bars-wrap{margin-bottom:8px}
-.rr-bar-row{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.rr-bar-lbl{font-size:11px;font-weight:600;color:var(--ink-3);width:72px;flex-shrink:0;text-transform:uppercase;letter-spacing:.05em}
-.rr-bar-track{flex:1;background:var(--surf-3);border-radius:99px;height:8px;overflow:hidden}
-.rr-bar-claimed{background:rgba(139,92,246,.35);border-radius:99px;height:8px}
-.rr-bar-real{background:var(--g);border-radius:99px;height:8px}
-.rr-bar-track.real-track{background:var(--surf-3)}
-.rr-num{font-size:13px;font-weight:800;width:56px;flex-shrink:0;text-align:right}
-.rr-num.claimed{color:rgba(139,92,246,.7)}
-.rr-num.real{color:var(--g)}
-.rr-verdict{font-size:13px;color:var(--ink-3);line-height:1.5}
-.test-conditions{background:var(--ink);border-radius:var(--r-lg);padding:24px;margin:28px 0;color:#fff}
-.tc-title{font-size:16px;font-weight:800;margin-bottom:14px;font-family:var(--f-head)}
-.tc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.tc-item{background:rgba(255,255,255,.05);border-radius:var(--r-sm);padding:10px 12px}
-.tc-label{font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:rgba(255,255,255,.4);font-weight:600;margin-bottom:4px}
-.tc-val{font-size:14px;font-weight:700;color:#fff}
-.guide-sidebar{position:sticky;top:80px;display:flex;flex-direction:column;gap:14px}
-.sidebar-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r-lg);padding:18px}
-.sidebar-card h4{font-size:14px;font-weight:700;margin-bottom:12px;font-family:var(--f-head)}
-.toc-link{display:block;font-size:13px;color:var(--ink-3);padding:5px 0;border-bottom:1px solid var(--border);text-decoration:none;transition:color .15s}
-.toc-link:last-child{border-bottom:none}
-.toc-link:hover{color:var(--g)}
-.guide-nav{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:32px;border-top:1px solid var(--border)}
-.guide-nav-card{flex:1;background:var(--surf);border:1px solid var(--border);border-radius:var(--r-lg);padding:16px;text-decoration:none;color:inherit;transition:all .15s}
-.guide-nav-card:hover{border-color:var(--g)}
-.gnc-label{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-4);font-weight:700;margin-bottom:5px}
-.gnc-title{font-size:14px;font-weight:700;color:var(--ink);font-family:var(--f-head)}
-@media(max-width:900px){.guide-layout{grid-template-columns:1fr}.guide-sidebar{position:static}.tc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.tc-grid{grid-template-columns:1fr 1fr}}
-</style>
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6"/>
 <!-- schema:start (generated by build-schema.js — do not edit by hand) -->
 <script type="application/ld+json">
 {
@@ -107,7 +45,7 @@
         "url": "https://www.escooterwale.in/images/escooterwale_logo.png"
       },
       "image": "https://www.escooterwale.in/og-image.jpg",
-      "description": "Independent electric scooter comparison and review platform for India. Real-world range testing, ScootScore ratings and buyer guides across 78 models from 17 brands.",
+      "description": "Electric scooter comparison and review platform for India. Real-world range, ScootScore ratings and buyer guides across 78 models from 17 brands.",
       "areaServed": {
         "@type": "Country",
         "name": "India"
@@ -115,7 +53,7 @@
       "knowsAbout": [
         "Electric scooters",
         "Electric two-wheelers",
-        "EV range testing",
+        "Electric scooter real range",
         "PM e-Drive subsidy",
         "Indian EV market"
       ]
@@ -151,12 +89,12 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Guides",
-          "item": "https://www.escooterwale.in/listings"
+          "item": "https://www.escooterwale.in/trending"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Real range test results"
+          "name": "Real range"
         }
       ]
     },
@@ -166,14 +104,14 @@
         "TechArticle"
       ],
       "@id": "https://www.escooterwale.in/guide-real-range#article",
-      "headline": "Real range test: 8 scooters, same Mumbai route, honest results",
-      "description": "Eight popular Indian electric scooters ridden to zero on the same 10 km Mumbai loop. IDC claimed range versus measured real-world range, with full test conditions.",
+      "headline": "Real range of electric scooters: claimed range vs what you get",
+      "description": "Claimed (IDC) range and real range, worked out from the claimed range, for all 78 electric scooters on sale in India.",
       "url": "https://www.escooterwale.in/guide-real-range",
       "datePublished": "2026-03-01",
-      "dateModified": "2026-03-01",
+      "dateModified": "2026-12-22",
       "author": {
         "@type": "Organization",
-        "name": "EScooterwale Test Team",
+        "name": "EScooterwale Editorial",
         "url": "https://www.escooterwale.in/"
       },
       "publisher": {
@@ -183,128 +121,10 @@
         "@id": "https://www.escooterwale.in/#website"
       },
       "inLanguage": "en-IN",
-      "articleSection": "EV range testing",
       "about": {
         "@type": "Thing",
-        "name": "Electric scooter real-world range in India"
+        "name": "Electric scooter real range in India"
       }
-    },
-    {
-      "@type": "Dataset",
-      "@id": "https://www.escooterwale.in/guide-real-range#dataset",
-      "name": "EScooterwale Real Range Test 2026 — 8 Indian electric scooters",
-      "description": "Measured real-world range for eight electric scooters sold in India, tested on an identical 10 km Mumbai urban loop from 100% to 0% state of charge. Single 72 kg rider, Normal/City mode, mixed morning traffic, 28-32°C. Average IDC-to-real efficiency across the set was 77.4%.",
-      "url": "https://www.escooterwale.in/guide-real-range",
-      "license": "https://www.escooterwale.in/guide-real-range",
-      "creator": {
-        "@type": "Organization",
-        "name": "EScooterwale Test Team",
-        "@id": "https://www.escooterwale.in/#organization"
-      },
-      "publisher": {
-        "@id": "https://www.escooterwale.in/#organization"
-      },
-      "datePublished": "2026-03-01",
-      "temporalCoverage": "2026-03",
-      "spatialCoverage": {
-        "@type": "Place",
-        "name": "Mumbai, Maharashtra, India"
-      },
-      "measurementTechnique": "Full-discharge road test on a fixed 10 km urban loop, single 72 kg rider, Normal/City riding mode, mixed morning traffic, ambient 28-32°C, 100% to 0% state of charge",
-      "keywords": [
-        "electric scooter range",
-        "real world range",
-        "IDC range",
-        "India EV",
-        "range test"
-      ],
-      "variableMeasured": [
-        {
-          "@type": "PropertyValue",
-          "name": "IDC claimed range",
-          "unitCode": "KMT",
-          "description": "Manufacturer claimed range under the Indian Driving Cycle"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Real-world range",
-          "unitCode": "KMT",
-          "description": "Measured range to zero state of charge on the test loop"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "IDC-to-real efficiency",
-          "unitText": "percent",
-          "value": 77.4,
-          "description": "Measured range as a percentage of the IDC claim, averaged across all 8 scooters"
-        }
-      ],
-      "hasPart": [
-        {
-          "@type": "Observation",
-          "name": "TVS iQube ST 5.3 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 165,
-          "unitCode": "KMT",
-          "description": "TVS iQube ST 5.3 kWh: 212 km IDC claimed, 165 km measured real-world range (77.8% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Ola Electric S1 Pro+ 5.2 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 155,
-          "unitCode": "KMT",
-          "description": "Ola Electric S1 Pro+ 5.2 kWh: 320 km IDC claimed, 155 km measured real-world range (48.4% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Pure EV ETrance+ 4.5 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 148,
-          "unitCode": "KMT",
-          "description": "Pure EV ETrance+ 4.5 kWh: 171 km IDC claimed, 148 km measured real-world range (86.5% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Ola Electric S1 Pro 4 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 140,
-          "unitCode": "KMT",
-          "description": "Ola Electric S1 Pro 4 kWh: 176 km IDC claimed, 140 km measured real-world range (79.5% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Ather Energy 450X 3.7 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 125,
-          "unitCode": "KMT",
-          "description": "Ather Energy 450X 3.7 kWh: 161 km IDC claimed, 125 km measured real-world range (77.6% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Hero Vida V2 Pro 3.94 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 118,
-          "unitCode": "KMT",
-          "description": "Hero Vida V2 Pro 3.94 kWh: 143 km IDC claimed, 118 km measured real-world range (82.5% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Bajaj Chetak 3503 3.5 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 116,
-          "unitCode": "KMT",
-          "description": "Bajaj Chetak 3503 3.5 kWh: 153 km IDC claimed, 116 km measured real-world range (75.8% of claim)."
-        },
-        {
-          "@type": "Observation",
-          "name": "Ampere Nexus ST 3 kWh range test result",
-          "measuredProperty": "Real-world range",
-          "measuredValue": 112,
-          "unitCode": "KMT",
-          "description": "Ampere Nexus ST 3 kWh: 136 km IDC claimed, 112 km measured real-world range (82.4% of claim)."
-        }
-      ]
     }
   ]
 }
@@ -323,248 +143,245 @@
 <link rel="alternate" hreflang="x-default" href="https://www.escooterwale.in/guide-real-range"/>
 <!--/hreflang-->
 </head>
-<body>
+<body class="rd-guide">
 <div id="navMount"></div>
 <div class="page-wrap">
-
-<div class="breadcrumb"><div class="container"><div class="breadcrumb-inner">
-  <a href="/">Home</a><span class="bc-sep">›</span>
-  <a href="/trending">Guides</a><span class="bc-sep">›</span>
-  <span>Real Range Test Results</span>
-</div></div></div>
-
-<section class="guide-hero">
-  <div class="container">
-    <div class="guide-hero-inner">
-      <div class="guide-eyebrow">Range Test</div>
-      <h1>Real range test: 8 scooters, same Mumbai route, honest results</h1>
-      <p>We rode every popular EV scooter until the battery hit zero on the same 10 km test loop in Mumbai. Multiple riders, consistent conditions, and no editorial relationships with any brand. Here's what actually happened.</p>
-      <div class="guide-meta">
-        <div class="guide-meta-item">EScooterwale Test Team</div>
-        <div class="guide-meta-item">March 2026</div>
-        <div class="guide-meta-item">9 min read</div>
-        <div class="guide-meta-item">Independent test — zero brand involvement</div>
-      </div>
-    </div>
+<div class="container rd-g">
+  <nav class="rd-g-crumb" aria-label="Breadcrumb"><a href="/">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><a href="/trending">Guides</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span>Real range</span></nav>
+  <div class="rd-g-grid">
+  <header class="rd-g-head">
+    <div class="rd-g-eye">Guides · Range</div>
+    <h1>Real range of electric scooters: claimed range vs what you get</h1>
+    <div class="rd-g-meta"><span class="rd-g-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>EScooterwale Editorial · Updated 21 December 2026 · 6 min read</span></div>
+    <p class="rd-g-stand">Brands quote the IDC range, a test cycle at low speed with one light rider. The real range on this site is worked out from that claimed range for everyday riding, so you can plan a daily ride with room to spare.</p>
+    
+  </header>
+  <aside class="rd-g-side">
+  <div class="rd-g-ans">
+    <span class="rd-g-kick">The short answer</span>
+    <div class="rd-g-big"><b>79%</b><span>of the claimed range,<br>on average</span></div>
+    <div class="rd-g-ans-t"><p>Take the claimed range and plan on about 79% of it in daily riding. Riding mode, a pillion, speed and heat move it up or down.</p></div>
+    <a class="rd-g-ans-btn" href="/compare">Compare two scooters<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
-</section>
+  <div class="rd-g-factsl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Key facts</div><div class="rd-g-facts"><div class="rd-g-facts-t">Key facts</div><div class="rd-g-fact"><span>Models</span><b>78</b></div><div class="rd-g-fact"><span>Average real range<small>share of the claimed range</small></span><b>79%</b></div><div class="rd-g-fact"><span>Closest to its claim<small>Okinawa Lite 1.25 kWh</small></span><b>90%</b></div><div class="rd-g-fact"><span>Furthest from its claim<small>Ampere Nexus EX+ 3 kWh</small></span><b>62%</b></div><div class="rd-g-fact"><span>Longest real range<small>Simple Ultra 6.5 kWh</small></span><b>296 to 336 km</b></div></div>
+  </aside>
+  <nav class="rd-g-toc" id="rdToc" aria-label="On this page">
+    <span class="rd-g-toc-t">On this page</span>
+    <a href="#s1" data-toc="s1"><span>01</span><em>How the real range is worked out</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="#s2" data-toc="s2"><span>02</span><em>Popular scooters: claimed range vs real range</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="#s3" data-toc="s3"><span>03</span><em>What the gap between claimed and real range tells you</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="#s4" data-toc="s4"><span>04</span><em>How much real range you need</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="#s5" data-toc="s5"><span>05</span><em>Every model: claimed range and real range</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="#s6" data-toc="s6"><span>06</span><em>Common questions</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <span class="rd-g-prog" aria-hidden="true"><i></i></span>
+  </nav>
+  <article class="rd-g-body guide-content">
 
-<div class="container">
-<div class="guide-layout">
-
-<article class="guide-content">
-
-  <h2>Test methodology</h2>
-  <p>We chose a standardised approach after watching too many YouTube "range tests" that involved a single rider, perfect road conditions, and Eco mode only. Our test is designed to reflect what actual daily commuters in Indian cities experience.</p>
-
-  <div class="test-conditions">
-    <div class="tc-title">Test conditions</div>
-    <div class="tc-grid">
-      <div class="tc-item"><div class="tc-label">Route</div><div class="tc-val">Mumbai urban loop</div></div>
-      <div class="tc-item"><div class="tc-label">Traffic</div><div class="tc-val">Mixed — morning rush</div></div>
-      <div class="tc-item"><div class="tc-label">Rider weight</div><div class="tc-val">72 kg (single rider)</div></div>
-      <div class="tc-item"><div class="tc-label">Mode</div><div class="tc-val">Normal / City mode</div></div>
-      <div class="tc-item"><div class="tc-label">Temperature</div><div class="tc-val">28–32°C</div></div>
-      <div class="tc-item"><div class="tc-label">Charge</div><div class="tc-val">100% to 0%</div></div>
-    </div>
+  <div class="rd-g-h" id="s1"><span class="rd-g-n">01</span><h2>How the real range is worked out</h2></div>
+  <p>Every brand quotes an IDC range. The Indian Driving Cycle is a lab test at low speed with one light rider, so it reads high. The real range shown on every model page here starts from that claimed figure and is worked out for everyday riding: normal mode, city traffic, one rider.</p>
+  <div class="callout-box">
+    <h4>What these numbers mean</h4>
+    <p>The real range is a starting point for a normal mode ride with one rider in city traffic. Eco mode adds range. A pillion, sport mode, sustained high speed and very hot days take range away. Your own number will vary; use these figures to compare models on the same basis.</p>
   </div>
 
-  <div class="callout-box purple">
-    <h4>Important: What these numbers mean</h4>
-    <p style="margin:0;font-size:15px">These are <strong>Normal mode results with a single 72 kg rider in mixed Mumbai traffic</strong>. Eco mode adds 15–25% more range. Two riders subtract 10–20%. Highway riding at sustained speed reduces range. Your real-world number will vary — these give you a calibrated baseline to compare against IDC claims.</p>
+  <div id="swLeadMount" data-lead-kind="guide"></div>
+<div class="rd-g-h" id="s2"><span class="rd-g-n">02</span><h2>Popular scooters: claimed range vs real range</h2></div>
+  <p>The 8 most viewed models on the site, ranked by real range. Figures from each model page, updated December 2026.</p>
+  <div class="rr-cards">
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">1</span><a href="/scooters/ola-electric-s1-proplus-5point2-kwh" translate="no">Ola S1 Pro+ 5.2 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:100%"></b></i><em>320 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:84%"></b></i><em>240 to 270 km</em></div>
+    <p>The Ola S1 Pro+ (5.2 kWh) delivers 320 km claimed range at ₹174,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">2</span><a href="/scooters/ola-electric-s1-xplus-4-kwh" translate="no">Ola S1 X+ 4 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:76%"></b></i><em>242 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:63%"></b></i><em>180 to 200 km</em></div>
+    <p>The Ola S1 X+ (4 kWh) delivers 242 km claimed range at ₹124,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">3</span><a href="/scooters/ola-electric-s1-pro-4-kwh" translate="no">Ola S1 Pro 4 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:76%"></b></i><em>242 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:52%"></b></i><em>155 to 165 km</em></div>
+    <p>The Ola S1 Pro (4 kWh) delivers 242 km claimed range at ₹149,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">4</span><a href="/scooters/ola-electric-s1-pro-3-kwh" translate="no">Ola S1 Pro 3 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:55%"></b></i><em>176 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:47%"></b></i><em>140 to 150 km</em></div>
+    <p>The Ola S1 Pro (3 kWh) delivers 176 km claimed range at ₹129,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">5</span><a href="/scooters/ola-electric-s1-x-3-kwh" translate="no">Ola S1 X 3 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:55%"></b></i><em>176 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:45%"></b></i><em>130 to 145 km</em></div>
+    <p>The Ola S1 X (3 kWh) delivers 176 km claimed range at ₹103,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">6</span><a href="/scooters/ather-energy-rizta-z-3point7-kwh" translate="no">Ather Rizta Z 3.5 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:50%"></b></i><em>161 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:42%"></b></i><em>120 to 135 km</em></div>
+    <p>The Ather Rizta Z (3.5 kWh) is the most refined EV scooter at this price. Exceptional build quality, Ather Grid charging, and the best ride quality in India.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">7</span><a href="/scooters/ather-energy-rizta-s-2point9-kwh" translate="no">Ather Rizta S 2.9 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:38%"></b></i><em>123 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:33%"></b></i><em>90 to 105 km</em></div>
+    <p>The Ather Rizta S (2.9 kWh) is the most refined EV scooter at this price. Exceptional build quality, Ather Grid charging, and the best ride quality in India.</p>
+  </div>
+  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">8</span><a href="/scooters/ola-electric-s1-x-2-kwh" translate="no">Ola S1 X 2 kWh</a></div>
+    <div class="rr-row"><span>Claimed</span><i><b class="rr-c" style="width:34%"></b></i><em>108 km</em></div>
+    <div class="rr-row"><span>Real range</span><i><b class="rr-r" style="width:28%"></b></i><em>80 to 90 km</em></div>
+    <p>The Ola S1 X (2 kWh) delivers 108 km claimed range at ₹89,999. MoveOS 5 software, 7-inch touchscreen, and Ola's performance heritage. Service in metros is solid; Tier-2 still improving.</p>
+  </div>
   </div>
 
-<div id="swLeadMount" data-lead-kind="guide"></div>
-  <h2>The results: ranked by real-world range</h2>
+  <div class="rd-g-h" id="s3"><span class="rd-g-n">03</span><h2>What the gap between claimed and real range tells you</h2></div>
+  <p>Across all 78 models, the real range is on average <strong>79% of the claimed range</strong>. So a scooter claiming 150 km is worth about 119 km in daily riding.</p>
+  <p>The gap is not the same for every brand. Closest to its claim: <a href="/scooters/okinawa-lite-1point2-kwh">Okinawa Lite 1.25 kWh</a> (90%), <a href="/scooters/ola-electric-s1-pro-3-kwh">Ola S1 Pro 3 kWh</a> (82%), <a href="/scooters/tvs-motor-iqube-2point2-kwh">TVS iQube 2.3 kWh</a> (81%). Furthest from its claim: <a href="/scooters/ampere-nexus-ex-3-kwh">Ampere Nexus EX+ 3 kWh</a> (62%), <a href="/scooters/bounce-infinity-infinity-e1-2point0-kwh">Bounce Infinity E1 2.5 kWh</a> (66%), <a href="/scooters/ola-electric-s1-pro-4-kwh">Ola S1 Pro 4 kWh</a> (66%).</p>
 
-  <div class="range-results" id="rangeResults">
+  <div class="rd-g-h" id="s4"><span class="rd-g-n">04</span><h2>How much real range you need</h2></div>
+  <ul>
+      <li><strong>Daily ride under 40 km:</strong> look for a real range of 56 km or more, which keeps a 40% buffer. 75 of the 78 models do that; the cheapest are <a href="/scooters/okaya-ev-freedum-li-1point44-kwh">Okaya Freedum LI 1.44 kWh</a> (56 to 63 km, ₹61,999), <a href="/scooters/ampere-reo-vyb-1point44-kwh">Ampere Reo Vyb 1.44 kWh</a> (59 to 67 km, ₹71,999), <a href="/scooters/okaya-ev-faast-f2f-2point19-kwh">Okaya Faast F2F 2.19 kWh</a> (67 to 76 km, ₹81,999).</li>
+      <li><strong>Daily ride 40 to 70 km:</strong> look for a real range of 98 km or more, which keeps a 40% buffer. 41 of the 78 models do that; the cheapest are <a href="/scooters/ampere-magnus-g-max-3point0-kwh">Ampere Magnus G Max 3 kWh</a> (105 to 120 km, ₹1,02,999), <a href="/scooters/pure-ev-epluto-7g-2point0-kwh">Pure EV ePluto 7G 2.4 kWh</a> (112 to 127 km, ₹1,03,865), <a href="/scooters/ola-electric-s1-x-3-kwh">Ola S1 X 3 kWh</a> (130 to 145 km, ₹1,03,999).</li>
+      <li><strong>Daily ride 70 to 100 km:</strong> look for a real range of 140 km or more, which keeps a 40% buffer. 11 of the 78 models do that; the cheapest are <a href="/scooters/ola-electric-s1-x-4-kwh">Ola S1 X 4 kWh</a> (179 to 203 km, ₹1,19,999), <a href="/scooters/pure-ev-epluto-7g-max-3point5-kwh">Pure EV ePluto 7G MAX 3.5 kWh</a> (156 to 177 km, ₹1,23,948), <a href="/scooters/ola-electric-s1-xplus-4-kwh">Ola S1 X+ 4 kWh</a> (180 to 200 km, ₹1,24,999).</li>
+  </ul>
+  <p>Riding 100 km or more a day? See the <a href="/guide-100-km-daily">100 km a day guide</a>.</p>
 
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank rr-rank-1">#1</div>
-        <div class="rr-name">TVS iQube ST 5.3 kWh</div>
-        <div style="font-size:13px;color:var(--g);font-weight:700">Best in test</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:100%"></div></div><span class="rr-num claimed">212 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:78%"></div></div><span class="rr-num real">165 km</span></div>
-        </div>
-        <div class="rr-verdict">Delivered 165 km — our highest real-world result. The 5.3 kWh battery is genuinely large. Closing the gap to IDC requires Eco mode; we tested Normal. Even so, 165 km is a number that eliminates range anxiety for most riders.</div>
-      </div>
-    </div>
+  <div class="rd-g-h" id="s5"><span class="rd-g-n">05</span><h2>Every model: claimed range and real range</h2></div>
+  <div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Claimed range</th><th>Real range</th><th>Real vs claimed</th><th>Ex-showroom</th></tr></thead><tbody>
+<tr><td><a href="/scooters/simple-energy-ultra-6point5-kwh" translate="no">Simple Ultra 6.5 kWh</a></td><td>400 km</td><td class="amt">296 to 336 km</td><td>79%</td><td>₹2,44,999</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-proplus-5point2-kwh" translate="no">Ola S1 Pro+ 5.2 kWh</a></td><td>320 km</td><td class="amt">240 to 270 km</td><td>80%</td><td>₹1,74,999</td></tr>
+<tr><td><a href="/scooters/simple-energy-one-5-kwh" translate="no">Simple One 5 kWh</a></td><td>265 km</td><td class="amt">196 to 223 km</td><td>79%</td><td>₹2,04,999</td></tr>
+<tr><td><a href="/scooters/vlf-strada-max-4point32-kwh" translate="no">VLF Strada Max 4.32 kWh</a></td><td>250 km</td><td class="amt">185 to 210 km</td><td>79%</td><td>₹1,55,500</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-x-4-kwh" translate="no">Ola S1 X 4 kWh</a></td><td>242 km</td><td class="amt">179 to 203 km</td><td>79%</td><td>₹1,19,999</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-proplus-4-kwh" translate="no">Ola S1 Pro+ 4 kWh</a></td><td>242 km</td><td class="amt">179 to 203 km</td><td>79%</td><td>₹1,59,999</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-xplus-4-kwh" translate="no">Ola S1 X+ 4 kWh</a></td><td>242 km</td><td class="amt">180 to 200 km</td><td>79%</td><td>₹1,24,999</td></tr>
+<tr><td><a href="/scooters/pure-ev-epluto-7g-max-3point5-kwh" translate="no">Pure EV ePluto 7G MAX 3.5 kWh</a></td><td>211 km</td><td class="amt">156 to 177 km</td><td>79%</td><td>₹1,23,948</td></tr>
+<tr><td><a href="/scooters/tvs-motor-iqube-st-5point3-kwh" translate="no">TVS iQube ST 5.3 kWh</a></td><td>212 km</td><td class="amt">155 to 175 km</td><td>78%</td><td>₹1,78,877</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-pro-4-kwh" translate="no">Ola S1 Pro 4 kWh</a></td><td>242 km</td><td class="amt">155 to 165 km</td><td>66%</td><td>₹1,49,999</td></tr>
+<tr><td><a href="/scooters/hero-vida-vx2-plus-4point4-kwh" translate="no">Hero Vida VX2 Plus 4.4 kWh</a></td><td>187 km</td><td class="amt">138 to 157 km</td><td>79%</td><td>₹1,60,990</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-pro-3-kwh" translate="no">Ola S1 Pro 3 kWh</a></td><td>176 km</td><td class="amt">140 to 150 km</td><td>82%</td><td>₹1,29,999</td></tr>
+<tr><td><a href="/scooters/bgauss-c12-maxr-3point8-kwh" translate="no">BGauss C12 MaxR 3.8 kWh</a></td><td>178 km</td><td class="amt">132 to 150 km</td><td>79%</td><td>₹1,59,990</td></tr>
+<tr><td><a href="/scooters/tvs-motor-iqube-s-4point7-kwh" translate="no">TVS iQube S 4.7 kWh</a></td><td>175 km</td><td class="amt">130 to 147 km</td><td>79%</td><td>₹1,64,990</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-x-3-kwh" translate="no">Ola S1 X 3 kWh</a></td><td>176 km</td><td class="amt">130 to 145 km</td><td>78%</td><td>₹1,03,999</td></tr>
+<tr><td><a href="/scooters/pure-ev-epluto-7g-pro-3point0-kwh" translate="no">Pure EV ePluto 7G PRO 3.0 kWh</a></td><td>171 km</td><td class="amt">127 to 144 km</td><td>79%</td><td>₹1,12,279</td></tr>
+<tr><td><a href="/scooters/pure-ev-etrance-neoplus-3point0-kwh" translate="no">Pure EV eTrance Neo+ 3.0 kWh</a></td><td>171 km</td><td class="amt">127 to 144 km</td><td>79%</td><td>₹1,12,995</td></tr>
+<tr><td><a href="/scooters/okaya-ev-faast-f4-4point4-kwh" translate="no">Okaya Faast F4 4.4 kWh</a></td><td>162 km</td><td class="amt">120 to 136 km</td><td>79%</td><td>₹1,27,482</td></tr>
+<tr><td><a href="/scooters/ather-energy-rizta-z-3point7-kwh" translate="no">Ather Rizta Z 3.5 kWh</a></td><td>161 km</td><td class="amt">120 to 135 km</td><td>79%</td><td>₹1,56,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-450x-3point7-kwh" translate="no">Ather 450X 3.5 kWh</a></td><td>161 km</td><td class="amt">120 to 135 km</td><td>79%</td><td>₹1,62,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-450-apex-3point7-kwh" translate="no">Ather 450 Apex 3.5 kWh</a></td><td>165 km</td><td class="amt">120 to 135 km</td><td>77%</td><td>₹1,94,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-konarc-s-161-3point5-kwh" translate="no">Ather Konarc S 161 3.5 kWh</a></td><td>161 km</td><td class="amt">120 to 135 km</td><td>79%</td><td>₹1,44,999</td></tr>
+<tr><td><a href="/scooters/okinawa-okhi-90-2point8-kwh" translate="no">Okinawa OKHI-90 3.6 kWh</a></td><td>161 km</td><td class="amt">119 to 135 km</td><td>79%</td><td>₹1,49,991</td></tr>
+<tr><td><a href="/scooters/ather-energy-rizta-s-3point5-kwh" translate="no">Ather Rizta S 3.5 kWh</a></td><td>161 km</td><td class="amt">119 to 135 km</td><td>79%</td><td>₹1,44,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-450s-3point5-kwh" translate="no">Ather 450S 3.5 kWh</a></td><td>161 km</td><td class="amt">119 to 135 km</td><td>79%</td><td>₹1,49,999</td></tr>
+<tr><td><a href="/scooters/tvs-motor-x-4point44-kwh" translate="no">TVS X 4.44 kWh</a></td><td>159 km</td><td class="amt">118 to 134 km</td><td>79%</td><td>₹2,66,141</td></tr>
+<tr><td><a href="/scooters/tvs-motor-orbiter-v2-3point1-kwh" translate="no">TVS Orbiter V2 3.1 kWh</a></td><td>158 km</td><td class="amt">117 to 133 km</td><td>79%</td><td>₹1,14,830</td></tr>
+<tr><td><a href="/scooters/bajaj-chetak-chetak-3501-3point5-kwh" translate="no">Bajaj Chetak C3501 3.5 kWh</a></td><td>153 km</td><td class="amt">115 to 130 km</td><td>80%</td><td>₹1,52,140</td></tr>
+<tr><td><a href="/scooters/bajaj-chetak-chetak-3502-3point5-kwh" translate="no">Bajaj Chetak C3502 3.5 kWh</a></td><td>153 km</td><td class="amt">115 to 130 km</td><td>80%</td><td>₹1,39,588</td></tr>
+<tr><td><a href="/scooters/bajaj-chetak-chetak-3503-3point5-kwh" translate="no">Bajaj Chetak C3503 3.5 kWh</a></td><td>151 km</td><td class="amt">115 to 130 km</td><td>81%</td><td>₹1,26,697</td></tr>
+<tr><td><a href="/scooters/pure-ev-epluto-7g-2point0-kwh" translate="no">Pure EV ePluto 7G 2.4 kWh</a></td><td>151 km</td><td class="amt">112 to 127 km</td><td>79%</td><td>₹1,03,865</td></tr>
+<tr><td><a href="/scooters/pure-ev-etrance-neo-2point4-kwh" translate="no">Pure EV eTrance Neo 2.4 kWh</a></td><td>151 km</td><td class="amt">112 to 127 km</td><td>79%</td><td>₹1,06,105</td></tr>
+<tr><td><a href="/scooters/hero-vida-vx2-go-3point4-kwh" translate="no">Hero Vida VX2 Go 3.4 kWh</a></td><td>142 km</td><td class="amt">108 to 123 km</td><td>81%</td><td>₹1,30,990</td></tr>
+<tr><td><a href="/scooters/hero-vida-v2-pro-3point94-kwh" translate="no">Hero Vida V2 Pro 3.94 kWh</a></td><td>165 km</td><td class="amt">108 to 122 km</td><td>70%</td><td>₹1,15,300</td></tr>
+<tr><td><a href="/scooters/bgauss-ruv-350i-3point0-kwh" translate="no">BGauss RUV 350 MAX 3.0 kWh</a></td><td>145 km</td><td class="amt">107 to 122 km</td><td>79%</td><td>₹1,46,990</td></tr>
+<tr><td><a href="/scooters/bgauss-oowah-max-plus-3point0-kwh" translate="no">BGauss OoWah MAX Plus 3.0 kWh</a></td><td>145 km</td><td class="amt">107 to 122 km</td><td>79%</td><td>₹1,24,990</td></tr>
+<tr><td><a href="/scooters/hero-vida-vx2-plus-3point4-kwh" translate="no">Hero Vida VX2 Plus 3.4 kWh</a></td><td>142 km</td><td class="amt">105 to 120 km</td><td>79%</td><td>₹1,40,990</td></tr>
+<tr><td><a href="/scooters/ampere-magnus-g-max-3point0-kwh" translate="no">Ampere Magnus G Max 3 kWh</a></td><td>142 km</td><td class="amt">105 to 120 km</td><td>79%</td><td>₹1,02,999</td></tr>
+<tr><td><a href="/scooters/lectrix-nduro-3point0-3-kwh" translate="no">Lectrix NDuro 3.0 3 kWh</a></td><td>142 km</td><td class="amt">105 to 119 km</td><td>79%</td><td>₹1,04,990</td></tr>
+<tr><td><a href="/scooters/tvs-motor-iqube-s-3point5-kwh" translate="no">TVS iQube 3.5 kWh</a></td><td>145 km</td><td class="amt">100 to 118 km</td><td>75%</td><td>₹1,45,086</td></tr>
+<tr><td><a href="/scooters/okinawa-ipraiseplus-2point2-kwh" translate="no">Okinawa iPraise+ 3.6 kWh</a></td><td>139 km</td><td class="amt">103 to 117 km</td><td>79%</td><td>₹1,22,955</td></tr>
+<tr><td><a href="/scooters/vlf-strada-city-2point16-kwh" translate="no">VLF Strada City 2.16 kWh</a></td><td>130 km</td><td class="amt">96 to 109 km</td><td>79%</td><td>₹1,19,999</td></tr>
+<tr><td><a href="/scooters/bajaj-chetak-chetak-3001-3point0-kwh" translate="no">Bajaj Chetak C3001 3.0 kWh</a></td><td>127 km</td><td class="amt">95 to 108 km</td><td>80%</td><td>₹1,11,983</td></tr>
+<tr><td><a href="/scooters/hero-vida-vx2-go-fb-3point1-kwh" translate="no">Hero Vida VX2 Go FB 3.1 kWh</a></td><td>128 km</td><td class="amt">95 to 108 km</td><td>79%</td><td>₹1,20,990</td></tr>
+<tr><td><a href="/scooters/ather-energy-450x-2point9-kwh" translate="no">Ather 450X 2.9 kWh</a></td><td>126 km</td><td class="amt">93 to 106 km</td><td>79%</td><td>₹1,48,998</td></tr>
+<tr><td><a href="/scooters/ather-energy-rizta-s-2point9-kwh" translate="no">Ather Rizta S 2.9 kWh</a></td><td>123 km</td><td class="amt">90 to 105 km</td><td>79%</td><td>₹1,21,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-450s-2point9-kwh" translate="no">Ather 450S 2.9 kWh</a></td><td>122 km</td><td class="amt">90 to 105 km</td><td>80%</td><td>₹1,35,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-konarc-s-125-2point7-kwh" translate="no">Ather Konarc S 125 2.7 kWh</a></td><td>125 km</td><td class="amt">92 to 105 km</td><td>79%</td><td>₹1,21,999</td></tr>
+<tr><td><a href="/scooters/ampere-magnus-neo-2point3-kwh" translate="no">Ampere Magnus Neo 2.3 kWh</a></td><td>125 km</td><td class="amt">93 to 105 km</td><td>79%</td><td>₹90,999</td></tr>
+<tr><td><a href="/scooters/ather-energy-rizta-z-2point9-kwh" translate="no">Ather Rizta Z 2.9 kWh</a></td><td>123 km</td><td class="amt">91 to 103 km</td><td>79%</td><td>₹1,36,999</td></tr>
+<tr><td><a href="/scooters/tvs-motor-iqube-3point1-kwh" translate="no">TVS iQube 3.1 kWh</a></td><td>121 km</td><td class="amt">91 to 103 km</td><td>80%</td><td>₹1,35,756</td></tr>
+<tr><td><a href="/scooters/bgauss-max-c12-2point7-kwh" translate="no">BGauss MAX C12 2.7 kWh</a></td><td>123 km</td><td class="amt">91 to 103 km</td><td>79%</td><td>₹1,28,990</td></tr>
+<tr><td><a href="/scooters/bajaj-chetak-chetak-c2501-2point5-kwh" translate="no">Bajaj Chetak C2501 2.5 kWh</a></td><td>113 km</td><td class="amt">85 to 98 km</td><td>81%</td><td>₹99,802</td></tr>
+<tr><td><a href="/scooters/simple-energy-waves-2point2-kwh" translate="no">Simple WaveS 2.2 kWh</a></td><td>110 km</td><td class="amt">81 to 92 km</td><td>79%</td><td>₹1,09,999</td></tr>
+<tr><td><a href="/scooters/ola-electric-s1-x-2-kwh" translate="no">Ola S1 X 2 kWh</a></td><td>108 km</td><td class="amt">80 to 90 km</td><td>79%</td><td>₹89,999</td></tr>
+<tr><td><a href="/scooters/ampere-nexus-ex-3-kwh" translate="no">Ampere Nexus EX+ 3 kWh</a></td><td>136 km</td><td class="amt">78 to 90 km</td><td>62%</td><td>₹1,29,999</td></tr>
+<tr><td><a href="/scooters/bgauss-oowah-ex-2point3-kwh" translate="no">BGauss OoWah EX 2.3 kWh</a></td><td>105 km</td><td class="amt">78 to 88 km</td><td>79%</td><td>₹96,990</td></tr>
+<tr><td><a href="/scooters/kinetic-watts-volts-dxplus-2point6-kwh" translate="no">Kinetic DX+ 2.6 kWh</a></td><td>105 km</td><td class="amt">78 to 88 km</td><td>79%</td><td>₹1,21,174</td></tr>
+<tr><td><a href="/scooters/kinetic-watts-volts-dx-2point6-kwh" translate="no">Kinetic DX 2.6 kWh</a></td><td>102 km</td><td class="amt">75 to 86 km</td><td>79%</td><td>₹1,11,499</td></tr>
+<tr><td><a href="/scooters/pure-ev-epluto-7g-cx-1point8-kwh" translate="no">Pure EV ePluto 7G CX 1.8 kWh</a></td><td>101 km</td><td class="amt">75 to 85 km</td><td>79%</td><td>₹86,089</td></tr>
+<tr><td><a href="/scooters/pure-ev-etrance-neo-sx-1point8-kwh" translate="no">Pure EV eTrance Neo SX 1.8 kWh</a></td><td>101 km</td><td class="amt">75 to 85 km</td><td>79%</td><td>₹84,836</td></tr>
+<tr><td><a href="/scooters/ather-energy-konarc-s-100-2point1-kwh" translate="no">Ather Konarc S 100 2.1 kWh</a></td><td>100 km</td><td class="amt">72 to 82 km</td><td>77%</td><td>₹99,999</td></tr>
+<tr><td><a href="/scooters/tvs-motor-iqube-2point2-kwh" translate="no">TVS iQube 2.3 kWh</a></td><td>94 km</td><td class="amt">70 to 82 km</td><td>81%</td><td>₹1,18,060</td></tr>
+<tr><td><a href="/scooters/lectrix-lxs-2point0-2point3-kwh" translate="no">Lectrix LXS 2.0 2.3 kWh</a></td><td>98 km</td><td class="amt">73 to 82 km</td><td>79%</td><td>₹84,990</td></tr>
+<tr><td><a href="/scooters/suzuki-e-access-3point07-kwh" translate="no">Suzuki e-Access 3.07 kWh</a></td><td>95 km</td><td class="amt">70 to 80 km</td><td>79%</td><td>₹1,88,490</td></tr>
+<tr><td><a href="/scooters/hero-vida-vx2-go-2point2-kwh" translate="no">Hero Vida VX2 Go 2.2 kWh</a></td><td>93 km</td><td class="amt">68 to 78 km</td><td>78%</td><td>₹1,09,990</td></tr>
+<tr><td><a href="/scooters/tvs-motor-orbiter-v1-1point8-kwh" translate="no">TVS Orbiter V1 1.8 kWh</a></td><td>92 km</td><td class="amt">68 to 77 km</td><td>79%</td><td>₹1,03,650</td></tr>
+<tr><td><a href="/scooters/okaya-ev-faast-f2f-2point19-kwh" translate="no">Okaya Faast F2F 2.19 kWh</a></td><td>90 km</td><td class="amt">67 to 76 km</td><td>79%</td><td>₹81,999</td></tr>
+<tr><td><a href="/scooters/bounce-infinity-infinity-e1-2point0-kwh" translate="no">Bounce Infinity E1 2.5 kWh</a></td><td>100 km</td><td class="amt">60 to 72 km</td><td>66%</td><td>₹1,18,125</td></tr>
+<tr><td><a href="/scooters/bgauss-c12i-2point0-kwh" translate="no">BGauss C12i EX 2.0 kWh</a></td><td>85 km</td><td class="amt">63 to 71 km</td><td>79%</td><td>₹1,09,990</td></tr>
+<tr><td><a href="/scooters/okinawa-ridgeplus-2point8-kwh" translate="no">Okinawa Ridge+ 1.7 kWh</a></td><td>81 km</td><td class="amt">60 to 68 km</td><td>79%</td><td>₹90,606</td></tr>
+<tr><td><a href="/scooters/okinawa-praisepro-2point08-kwh" translate="no">Okinawa PraisePro 2.08 kWh</a></td><td>81 km</td><td class="amt">60 to 68 km</td><td>79%</td><td>₹84,443</td></tr>
+<tr><td><a href="/scooters/ampere-reo-vyb-1point44-kwh" translate="no">Ampere Reo Vyb 1.44 kWh</a></td><td>80 km</td><td class="amt">59 to 67 km</td><td>79%</td><td>₹71,999</td></tr>
+<tr><td><a href="/scooters/honda-qc1-1point5-kwh" translate="no">Honda QC1 1.5 kWh</a></td><td>80 km</td><td class="amt">59 to 67 km</td><td>79%</td><td>₹90,708</td></tr>
+<tr><td><a href="/scooters/okaya-ev-freedum-li-1point44-kwh" translate="no">Okaya Freedum LI 1.44 kWh</a></td><td>75 km</td><td class="amt">56 to 63 km</td><td>79%</td><td>₹61,999</td></tr>
+<tr><td><a href="/scooters/bounce-infinity-infinity-e1-plus-2point5-kwh" translate="no">Bounce Infinity E1+ 1.9 kWh</a></td><td>70 km</td><td class="amt">52 to 59 km</td><td>79%</td><td>₹1,15,605</td></tr>
+<tr><td><a href="/scooters/okinawa-lite-1point2-kwh" translate="no">Okinawa Lite 1.25 kWh</a></td><td>60 km</td><td class="amt">50 to 58 km</td><td>90%</td><td>₹69,093</td></tr>
+<tr><td><a href="/scooters/okinawa-r30-0point8-kwh" translate="no">Okinawa R30 1.25 kWh</a></td><td>60 km</td><td class="amt">42 to 50 km</td><td>77%</td><td>₹61,998</td></tr>
+  </tbody></table></div>
 
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank rr-rank-2">#2</div>
-        <div class="rr-name">Ola Electric S1 Pro+ 5.2 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:100%"></div></div><span class="rr-num claimed">320 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:73%"></div></div><span class="rr-num real">155 km</span></div>
-        </div>
-        <div class="rr-verdict">The largest gap between IDC and reality in our test (320 → 155 km). Ola's IDC methodology is aggressive. Still, 155 km real-world is genuinely impressive and among the best available. The gap is misleading, the actual range is not.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank rr-rank-3">#3</div>
-        <div class="rr-name">Pure EV ETrance+ 4.5 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:80%"></div></div><span class="rr-num claimed">171 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:70%"></div></div><span class="rr-num real">148 km</span></div>
-        </div>
-        <div class="rr-verdict">The best IDC-to-real ratio in the test (86.5% efficiency). Pure EV's conservative IDC claims pay off here — the real number is genuinely close. Best value for range-per-rupee in the sub-₹1.2L category.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank">#4</div>
-        <div class="rr-name">Ola Electric S1 Pro 4 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:83%"></div></div><span class="rr-num claimed">176 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:66%"></div></div><span class="rr-num real">140 km</span></div>
-        </div>
-        <div class="rr-verdict">140 km puts it ahead of all except the large-battery scooters. Hyper mode significantly cuts this — engaging it regularly drops real range to 110–120 km. Normal mode is where 140 km is achievable.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank">#5</div>
-        <div class="rr-name">Ather Energy 450X 3.7 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:76%"></div></div><span class="rr-num claimed">161 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:59%"></div></div><span class="rr-num real">125 km</span></div>
-        </div>
-        <div class="rr-verdict">125 km in Normal mode. The 450X's Warp mode destroys range (drops to 80–90 km if used regularly). The ride quality and handling are noticably better than every other scooter we tested — this scooter earns its premium with feel, not range numbers.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank">#6</div>
-        <div class="rr-name">Hero Vida V2 Pro 3.94 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:67%"></div></div><span class="rr-num claimed">143 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:56%"></div></div><span class="rr-num real">118 km</span></div>
-        </div>
-        <div class="rr-verdict">118 km is solid for daily city use. Hero's conservative 80% real-world efficiency is better than Ola's. The ride is comfortable and unremarkable — a reliable, range-adequate commuter for most Indian buyers.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank">#7</div>
-        <div class="rr-name">Bajaj Chetak 3503 3.5 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:72%"></div></div><span class="rr-num claimed">153 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:55%"></div></div><span class="rr-num real">116 km</span></div>
-        </div>
-        <div class="rr-verdict">The Chetak's premium build quality is evident on every speed bump and pothole — it absorbs them better than any other scooter we tested. Range is adequate for a 40–50 km daily commute with buffer. The retro design remains a unique selling point no spec can capture.</div>
-      </div>
-    </div>
-
-    <div class="rr-item">
-      <div class="rr-header">
-        <div class="rr-rank">#8</div>
-        <div class="rr-name">Ampere Nexus ST 3 kWh</div>
-      </div>
-      <div class="rr-body">
-        <div class="rr-bars-wrap">
-          <div class="rr-bar-row"><span class="rr-bar-lbl">IDC claim</span><div class="rr-bar-track"><div class="rr-bar-claimed" style="width:64%"></div></div><span class="rr-num claimed">136 km</span></div>
-          <div class="rr-bar-row"><span class="rr-bar-lbl">Real world</span><div class="rr-bar-track real-track"><div class="rr-bar-real" style="width:53%"></div></div><span class="rr-num real">112 km</span></div>
-        </div>
-        <div class="rr-verdict">112 km real range is lower than the segment average, but Ampere's LFP battery means this number degrades more slowly over time. In three years, the Nexus ST may actually out-range an NMC competitor whose battery has degraded in heat.</div>
-      </div>
-    </div>
-
+  <div class="rd-g-h" id="s6"><span class="rd-g-n">06</span><h2>Common questions</h2></div>
+  
+  <div class="rd-faqs">
+  <details class="rd-faq" open><summary><h3>What is the real range of an electric scooter?</h3><i aria-hidden="true"></i></summary><div class="rd-faq-a"><p>The range you can plan on in daily riding. On this site it is worked out from the claimed (IDC) range and is on average about 79% of it.</p></div></details>
+  <details class="rd-faq"><summary><h3>Which electric scooter has the longest real range?</h3><i aria-hidden="true"></i></summary><div class="rd-faq-a"><p>The <a href="/scooters/simple-energy-ultra-6point5-kwh">Simple Ultra 6.5 kWh</a>, at 296 to 336 km against 400 km claimed.</p></div></details>
+  <details class="rd-faq"><summary><h3>Why is the claimed range so much higher?</h3><i aria-hidden="true"></i></summary><div class="rd-faq-a"><p>The IDC test runs at low speed with one light rider and no stops for traffic. Real roads mean higher speeds, a pillion now and then, hills and heat, all of which use more charge.</p></div></details>
   </div>
-
-  <h2>What the gap between IDC and real range tells you</h2>
-  <p>The average IDC-to-real efficiency across our 8 scooters was <strong>77.4%</strong>. In other words: take the IDC claimed range, multiply by 0.77, and you'll have a reasonable Normal mode city estimate. In Eco mode, multiply by 0.9. In aggressive/Sport mode, multiply by 0.65.</p>
-
-  <blockquote>The Pure EV ETrance+ and TVS iQube ST had the highest real-to-claimed ratios (86% and 78%). The Ola S1 Pro+ had the lowest (48%). Ola's IDC numbers are unusually optimistic even by industry standards — always apply a larger discount to Ola claimed ranges than other brands.</blockquote>
-
-  <div class="callout-box green">
-    <h4>Our range recommendation framework</h4>
-    <ul style="margin:0 0 0 16px">
-      <li><strong>Daily commute under 40 km:</strong> Any scooter in this test works. Range is not your constraint.</li>
-      <li><strong>Daily commute 40–70 km:</strong> Minimum real range needed is 90–100 km (to allow 40% buffer). Ather 450X and above work.</li>
-      <li><strong>Daily commute 70–100 km:</strong> You need TVS iQube ST 5.3 kWh, Ola S1 Pro 4 kWh, or Pure EV ETrance+.</li>
-      <li><strong>Daily commute 100+ km:</strong> Only the Ola S1 Pro+ or TVS iQube ST 5.3 kWh work without a midday top-up. Consider a scooter with swap battery or workplace charging.</li>
-    </ul>
-  </div>
-
-  <div class="guide-nav">
+<div class="guide-nav">
     <a href="/guide-battery-types" class="guide-nav-card">
-      <div class="gnc-label">← Previous guide</div>
+      <div class="gnc-label">Previous guide</div>
       <div class="gnc-title">LFP vs NMC battery types</div>
     </a>
     <a href="/compare" class="guide-nav-card" style="text-align:right">
-      <div class="gnc-label">Next →</div>
+      <div class="gnc-label">Next</div>
       <div class="gnc-title">Compare any two scooters</div>
     </a>
   </div>
+  </article>
+  <aside class="rd-g-more">
 
-</article>
-
-<aside class="guide-sidebar">
-  <div class="sidebar-card">
-    <h4>On this page</h4>
-    <a href="#" class="toc-link" onclick="return false">Test methodology</a>
-    <a href="#" class="toc-link" onclick="return false">Results: ranked</a>
-    <a href="#" class="toc-link" onclick="return false">IDC vs real gap</a>
-    <a href="#" class="toc-link" onclick="return false">Range recommendation</a>
-  </div>
-  <div class="sidebar-card" style="background:var(--ink);border-color:rgba(22,166,99,.2)">
-    <h4 style="color:#fff">Real range winners</h4>
-    <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px">
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:rgba(255,255,255,.7)">TVS iQube ST 5.3</span><strong style="color:#16c964">165 km</strong></div>
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:rgba(255,255,255,.7)">Ola S1 Pro+ 5.2</span><strong style="color:#16c964">155 km</strong></div>
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:rgba(255,255,255,.7)">Pure EV ETrance+</span><strong style="color:#22c55e">148 km</strong></div>
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:rgba(255,255,255,.7)">Ola S1 Pro 4</span><strong style="color:#22c55e">140 km</strong></div>
-      <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:rgba(255,255,255,.7)">Ather 450X</span><strong style="color:#f59e0b">125 km</strong></div>
-    </div>
-  </div>
   <div class="sidebar-card">
     <h4>Other guides</h4>
-    <a href="/guide-subsidy" class="toc-link">PM e-Drive subsidy</a>
+    <a href="/guide-subsidy" class="toc-link">PM E-DRIVE subsidy</a>
     <a href="/guide-service-network" class="toc-link">Service network guide</a>
     <a href="/guide-battery-types" class="toc-link">LFP vs NMC battery</a>
     <a href="/emi" class="toc-link">EMI calculator</a>
   </div>
-  <div class="sidebar-card" style="text-align:center">
-    
-    <h4 class="mb-8">Compare head-to-head</h4>
-    <a href="/compare"><button class="btn btn-primary btn-full">Compare scooters →</button></a>
+  <div class="sidebar-card">
+    <h4>Compare head-to-head</h4>
+    <a href="/compare" class="toc-link">Compare scooters</a>
   </div>
-</aside>
-
+  </aside>
+  </div>
 </div>
-</div>
+<!--rdGuideHub--><section class="rd-g-hub" id="rdGuideHub"><div class="container">
+  <div class="rd-hd"><div><h2>Buyer guides</h2></div></div>
+  <div class="rd-chips" role="group" aria-label="Guide topics"><button type="button" class="rd-chip rd-chip-on" data-hub="all">All</button><button type="button" class="rd-chip" data-hub="subsidy">Subsidy</button><button type="button" class="rd-chip" data-hub="range">Range and battery</button><button type="button" class="rd-chip" data-hub="price">Price and EMI</button><button type="button" class="rd-chip" data-hub="market">Market</button></div>
+  <div class="rd-g-hubgrid"><a class="rd-g-hubc" href="/guide-subsidy" data-cat="subsidy"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg></span><b>Subsidy 2026</b><small>Central and state, what you get</small></a><a class="rd-g-hubc" href="/guide-subsidy-deadlines" data-cat="subsidy"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>Subsidy deadlines</b><small>Dates to watch, by state</small></a><a class="rd-g-hubc" href="/guide-subsidy-eligibility" data-cat="subsidy"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Which scooters qualify</b><small>Subsidy model by model</small></a><a class="rd-g-hubc" href="/guide-subsidy-claim" data-cat="subsidy"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><b>How to claim</b><small>The subsidy, step by step</small></a><a class="rd-g-hubc" href="/guide-subsidy-history" data-cat="subsidy"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg></span><b>Subsidy history</b><small>FAME to PM E-DRIVE</small></a><a class="rd-g-hubc rd-g-hubc-on" href="/guide-real-range" data-cat="range" aria-current="page"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><b>Real range</b><small>Claimed vs what you get</small></a><a class="rd-g-hubc" href="/guide-battery-types" data-cat="range"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10v4M9.5 10v4"/></svg></span><b>Battery types</b><small>LFP or NMC</small></a><a class="rd-g-hubc" href="/guide-battery-chemistry" data-cat="range"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10v4M9.5 10v4"/></svg></span><b>Battery by model</b><small>Which cells each scooter uses</small></a><a class="rd-g-hubc" href="/guide-100-km-daily" data-cat="range"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h7l3-7h-3M15 5h2l1 5"/></svg></span><b>100 km a day</b><small>Scooters that can do it</small></a><a class="rd-g-hubc" href="/guide-on-road-price" data-cat="price"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12M6 9h12M6 4h3a5 5 0 0 1 0 10H6l9 7"/></svg></span><b>On-road price</b><small>What gets added</small></a><a class="rd-g-hubc" href="/guide-emi-down-payment" data-cat="price"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg></span><b>EMI and down payment</b><small>What a loan costs</small></a><a class="rd-g-hubc" href="/electric-scooter-price" data-cat="price"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12M6 9h12M6 4h3a5 5 0 0 1 0 10H6l9 7"/></svg></span><b>Price list</b><small>Every model, cheapest first</small></a><a class="rd-g-hubc" href="/demand-mein-hai" data-cat="market"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><b>Demand Mein Hai</b><small>Monthly brand ranking</small></a><a class="rd-g-hubc" href="/guide-service-network" data-cat="market"><span class="rd-g-hubi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h7l3-7h-3M15 5h2l1 5"/></svg></span><b>Service network</b><small>Who reaches your town</small></a></div>
+</div></section><!--/rdGuideHub-->
 <div id="footerMount"></div>
 </div>
-<script src="/min/data.js?v=8ee36d2a"></script>
+
+<script src="/min/data.js?v=03f3482e"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=ea7f37e9"></script>
+<script src="/min/components.js?v=8ae414c0"></script>
 <script>
 document.getElementById('navMount').innerHTML=navHTML('news');
 document.getElementById('footerMount').innerHTML=footerHTML();
 </script>
+<script src="/min/guide.js?v=8ecf4fe3"></script>
 </body>
 </html>

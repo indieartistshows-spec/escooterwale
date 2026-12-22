@@ -27,254 +27,167 @@
 <meta property="og:title" content="Trending EV Scooter Videos and News | EScooterwale"/>
 <meta property="og:description" content="YouTube reviews, Reddit threads and brand news, added every week."/>
 <meta property="og:type" content="website"/>
-<link rel="stylesheet" href="/min/styles.css?v=a9c596ae"/>
-<script src="/min/data.js?v=8ee36d2a"></script>
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6"/>
+<script src="/min/data.js?v=03f3482e"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
 <script src="/min/trending-data.js?v=f31ea620"></script>
-<script src="/min/components.js?v=ea7f37e9"></script>
+<script src="/min/components.js?v=8ae414c0"></script>
 <script src="/min/videos-db.js?v=c657076a"></script>
 <style>
-/* ── PAGE HERO ──────────────────────────────────────────── */
-.trending-hero{
-  background:var(--ink);
-  padding:56px 0 40px;
-  border-bottom:1px solid rgba(255,255,255,.07)
-}
-.trending-hero h1{color:#fff;margin-bottom:10px}
-.trending-hero p{color:rgba(255,255,255,.5);font-size:16px;max-width:520px}
-.trending-eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--amber);margin-bottom:16px
-}
-.trending-eyebrow::before{content:'';font-size:14px}
-
-/* ── TAB SWITCHER ───────────────────────────────────────── */
-.tab-row{
-  display:flex;gap:4px;background:var(--surf-2);
-  border-radius:var(--r-lg);padding:4px;
-  border:1px solid var(--border);width:fit-content;margin-bottom:28px
-}
-.tab-btn{
-  padding:10px 22px;border-radius:calc(var(--r-lg) - 4px);
-  font-size:13px;font-weight:600;cursor:pointer;border:none;
-  background:transparent;color:var(--ink-3);transition:all .2s
-}
-.tab-btn.active{background:#fff;color:var(--ink);box-shadow:var(--sh-sm)}
-.tab-panel{display:none}
-.tab-panel.active{display:block}
-
-/* ── SECTION HEADER ─────────────────────────────────────── */
-.section-intro{
-  background:linear-gradient(135deg,var(--surf),var(--surf-2));
-  border:1px solid var(--border);border-radius:var(--r-xl);
-  padding:24px 28px;margin-bottom:28px;
-  display:flex;align-items:flex-start;gap:16px
-}
-.si-icon{font-size:32px;flex-shrink:0}
-.si-title{font-size:17px;font-weight:800;margin-bottom:4px}
-.si-desc{font-size:13px;color:var(--ink-3);line-height:1.6}
-.si-badge{
-  display:inline-flex;align-items:center;gap:5px;
-  background:var(--g-tint);color:var(--g-dim);
-  border:1px solid var(--g-mid);border-radius:99px;
-  font-size:11px;font-weight:700;padding:3px 10px;margin-top:8px
-}
-.si-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--g);flex-shrink:0}
-
-/* ── YOUTUBE GRID ───────────────────────────────────────── */
-.yt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.yt-card{
-  background:var(--surf);border:1.5px solid var(--border);
-  border-radius:var(--r-lg);overflow:hidden;transition:all .2s;
-  text-decoration:none;color:inherit;display:block
-}
-.yt-card:hover{box-shadow:var(--sh-lg);transform:translateY(-3px);border-color:rgba(255,0,0,.3)}
-.yt-thumb{
-  position:relative;background:#111;
-  aspect-ratio:16/9;overflow:hidden
-}
-.yt-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.yt-card:hover .yt-thumb img{transform:scale(1.05)}
-.yt-play{
-  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-  background:rgba(0,0,0,.35);transition:background .2s
-}
-.yt-card:hover .yt-play{background:rgba(0,0,0,.5)}
-.yt-play-btn{
-  width:52px;height:52px;border-radius:50%;
-  background:rgba(255,0,0,.9);display:flex;align-items:center;justify-content:center;
-  font-size:20px;transition:transform .2s
-}
-.yt-card:hover .yt-play-btn{transform:scale(1.1)}
-.yt-duration{
-  position:absolute;bottom:8px;right:8px;
-  background:rgba(0,0,0,.85);color:#fff;
-  font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px
-}
-.yt-body{padding:14px 16px}
-.yt-creator{margin-bottom:6px}
-.yt-creator-name{
-  font-size:12px;font-weight:700;color:#ff0000;
-  display:flex;align-items:center;gap:5px
-}
-.yt-creator-name::before{content:'▶';font-size:9px}
-.yt-title{font-size:14px;font-weight:700;line-height:1.4;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.yt-meta{display:none}
-.yt-views,.yt-scooter-tag,.yt-creator-subs{display:none}
-
-/* ── REDDIT GRID ────────────────────────────────────────── */
-.reddit-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(max-width:700px){.reddit-list{grid-template-columns:1fr}}
-.reddit-card{
-  background:var(--surf);border:1.5px solid var(--border);
-  border-radius:var(--r-lg);padding:20px 24px;
-  transition:all .2s;text-decoration:none;color:inherit;display:block
-}
-.reddit-card:hover{box-shadow:var(--sh);border-color:rgba(37,99,235,.3);transform:translateX(4px)}
-.reddit-top{display:flex;align-items:flex-start;gap:14px}
-.reddit-votes{
-  display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;
-  min-width:44px
-}
-.rv-num{font-size:16px;font-weight:800;color:var(--ink)}
-.rv-arrow{font-size:18px;color:#ff4500}
-.rv-label{font-size:10px;color:var(--ink-4);text-transform:uppercase;letter-spacing:.04em}
-.reddit-content{flex:1}
-.reddit-flair{
-  display:inline-block;background:#ff4500;color:#fff;
-  font-size:10px;font-weight:700;padding:2px 8px;border-radius:4px;margin-bottom:8px
-}
-.reddit-title{font-size:15px;font-weight:700;line-height:1.4;margin-bottom:8px}
-.reddit-excerpt{font-size:13px;color:var(--ink-3);line-height:1.6;margin-bottom:10px;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.reddit-meta{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--ink-4)}
-.reddit-sub{color:#c0392b;font-weight:600}
-.reddit-comments::before{content:''}
-.reddit-hot{
-  background:#fff3e0;color:#e65100;border:1px solid #ffcc80;
-  font-size:10px;font-weight:700;padding:2px 8px;border-radius:4px;
-  margin-left:auto
-}
-
-/* ── BRAND SOCIALS ────────────────────────────────────────── */
-.soc-card{background:var(--surf);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.soc-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.12)}
-.soc-shot{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--surf-2)}
-.soc-shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
-.soc-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
-.soc-head{display:flex;align-items:center;gap:10px;min-width:0}
-.soc-name{font-weight:800;font-size:14px;color:var(--ink);line-height:1.2}
-.soc-handle{font-size:12px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.soc-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.soc-pill{font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:99px;text-decoration:none;color:#fff;line-height:1}
-.soc-instagram{background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)}
-.soc-iqube{background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)}
-.soc-youtube{background:#e00000}
-.soc-facebook{background:#1877f2}
-.soc-x{background:#111}
-.soc-linkedin{background:#0a66c2}
-.soc-pill:hover{filter:brightness(1.1)}
-/* ── BRAND INSTAGRAM GRID ────────────────────────────────── */
-.social-brands{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-@media(max-width:1100px){.social-brands{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:800px){.social-brands{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:520px){.social-brands{grid-template-columns:repeat(2,1fr)}}
-
-.insta-card{
-  display:block;text-decoration:none;color:inherit;
-  border-radius:16px;overflow:hidden;
-  border:2px solid transparent;
-  transition:all .22s;
-  background:var(--surf);
-  position:relative
-}
-.insta-card:hover{
-  transform:translateY(-5px) scale(1.02);
-  box-shadow:0 16px 40px rgba(225,48,108,.18);
-  border-color:rgba(225,48,108,.5)
-}
-
-/* Screenshot fills the card */
-.insta-screenshot{
-  width:100%;
-  aspect-ratio:9/19;
-  object-fit:cover;
-  object-position:top center;
-  display:block
-}
-
-/* Overlay footer bar */
-.insta-overlay{
-  position:absolute;bottom:0;left:0;right:0;
-  background:linear-gradient(transparent,rgba(0,0,0,.82) 40%);
-  padding:28px 10px 12px;
-  display:flex;flex-direction:column;gap:3px
-}
-.insta-brand-name{
-  font-size:12px;font-weight:800;color:#fff;
-  line-height:1.2
-}
-.insta-handle{
-  font-size:10px;color:rgba(255,255,255,.65);
-}
-.insta-ig-pill{
-  display:inline-flex;align-items:center;gap:4px;
-  margin-top:5px;
-  background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366);
-  color:#fff;font-size:9px;font-weight:800;
-  padding:3px 9px;border-radius:99px;width:fit-content;
-  letter-spacing:.03em
-}
-
-/* ── UPDATE NOTICE ──────────────────────────────────────── */
-.live-note{
-  background:linear-gradient(135deg,#0d1117,#161b22);
-  border:1px solid rgba(22,166,99,.3);border-radius:var(--r-lg);
-  padding:16px 20px;display:flex;align-items:center;gap:12px;
-  margin-bottom:28px;color:rgba(255,255,255,.7);font-size:13px
-}
-.live-dot{width:8px;height:8px;border-radius:50%;background:var(--g);flex-shrink:0;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.9)}}
-
-/* ── SCOOTER FILTER ROW ─────────────────────────────────── */
-.filter-scooters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
-.scooter-filter-btn{
-  font-size:12px;font-weight:600;padding:6px 14px;
-  border-radius:99px;border:1.5px solid var(--border);
-  background:var(--surf);cursor:pointer;transition:all .15s;color:var(--ink-3)
-}
-.scooter-filter-btn.active,.scooter-filter-btn:hover{
-  border-color:var(--g);background:var(--g-tint);color:var(--g-dim)
-}
-
-/* ── RESPONSIVE ─────────────────────────────────────────── */
-@media(max-width:900px){
-  .yt-grid{grid-template-columns:repeat(2,1fr)}
-  .social-brands{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:600px){
-  .yt-grid{grid-template-columns:1fr}
-  /* Tab row: stack buttons vertically on small screens */
-  .tab-row{
-    width:100%;
-    flex-direction:column;
-    gap:4px
-  }
-  .tab-btn{
-    width:100%;
-    padding:11px 16px;
-    font-size:13px;
-    text-align:center
-  }
-  /* Brand socials: 2 columns on mobile */
-  .social-brands{grid-template-columns:repeat(2,1fr);gap:10px}
-  .section-intro{flex-direction:column;gap:8px}
-  .reddit-top{gap:10px}
-}
-@media(max-width:360px){
-  .social-brands{grid-template-columns:1fr}
+/* Trending (redesign 2026, boards Trend1..Trend5, Trend7, DTrendVideos/Watch/News/Read/Socials): dark, video first */
+body.rd-trend{font-family:var(--rd-f);background:var(--ink);color:#fff}
+body.rd-trend .page-wrap{overflow-x:clip;background:radial-gradient(70% 420px at 30% 0,rgba(22,166,99,.20),rgba(22,166,99,0) 70%),var(--ink)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tr-top{padding-top:16px;display:flex;flex-direction:column;gap:14px}
+.tr-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tr-head h1{font:600 40px/44px var(--rd-f);letter-spacing:-.03em;color:#fff;margin:0}
+.tr-meta{font-size:12px;color:var(--ink-4);padding-bottom:6px}
+.tr-sub{font-size:14px;line-height:21px;color:var(--ink-4);margin-top:-6px}
+.tr-tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px 4px}.tr-tabs::-webkit-scrollbar{display:none}
+.tr-tab{height:40px;padding:0 16px;border-radius:20px;border:0;background:rgba(255,255,255,.08);color:#fff;font:400 15px var(--rd-f);white-space:nowrap;flex-shrink:0;cursor:pointer}
+.tr-tab.on{background:#fff;color:var(--ink);box-shadow:0 8px 18px rgba(0,0,0,.3)}
+.tab-panel{display:none;padding-top:14px}.tab-panel.active{display:block}
+.tr-note{font-size:14px;line-height:21px;color:var(--ink-5);margin-bottom:12px}
+/* brand circles */
+.tr-brands{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 16px;padding:4px 20px 4px}.tr-brands::-webkit-scrollbar{display:none}
+.tr-bc{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--ink-4);font:400 12px var(--rd-f);cursor:pointer;flex-shrink:0;padding:0;width:58px}
+.tr-bc>span{width:54px;height:54px;border-radius:27px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 0 0 3px var(--ink),0 0 0 4px rgba(255,255,255,.14);color:var(--ink);font-size:14px}
+.tr-bc.on{color:#fff}.tr-bc.on>span{box-shadow:0 0 0 3px var(--ink),0 0 0 5px var(--g)}
+.tr-bc small{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62px}
+/* featured video */
+.tr-feat{border-radius:28px;background:rgba(255,255,255,.06);overflow:hidden;display:flex;flex-direction:column;color:#fff;text-decoration:none}
+.tr-th{position:relative;display:block;aspect-ratio:16/9;background:var(--surf-3);overflow:hidden;border-radius:inherit}
+.tr-th img{width:100%;height:100%;object-fit:cover;display:block}
+.tr-play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:31px;background:rgba(13,17,23,.45);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center}
+.tr-play svg{width:22px;height:22px;margin-left:3px}
+.tr-dur{position:absolute;right:10px;bottom:10px;height:24px;padding:0 8px;border-radius:8px;background:rgba(13,17,23,.85);color:#fff;font-size:12px;display:flex;align-items:center}
+.tr-feat .tr-th{border-radius:0}
+.tr-feat-b{padding:16px;display:flex;flex-direction:column;gap:8px}
+.tr-pills{display:flex;gap:6px;flex-wrap:wrap}
+.tr-pill{height:22px;padding:0 8px;border-radius:6px;background:rgba(22,166,99,.16);color:var(--g);font-size:12px;display:inline-flex;align-items:center}
+.tr-feat-t{font-size:18px;line-height:23px;font-weight:600}
+.tr-by{font-size:12px;line-height:17px;color:var(--ink-4)}
+.tr-watch{display:none}
+/* list */
+.tr-lh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+.tr-types{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}.tr-types::-webkit-scrollbar{display:none}
+.tr-type{height:40px;border:0;background:none;color:var(--ink-4);font:400 15px var(--rd-f);cursor:pointer;white-space:nowrap;padding:0;border-bottom:2px solid transparent}
+.tr-type.on{color:#fff;border-bottom-color:var(--g)}
+.tr-sort{height:34px;border-radius:17px;border:0;background:rgba(255,255,255,.08);color:#fff;font:400 13px var(--rd-f);padding:0 10px;flex-shrink:0}
+.tr-sort option{color:var(--ink)}
+.yt-grid{display:flex;flex-direction:column}
+.yt-card{display:grid;grid-template-columns:178px minmax(0,1fr);gap:12px;padding:12px 0;color:#fff;text-decoration:none;align-items:start}
+.yt-card .tr-th{border-radius:16px}
+.yt-card .tr-play{width:40px;height:40px;margin:-20px 0 0 -20px}.yt-card .tr-play svg{width:15px;height:15px}
+.yt-card .tr-dur{right:6px;bottom:6px;height:22px;font-size:11px}
+.yt-body{display:flex;flex-direction:column;gap:5px;min-width:0}
+.yt-title{font-size:15px;line-height:20px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.yt-body .tr-pill{align-self:flex-start}
+.tr-more{display:block;width:100%;height:52px;margin-top:14px;border-radius:26px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff;font:400 15px var(--rd-f);cursor:pointer}
+/* watch view */
+.tr-player{display:flex;flex-direction:column;gap:14px;margin-bottom:8px}
+.tr-player[hidden]{display:none}
+.tr-frame{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}
+.tr-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tr-x{position:absolute;top:10px;left:10px;z-index:2;width:38px;height:38px;border-radius:19px;border:0;background:rgba(13,17,23,.6);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}.tr-x svg{width:16px;height:16px}
+.tr-pt{font-size:19px;line-height:25px;font-weight:600}
+.tr-pt-by{font-size:13px;color:var(--ink-4);margin-top:4px}.tr-pt-by a{color:var(--ink-4);text-decoration:underline}
+.tr-kick{font-size:12px;letter-spacing:.08em;color:var(--ink-4);text-transform:uppercase}
+.tr-inv{border-radius:24px;background:rgba(255,255,255,.07);padding:14px;display:flex;flex-direction:column;gap:14px}
+.tr-inv-top{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none}
+.tr-inv-top img{width:72px;height:72px;border-radius:16px;background:#fff;object-fit:cover}
+.tr-inv-top span{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--ink-4)}.tr-inv-top b{font-size:17px;font-weight:500;color:#fff}.tr-inv-top strong{font:600 24px var(--rd-d);color:#fff}
+.tr-inv-st{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px}.tr-inv-st span{display:flex;flex-direction:column;font-size:11px;color:var(--ink-4)}.tr-inv-st b{font:600 20px var(--rd-d);color:#fff}
+.tr-inv-a{display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
+.tr-inv-a .rd-btn-green{height:50px;border-radius:25px}
+.tr-cmp{height:50px;border-radius:25px;border:0;background:rgba(255,255,255,.12);color:#fff;font:500 15px var(--rd-f);cursor:pointer}
+.tr-next{font-size:15px;color:#fff;margin-top:4px}
+/* news, read first */
+.reddit-list{display:flex;flex-direction:column}
+.tr-nrow{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none}
+.tr-nrow[hidden]{display:none}
+.tr-nrow>span{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.tr-nmeta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-4);flex-wrap:wrap}
+.tr-ntitle{font-size:16px;line-height:22px}
+.tr-ron{display:none}
+.tr-go{width:36px;height:36px;flex-shrink:0;border-radius:18px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}.tr-go svg{width:15px;height:15px}
+.tr-topics{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 6px;padding:2px 20px 6px}.tr-topics::-webkit-scrollbar{display:none}
+.tr-topic{height:36px;padding:0 14px;border-radius:18px;border:1px solid rgba(255,255,255,.14);background:none;color:#fff;font:400 14px var(--rd-f);white-space:nowrap;flex-shrink:0;cursor:pointer}
+.tr-topic.on{background:#fff;color:var(--ink);border-color:#fff}
+.tr-read{display:flex;flex-direction:column;gap:10px}
+.tr-rrow{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.07);color:#fff;text-decoration:none}
+.tr-rrow>i{width:38px;height:38px;flex-shrink:0;border-radius:19px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}.tr-rrow>i svg{width:17px;height:17px}
+.tr-rrow>span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:21px}.tr-rrow small{font-size:12px;color:var(--ink-4)}
+.tr-rrow>svg{width:14px;height:14px;color:var(--ink-4);flex-shrink:0}
+/* brand socials */
+.tr-stories{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 14px;padding:6px 20px 4px}.tr-stories::-webkit-scrollbar{display:none}
+.tr-stories .tr-bc{width:64px}.tr-stories .tr-bc>span{width:60px;height:60px;border-radius:30px}
+.social-brands{display:block}
+.soc-card{border-radius:28px;background:rgba(255,255,255,.06);overflow:hidden}
+.soc-card[hidden]{display:none}
+.soc-shot{position:relative;display:block;height:150px;overflow:hidden;background:var(--ink-2)}
+.soc-shot img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.soc-shot::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,17,23,0) 30%,rgba(13,17,23,.85))}
+.soc-head{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;display:flex;align-items:center;gap:10px;color:#fff}
+.soc-head>span:first-child{border-radius:50%;box-shadow:0 0 0 3px var(--g);display:flex}
+.soc-name{font-size:22px;line-height:26px;font-weight:600}.soc-handle{font-size:13px;color:var(--ink-5)}
+.soc-follow{margin-left:auto;height:40px;padding:0 16px;border-radius:20px;background:#fff;color:var(--ink);display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;text-decoration:none;flex-shrink:0}.soc-follow svg{width:14px;height:14px}
+.soc-links{display:flex;flex-direction:column}
+.soc-row{display:flex;align-items:center;gap:14px;padding:12px 16px;border-top:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none}
+.soc-row>i{width:36px;height:36px;border-radius:18px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;flex-shrink:0}.soc-row>i svg{width:16px;height:16px}
+.soc-row>span{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;font-size:16px}.soc-row small{font-size:12px;color:var(--ink-4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.soc-row>svg{width:14px;height:14px;color:var(--ink-4)}
+.soc-row.soc-models>i{background:var(--g)}
+/* compare */
+.tr-cta{margin-top:48px;border-radius:26px;background:rgba(255,255,255,.06);padding:22px;display:flex;flex-direction:column;gap:14px}
+.tr-cta h2{font:600 22px/1.2 var(--rd-f);color:#fff;margin:0}.tr-cta p{font-size:14px;color:var(--ink-4)}
+.tr-cta-b{display:flex;gap:8px;flex-wrap:wrap}.tr-cta-b a{flex:1;min-width:150px;height:48px;border-radius:24px;display:flex;align-items:center;justify-content:center;font:500 15px var(--rd-f);text-decoration:none;background:rgba(255,255,255,.1);color:#fff}.tr-cta-b a:first-child{background:var(--g);box-shadow:var(--rd-green)}
+body.rd-trend .footer{margin-top:56px}
+@media(min-width:901px){
+ .tr-top{padding-top:32px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:4px 24px}
+ .tr-head{flex-direction:column;align-items:flex-start;gap:2px}
+ .tr-head h1{font-size:56px;line-height:60px}
+ .tr-meta{padding:0}
+ .tr-sub{grid-column:1;margin:0}
+ .tr-tabs{grid-column:2;grid-row:1;margin:0;padding:0;overflow:visible;align-self:end}
+ .tab-panel{padding-top:24px}
+ .tr-brands{margin:0 0 20px;padding:4px 2px}
+ .tr-feat{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:center;background:none;border-radius:0}
+ .tr-feat .tr-th{border-radius:24px}
+ .tr-feat-b{padding:0;gap:12px}
+ .tr-feat-t{font-size:30px;line-height:36px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+ .tr-by{font-size:14px}
+ .tr-watch{display:inline-flex;align-self:flex-start;height:44px;padding:0 18px;border-radius:22px;background:#fff;color:var(--ink);align-items:center;gap:8px;font-size:14px;font-weight:500;margin-top:6px}.tr-watch svg{width:12px;height:12px}.tr-watch svg path{fill:var(--ink)}
+ .tr-lh{border:0;margin:36px 0 16px}
+ .tr-type{height:36px;padding:0 14px;border-radius:18px;background:rgba(255,255,255,.08);border:0;font-size:14px}.tr-type.on{background:#fff;color:var(--ink)}
+ .tr-types{gap:6px}
+ .yt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}
+ .yt-card{display:flex;flex-direction:column;padding:0;gap:10px}
+ .yt-card .tr-th{border-radius:18px}
+ .tr-more{width:auto;padding:0 26px;margin:28px auto 0;height:48px;border:0;background:rgba(255,255,255,.1)}
+ .tr-player{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start}
+ .tr-player>div:first-child{display:flex;flex-direction:column;gap:14px}
+ .tr-frame{border-radius:24px}
+ .tr-pt{font-size:28px;line-height:34px}
+ .tr-side{display:flex;flex-direction:column;gap:12px}
+ .reddit-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .tr-nrow{flex-direction:column-reverse;border:0;border-radius:22px;background:rgba(255,255,255,.07);padding:18px;min-height:190px;justify-content:flex-end;position:relative}
+ .tr-nrow .tr-go{position:absolute;top:14px;right:14px;width:auto;height:auto;background:none}
+ .tr-nrow>span{gap:14px;height:100%}
+ .tr-ntitle{font-size:18px;line-height:24px;flex:1}
+ .tr-ron{display:block;font-size:12px;color:var(--ink-4)}
+ .tr-topics{margin:0 0 16px;padding:0;flex-wrap:wrap;overflow:visible}
+ .tr-read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .tr-stories{margin:0 0 20px;padding:6px 2px}
+ .soc-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;background:none;border-radius:0;overflow:visible}
+ .soc-shot{height:440px;border-radius:26px}
+ .soc-links{border-radius:26px;background:rgba(255,255,255,.07);overflow:hidden;align-self:start}
+ .soc-row:first-child{border-top:0}
+ .soc-name{font-size:30px;line-height:34px}
+ .tr-cta{flex-direction:row;align-items:center;justify-content:space-between;padding:28px 32px}
+ .tr-cta h2{font-size:28px}
+ .tr-cta-b a{flex:none;padding:0 26px}
 }
 </style>
 <!--hreflang-->
@@ -290,721 +203,206 @@
 <link rel="alternate" hreflang="x-default" href="https://www.escooterwale.in/trending"/>
 <!--/hreflang-->
 </head>
-<body>
+<body class="rd-trend">
 <div id="navMount"></div>
 <div class="page-wrap">
 
-<!-- ── PAGE HERO ─────────────────────────────────────────── -->
-<div class="trending-hero">
-  <div class="container">
-    <div class="trending-eyebrow">What's buzzing right now</div>
-    <h1>EV Scooter Trending</h1>
-    <p>YouTube reviews from top creators, Reddit conversations, and the latest brand posts — all in one place. Updated daily.</p>
-  </div>
-</div>
-
-<!-- ── MAIN CONTENT ──────────────────────────────────────── -->
-<section class="sec">
-  <div class="container">
-
-    <!-- Tab Switcher -->
-    <div class="tab-row" id="tabRow">
-      <button class="tab-btn active" onclick="switchTab('youtube',this)" data-label="▶ YouTube Reviews" data-short="▶ YouTube">▶ YouTube Reviews</button>
-      <button class="tab-btn" onclick="switchTab('reddit',this)" data-label="Read Before You Buy" data-short="Read First">Read Before You Buy</button>
-      <button class="tab-btn" onclick="switchTab('social',this)" data-label="Brand Socials" data-short="Socials">Brand Socials</button>
-    </div>
-
-    <!-- ══ YOUTUBE TAB ══════════════════════════════════════ -->
-    <div class="tab-panel active" id="tab-youtube">
-      <div class="live-note">
-        <div class="live-dot"></div>
-        <div>Electric scooter reviews from Indian YouTube creators, newest first. New videos are added every week and none are ever removed.</div>
-      </div>
-      
-
-      <!-- Scooter filter -->
-      <div class="filter-scooters" id="ytFilter">
-        <button class="scooter-filter-btn active" onclick="filterYT('all',this)">All Scooters</button>
-        <button class="scooter-filter-btn" onclick="filterYT('ola-electric',this)">Ola Electric</button>
-        <button class="scooter-filter-btn" onclick="filterYT('ather-energy',this)">Ather</button>
-        <button class="scooter-filter-btn" onclick="filterYT('tvs-motor',this)">TVS iQube</button>
-        <button class="scooter-filter-btn" onclick="filterYT('bajaj-chetak',this)">Bajaj Chetak</button>
-        <button class="scooter-filter-btn" onclick="filterYT('hero-vida',this)">Hero Vida</button>
-        <button class="scooter-filter-btn" onclick="filterYT('ampere',this)">Ampere</button>
-      </div>
-
-      <div class="yt-grid" id="ytGrid"></div>
-      <div style="text-align:center;margin-top:20px"><button class="btn btn-outline" id="ytMore" onclick="moreYT()">Load more videos</button></div>
-    </div>
-
-    <!-- ══ REDDIT TAB ════════════════════════════════════════ -->
-    <div class="tab-panel" id="tab-reddit">
-      <div class="live-note">
-        <div class="live-dot"></div>
-        <div>News, subsidy updates, sales numbers and owner discussions, newest first. New articles are added every week and nothing is ever removed.</div>
-      </div>
-      
-      <div class="reddit-list" id="redditList"></div>
-    </div>
-
-    <!-- ══ SOCIAL TAB ════════════════════════════════════════ -->
-    <div class="tab-panel" id="tab-social">
-      <div class="live-note">
-        <div class="live-dot"></div>
-        <div>Official accounts of every brand we list, for new launches, offers and updates straight from the brand. Each link is taken from the brand's own website and checked to work.</div>
-      </div>
-      
-      <div class="social-brands" id="socialBrands"></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ── COMPARE CTA ────────────────────────────────────────── -->
-<section class="sec-alt">
-  <div class="container">
-    <div class="compare-callout">
-      <div class="compare-callout-text">
-        <h2>Ready to compare the scooters you just saw?</h2>
-        <p>Pick any two and get a side-by-side verdict in 30 seconds</p>
-      </div>
-      <div class="compare-callout-right">
-        <a href="/compare" class="btn btn-primary btn-lg">Compare Now →</a>
-        <a href="/listings" class="btn btn-outline-light btn-lg">Browse All Scooters</a>
-      </div>
+<main class="container">
+  <div class="tr-top">
+    <div class="tr-head"><h1>Trending</h1><span class="tr-meta" id="trMeta"></span></div>
+    <p class="tr-sub">YouTube reviews from top creators, Reddit conversations and the latest brand posts, all in one place.</p>
+    <div class="tr-tabs tab-row" id="tabRow" role="tablist">
+      <button class="tr-tab tab-btn on active" data-tab="youtube" onclick="switchTab('youtube',this)">Videos</button><button class="tr-tab tab-btn" data-tab="news" onclick="switchTab('news',this)">News</button><button class="tr-tab tab-btn" data-tab="reddit" onclick="switchTab('reddit',this)">Read first</button><button class="tr-tab tab-btn" data-tab="social" onclick="switchTab('social',this)">Brand socials</button>
     </div>
   </div>
-</section>
+
+  <!-- VIDEOS -->
+  <section class="tab-panel active" id="tab-youtube">
+    <h2 class="sr-only">YouTube reviews</h2>
+    <div class="tr-brands" id="ytFilter"></div>
+    <!-- a tapped video plays here (from YouTube); the cards stay links to YouTube without JS -->
+    <div class="tr-player" id="trPlayer" hidden></div>
+    <div id="trFeat"></div>
+    <div class="tr-lh"><div class="tr-types" id="ytTypes"><button class="tr-type on" data-t="all">All</button><button class="tr-type" data-t="review">Reviews</button><button class="tr-type" data-t="comparison">Comparisons</button><button class="tr-type" data-t="launch">Launches</button></div>
+      <select class="tr-sort" id="ytSort" aria-label="Sort videos"><option value="views">Most watched</option><option value="new">Newest</option></select></div>
+    <div class="yt-grid" id="ytGrid"></div>
+    <button class="tr-more" id="ytMore" onclick="moreYT()">Load more videos</button>
+    <p class="tr-note" style="margin-top:16px">Electric scooter reviews from Indian YouTube creators. New videos are added every week and none are ever removed.</p>
+  </section>
+
+  <!-- NEWS -->
+  <section class="tab-panel" id="tab-news">
+    <h2 class="sr-only">EV scooter news</h2>
+    <div class="tr-topics" id="newsTopics"></div>
+    <div class="reddit-list" id="newsList"></div>
+    <button class="tr-more" id="newsMore" hidden>Load more news</button>
+    <p class="tr-note" style="margin-top:16px">News, subsidy updates and sales numbers, newest first. New articles are added every week and nothing is ever removed.</p>
+  </section>
+
+  <!-- READ FIRST -->
+  <section class="tab-panel" id="tab-reddit">
+    <h2 class="sr-only">Read before you buy</h2>
+    <p class="tr-note">What owners say, before you buy. These open on Reddit and other sites.</p>
+    <div class="tr-read" id="redditList"></div>
+  </section>
+
+  <!-- BRAND SOCIALS -->
+  <section class="tab-panel" id="tab-social">
+    <h2 class="sr-only">Brand socials</h2>
+    <div class="tr-stories" id="socialStories"></div>
+    <div class="social-brands" id="socialBrands"></div>
+    <p class="tr-note" style="margin-top:16px">Official accounts of every brand we list, for new launches, offers and updates straight from the brand. Each link is taken from the brand's own website.</p>
+  </section>
+
+  <!-- COMPARE CTA -->
+  <section class="tr-cta">
+    <div><h2>Ready to compare the scooters you just saw?</h2><p>Pick any two and get a side-by-side verdict in 30 seconds</p></div>
+    <div class="tr-cta-b"><a href="/compare">Compare now</a><a href="/listings">Browse all scooters</a></div>
+  </section>
+</main>
 
 <div id="footerMount"></div>
 <div id="compareTrayMount"></div>
 </div>
 
 <script>
-// ── Data ──────────────────────────────────────────────────
-/* ── HOW TO ADD REAL VIDEO IDs ───────────────────────────────
-   1. Find the YouTube video you want (e.g. youtube.com/watch?v=ABC123)
-   2. Set videoId:"ABC123" on that entry
-   3. The card will auto-use the YouTube thumbnail + exact video link
-   ─────────────────────────────────────────────────────────── */
-const YT_VIDEOS = [
-  {
-    id:"yt1", brand:"ola", scooter:"Ola S1 Pro Gen 3",
-    title:"Ola S1 Pro Gen 3 — Complete Review: Range, Features & Real-World Use",
-    creator:"Mumbiker Nikhil", avatar:"MN", avatarColor:"#e63946",
-    subs:"4.2M", views:"2.4M", duration:"22:18", daysAgo:12,
-    videoId: null,   // ← paste real YouTube video ID here e.g. "kIBDNyvYqzA"
-    channelSearch:"https://www.youtube.com/results?search_query=Mumbiker+Nikhil+Ola+S1+Pro+review",
-    scooterImg:"/images/Ola Electric S1 Pro 4 kWh.webp",
-    scooterColor:"#16a663", verdict:"Long-term ownership verdict"
-  },
-  {
-    id:"yt2", brand:"ather", scooter:"Ather 450X Gen 3",
-    title:"Ather 450X vs Ola S1 Pro Gen 3 — Which ONE to Buy in 2026?",
-    creator:"Technical Guruji", avatar:"TG", avatarColor:"#2563eb",
-    subs:"23.7M", views:"3.8M", duration:"28:44", daysAgo:8,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=Technical+Guruji+Ather+450X+Ola+S1+Pro+comparison",
-    scooterImg:"/images/Ather Energy 450X 3.7 kWh.webp",
-    scooterColor:"#2563eb", verdict:"Head-to-head comparison"
-  },
-  {
-    id:"yt3", brand:"tvs", scooter:"TVS iQube ST 5.3 kWh",
-    title:"TVS iQube ST 5.3 kWh Real Range Test — Does It Actually Do 210km?",
-    creator:"Pushpak EV World", avatar:"PE", avatarColor:"#f59e0b",
-    subs:"1.2M", views:"980K", duration:"15:22", daysAgo:21,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=TVS+iQube+ST+range+test+review+2025",
-    scooterImg:"/images/TVS Motor iQube ST 5.3 kWh.webp",
-    scooterColor:"#f59e0b", verdict:"Real-world range test"
-  },
-  {
-    id:"yt4", brand:"ather", scooter:"Ather Rizta Z",
-    title:"Ather Rizta Z — Best Family EV Scooter in India? Full Review",
-    creator:"Bike With Girl", avatar:"BG", avatarColor:"#2563eb",
-    subs:"2.1M", views:"1.4M", duration:"20:11", daysAgo:5,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=Bike+with+Girl+Ather+Rizta+Z+review",
-    scooterImg:"/images/Ather Energy Rizta Z 3.7 kWh.webp",
-    scooterColor:"#2563eb", verdict:"Family buyer perspective"
-  },
-  {
-    id:"yt5", brand:"ola", scooter:"Ola S1 X+",
-    title:"Ola S1 X+ 4 kWh — Best Scooter Under ₹1.25L? Honest Review",
-    creator:"Tech Burner", avatar:"TB", avatarColor:"#16a663",
-    subs:"8.4M", views:"2.1M", duration:"16:30", daysAgo:3,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=TechBurner+Ola+S1+X+review+2025",
-    scooterImg:"/images/Ola Electric S1 X+ 4 kWh.webp",
-    scooterColor:"#16a663", verdict:"Budget champion deep dive"
-  },
-  {
-    id:"yt6", brand:"bajaj", scooter:"Bajaj Chetak 3503",
-    title:"Bajaj Chetak 3503 — Why It's Still Worth Buying in 2026",
-    creator:"WheelSpin Media", avatar:"WS", avatarColor:"#7c3aed",
-    subs:"890K", views:"1.1M", duration:"19:45", daysAgo:14,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=Bajaj+Chetak+3503+review+2025+2026",
-    scooterImg:"/images/Bajaj Chetak Chetak 3503 3.5 kWh.webp",
-    scooterColor:"#7c3aed", verdict:"Design vs rivals breakdown"
-  },
-  {
-    id:"yt7", brand:"hero", scooter:"Hero Vida V2 Pro",
-    title:"Hero Vida V2 Pro — Best Range Per Rupee in India? We Test It",
-    creator:"PowerDrift", avatar:"PD", avatarColor:"#dc2626",
-    subs:"3.2M", views:"870K", duration:"18:22", daysAgo:19,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=PowerDrift+Hero+Vida+V2+Pro+review",
-    scooterImg:"/images/Hero Vida V2 Pro 3.94 kWh.png",
-    scooterColor:"#dc2626", verdict:"Value segment winner?"
-  },
-  {
-    id:"yt8", brand:"ather", scooter:"Ather 450 Apex",
-    title:"Ather 450 Apex — India's Most Exciting EV? Full Review",
-    creator:"MotorOctane", avatar:"MO", avatarColor:"#2563eb",
-    subs:"1.5M", views:"1.2M", duration:"24:15", daysAgo:7,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=Ather+450+Apex+review+2025",
-    scooterImg:"/images/Ather Energy 450 Apex 3.7 kWh.webp",
-    scooterColor:"#2563eb", verdict:"Premium performance scooter"
-  },
-  {
-    id:"yt9", brand:"tvs", scooter:"TVS iQube S",
-    title:"TVS iQube S vs Hero Vida V2 Pro — Tier-2 City Shootout 2026",
-    creator:"Zigwheels", avatar:"ZW", avatarColor:"#f59e0b",
-    subs:"2.8M", views:"760K", duration:"21:05", daysAgo:11,
-    videoId: null,
-    channelSearch:"https://www.youtube.com/results?search_query=TVS+iQube+vs+Hero+Vida+comparison+2025+2026",
-    scooterImg:"/images/TVS Motor iQube S 3.5 kWh.webp",
-    scooterColor:"#f59e0b", verdict:"Tier-2 city best pick"
-  }
-];
-
-// ── Resolve URL and thumbnail for each video ────────────────
-// If videoId is set → use YouTube exact video + official thumbnail
-// If not → use YouTube search URL + scooter product image
-YT_VIDEOS.forEach(function(v){
-  if(v.videoId){
-    v.url   = 'https://www.youtube.com/watch?v=' + v.videoId;
-    v.thumb = 'https://img.youtube.com/vi/' + v.videoId + '/maxresdefault.jpg';
-  } else {
-    v.url   = v.channelSearch;
-    v.thumb = v.scooterImg;
-  }
-});
-
-const REDDIT_POSTS = [
-  {
-    id:"r1", sub:"BikeDekho", flair:"Review Site", hot:true,
-    title:"Electric Scooters in India",
-    excerpt:"Click to read — BikeDekho",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikedekho.com/electric-scooters",
-    _icon:"", _color:"#ef4444"
-  },
-  {
-    id:"r2", sub:"BikeWale", flair:"Review Site", hot:true,
-    title:"Electric Scooters in India",
-    excerpt:"Click to read — BikeWale",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikewale.com/electric-scooters/",
-    _icon:"", _color:"#f97316"
-  },
-  {
-    id:"r3", sub:"ZigWheels", flair:"Review Site", hot:true,
-    title:"New Electric Scooters",
-    excerpt:"Click to read — ZigWheels",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.zigwheels.com/newbikes/electric-scooters",
-    _icon:"", _color:"#f59e0b"
-  },
-  {
-    id:"r4", sub:"Tata AIG", flair:"Guide", hot:true,
-    title:"Top Electric Scooters in India",
-    excerpt:"Click to read — Tata AIG",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.tataaig.com/knowledge-center/two-wheeler-insurance/top-electric-scooters-in-india",
-    _icon:"", _color:"#16a663"
-  },
-  {
-    id:"r5", sub:"Bajaj Finserv", flair:"Guide", hot:true,
-    title:"Top 10 Electric Scooters",
-    excerpt:"Click to read — Bajaj Finserv",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bajajfinserv.in/top-10-electric-scooters",
-    _icon:"", _color:"#16a663"
-  },
-  {
-    id:"r6", sub:"OLX Blog", flair:"Guide", hot:false,
-    title:"EV Scooter Brands in India",
-    excerpt:"Click to read — OLX Blog",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.olx.in/blog/bikes/ev-scooter-brands-in-india/",
-    _icon:"", _color:"#f59e0b"
-  },
-  {
-    id:"r7", sub:"DriveSpark", flair:"News", hot:true,
-    title:"Best Electric Scooters in India 2025",
-    excerpt:"Click to read — DriveSpark",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.drivespark.com/two-wheelers/2025/best-electric-scooters-in-india-in-2025-budget-performance-premium-family-segment-080080.html",
-    _icon:"", _color:"#0ea5e9"
-  },
-  {
-    id:"r8", sub:"BikeAdvice", flair:"Guide", hot:true,
-    title:"Top 5 Electric Scooters 2025",
-    excerpt:"Click to read — BikeAdvice",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://bikeadvice.in/top-5-electric-scooters-launched-in-2025-in-india/",
-    _icon:"", _color:"#8b5cf6"
-  },
-  {
-    id:"r9", sub:"Gyroor", flair:"Guide", hot:false,
-    title:"Best Electric Scooters Guide",
-    excerpt:"Click to read — Gyroor",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://gyroorboard.com/blogs/learn-with-gyroor/best-electric-scooters-india-2025-comparison-top-picks-and-buying-guide",
-    _icon:"", _color:"#6366f1"
-  },
-  {
-    id:"r10", sub:"ErideHero", flair:"Guide", hot:false,
-    title:"Best Electric Scooters",
-    excerpt:"Click to read — ErideHero",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://eridehero.com/best-electric-scooters/",
-    _icon:"", _color:"#10b981"
-  },
-  {
-    id:"r11", sub:"BikeDekho", flair:"Review Site", hot:false,
-    title:"Compare Scooters Tool",
-    excerpt:"Click to read — BikeDekho",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikedekho.com/compare-scooters",
-    _icon:"", _color:"#ef4444"
-  },
-  {
-    id:"r12", sub:"BikeWale", flair:"Review Site", hot:false,
-    title:"Compare Bikes Tool",
-    excerpt:"Click to read — BikeWale",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikewale.com/compare-bikes/",
-    _icon:"", _color:"#f97316"
-  },
-  {
-    id:"r13", sub:"ZigWheels", flair:"Review Site", hot:false,
-    title:"Bike Comparison Tool",
-    excerpt:"Click to read — ZigWheels",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.zigwheels.com/bike-comparison/",
-    _icon:"", _color:"#f59e0b"
-  },
-  {
-    id:"r14", sub:"CarandBike", flair:"Review Site", hot:false,
-    title:"Compare Bikes",
-    excerpt:"Click to read — CarandBike",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.carandbike.com/compare-bikes",
-    _icon:"", _color:"#64748b"
-  },
-  {
-    id:"r15", sub:"Autocar India", flair:"Expert Review", hot:true,
-    title:"Bike Reviews",
-    excerpt:"Click to read — Autocar India",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.autocarindia.com/bike-reviews",
-    _icon:"", _color:"#2563eb"
-  },
-  {
-    id:"r16", sub:"YouTube", flair:"Video", hot:true,
-    title:"Ola vs Ather Comparison",
-    excerpt:"Click to read — YouTube",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.youtube.com/watch?v=8-Y49g_Uhfc",
-    _icon:"▶️", _color:"#ff0000"
-  },
-  {
-    id:"r17", sub:"YouTube", flair:"Video", hot:true,
-    title:"EV Scooter Comparison India",
-    excerpt:"Click to read — YouTube",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.youtube.com/watch?v=fdWK8aDf5Ds",
-    _icon:"▶️", _color:"#ff0000"
-  },
-  {
-    id:"r18", sub:"YouTube", flair:"Video", hot:true,
-    title:"Best EV Scooters India",
-    excerpt:"Click to read — YouTube",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.youtube.com/watch?v=3oBkoYUiyfs",
-    _icon:"▶️", _color:"#ff0000"
-  },
-  {
-    id:"r19", sub:"Reddit (r/indianbikes)", flair:"Community", hot:true,
-    title:"Which EV scooter to buy",
-    excerpt:"Click to read — Reddit (r/indianbikes)",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/indianbikes/comments/1hjs42r/which_ev_scooter_to_buy_in_india/",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r20", sub:"Reddit (r/indianbikes)", flair:"Community", hot:true,
-    title:"Best scooter performance India",
-    excerpt:"Click to read — Reddit (r/indianbikes)",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/indianbikes/comments/1nqzaoe/guide_me_for_buying_the_best_scooter_performance/",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r21", sub:"Reddit", flair:"Community", hot:false,
-    title:"Electric Vehicles Discussion",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/electricvehicles/",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r22", sub:"Reddit", flair:"Community", hot:false,
-    title:"Electric Scooters Discussion",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/ElectricScooters/",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r23", sub:"Reddit", flair:"Community", hot:false,
-    title:"EV Scooter India Search",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/india/search/?q=ev%20scooter",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r24", sub:"Reddit", flair:"Community", hot:false,
-    title:"Cars India EV Discussions",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/r/CarsIndia/",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r25", sub:"Reddit", flair:"Community", hot:false,
-    title:"Ola S1 Pro Reviews",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/search/?q=ola%20s1%20pro%20review",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r26", sub:"Reddit", flair:"Community", hot:false,
-    title:"Ather 450X Reviews",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/search/?q=ather%20450x%20review",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r27", sub:"Reddit", flair:"Community", hot:false,
-    title:"TVS iQube Reviews",
-    excerpt:"Click to read — Reddit",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reddit.com/search/?q=tvs%20iqube%20review",
-    _icon:"", _color:"#ff4500"
-  },
-  {
-    id:"r28", sub:"Facebook", flair:"Community", hot:false,
-    title:"EV India Group Discussion",
-    excerpt:"Click to read — Facebook",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.facebook.com/groups/662724451304068/posts/1788073718769130/",
-    _icon:"", _color:"#1877f2"
-  },
-  {
-    id:"r29", sub:"Team-BHP", flair:"Community", hot:true,
-    title:"Motorbike Discussions",
-    excerpt:"Click to read — Team-BHP",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.team-bhp.com/forum/motorbikes/",
-    _icon:"", _color:"#c0392b"
-  },
-  {
-    id:"r30", sub:"Quora", flair:"Community", hot:false,
-    title:"Best Electric Scooter India",
-    excerpt:"Click to read — Quora",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.quora.com/Which-electric-scooter-is-best-in-India",
-    _icon:"", _color:"#b92b27"
-  },
-  {
-    id:"r31", sub:"Quora", flair:"Community", hot:false,
-    title:"Is Ola S1 Pro worth buying",
-    excerpt:"Click to read — Quora",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.quora.com/Is-Ola-S1-Pro-worth-buying",
-    _icon:"", _color:"#b92b27"
-  },
-  {
-    id:"r32", sub:"Quora", flair:"Community", hot:false,
-    title:"Ather vs Ola Comparison",
-    excerpt:"Click to read — Quora",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.quora.com/Ather-450X-vs-Ola-S1-Pro",
-    _icon:"", _color:"#b92b27"
-  },
-  {
-    id:"r33", sub:"Facebook", flair:"Community", hot:false,
-    title:"Electric Vehicles India Group",
-    excerpt:"Click to read — Facebook",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.facebook.com/groups/electricvehiclesindia",
-    _icon:"", _color:"#1877f2"
-  },
-  {
-    id:"r34", sub:"Facebook", flair:"Community", hot:false,
-    title:"EV Owners India Group",
-    excerpt:"Click to read — Facebook",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.facebook.com/groups/evownersindia",
-    _icon:"", _color:"#1877f2"
-  },
-  {
-    id:"r35", sub:"Car and Driver", flair:"Expert Review", hot:false,
-    title:"Best Electric Scooters Tested",
-    excerpt:"Click to read — Car and Driver",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.caranddriver.com/car-accessories/g62530668/best-electric-scooters-tested/",
-    _icon:"", _color:"#374151"
-  },
-  {
-    id:"r36", sub:"Autocar India", flair:"Expert Review", hot:false,
-    title:"Bike Reviews Section",
-    excerpt:"Click to read — Autocar India",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.autocarindia.com/bike-reviews",
-    _icon:"", _color:"#2563eb"
-  },
-  {
-    id:"r37", sub:"Overdrive", flair:"Expert Review", hot:false,
-    title:"EV Reviews",
-    excerpt:"Click to read — Overdrive",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.overdrive.in/reviews/",
-    _icon:"", _color:"#7c3aed"
-  },
-  {
-    id:"r38", sub:"ZigWheels", flair:"Review Site", hot:false,
-    title:"Scooter Reviews",
-    excerpt:"Click to read — ZigWheels",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.zigwheels.com/reviews",
-    _icon:"", _color:"#f59e0b"
-  },
-  {
-    id:"r39", sub:"BikeDekho", flair:"Review Site", hot:false,
-    title:"Scooter Reviews",
-    excerpt:"Click to read — BikeDekho",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikedekho.com/reviews",
-    _icon:"", _color:"#ef4444"
-  },
-  {
-    id:"r40", sub:"BikeWale", flair:"Review Site", hot:false,
-    title:"Scooter Reviews",
-    excerpt:"Click to read — BikeWale",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.bikewale.com/reviews/",
-    _icon:"", _color:"#f97316"
-  },
-  {
-    id:"r41", sub:"Times of India", flair:"News", hot:false,
-    title:"Auto News",
-    excerpt:"Click to read — Times of India",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://timesofindia.indiatimes.com/auto",
-    _icon:"", _color:"#dc2626"
-  },
-  {
-    id:"r42", sub:"Reuters", flair:"News", hot:false,
-    title:"EV Industry News",
-    excerpt:"Click to read — Reuters",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.reuters.com/business/autos-transportation/",
-    _icon:"", _color:"#f59e0b"
-  },
-  {
-    id:"r43", sub:"Economic Times", flair:"News", hot:false,
-    title:"Auto Industry News",
-    excerpt:"Click to read — Economic Times",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://economictimes.indiatimes.com/industry/auto",
-    _icon:"", _color:"#1e40af"
-  },
-  {
-    id:"r44", sub:"DriveSpark", flair:"News", hot:false,
-    title:"EV News & Reviews",
-    excerpt:"Click to read — DriveSpark",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.drivespark.com/",
-    _icon:"", _color:"#0ea5e9"
-  },
-  {
-    id:"r45", sub:"Financial Express", flair:"News", hot:false,
-    title:"Auto Section",
-    excerpt:"Click to read — Financial Express",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.financialexpress.com/auto/",
-    _icon:"", _color:"#0f766e"
-  },
-  {
-    id:"r46", sub:"Times of India", flair:"News", hot:true,
-    title:"Simple One Review",
-    excerpt:"Click to read — Times of India",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://timesofindia.indiatimes.com/auto/bikes/simple-one-gen-2-first-ride-review-small-smart-changes/articleshow/128378955.cms",
-    _icon:"", _color:"#dc2626"
-  },
-  {
-    id:"r47", sub:"Times of India", flair:"News", hot:true,
-    title:"Bajaj Chetak Launch",
-    excerpt:"Click to read — Times of India",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://timesofindia.indiatimes.com/auto/electric-bikes/bajaj-chetak-3001-launched-at-rs-99990-range-features-more/articleshow/121906304.cms",
-    _icon:"", _color:"#dc2626"
-  },
-  {
-    id:"r48", sub:"Bajaj", flair:"Official", hot:false,
-    title:"Chetak Official Website",
-    excerpt:"Click to read — Bajaj",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.chetak.com/",
-    _icon:"", _color:"#7c3aed"
-  },
-  {
-    id:"r49", sub:"Ola Electric", flair:"Official", hot:true,
-    title:"Official Website",
-    excerpt:"Click to read — Ola Electric",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.olaelectric.com/",
-    _icon:"", _color:"#16a663"
-  },
-  {
-    id:"r50", sub:"Ather Energy", flair:"Official", hot:true,
-    title:"Official Website",
-    excerpt:"Click to read — Ather Energy",
-    votes:"0", comments:"0", daysAgo:0,
-    url:"https://www.atherenergy.com/",
-    _icon:"", _color:"#2563eb"
-  }
-];
-
-// ── Render YT Grid ──────────────────────────────────────
-function fmtViews(n){
-  if(!n) return '';
-  const num = parseFloat(n.replace(/[KMB]/,''));
-  if(n.includes('M')) return (num).toFixed(1)+'M views';
-  if(n.includes('K')) return (num).toFixed(0)+'K views';
-  return n+' views';
-}
-
-let activeYTFilter = 'all';
-let ytShown = 12;
+const SV=(p)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ICN={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg>',out:SV('<path d="M7 17L17 7M9 7h8v8"/>'),x:SV('<path d="M6 6l12 12M18 6L6 18"/>'),
+  chat:SV('<path d="M4 5h16v11H9l-5 4z"/>'),arrow:SV('<path d="M5 12h14M13 6l6 6-6 6"/>'),compare:SV('<rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/>'),
+  instagram:SV('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>'),iqube:SV('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>'),
+  youtube:SV('<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'),facebook:SV('<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/>'),
+  x:SV('<path d="M5 5l14 14M19 5L5 19"/>'),linkedin:SV('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>')};
 const MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtDay=iso=>{if(!iso)return '';const [y,m,d]=iso.slice(0,10).split('-').map(Number);return `${d} ${MONS[m-1]} ${y}`;};
-/* Every video ever added stays in the archive. Newest first, stable order. */
+const fmtMon=iso=>{if(!iso)return '';const [y,m]=iso.slice(0,10).split('-').map(Number);return `${MONS[m-1]} ${y}`;};
+const fmtDur=s=>s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'';
+const fmtV=n=>!n?'':n>=100000?`${(n/100000).toFixed(1).replace(/\.0$/,'')} lakh views`:`${n.toLocaleString('en-IN')} views`;
+const TYPE={review:'Review',comparison:'Comparison',launch:'Launch'};
+const esc=s=>String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+
+/* Every video ever added stays in the archive (data/trending.json). */
 function archiveVideos(){
-  return TRENDING.videos.filter(v=>!v.hidden).sort((a,b)=>((b.published||b.added)||'').localeCompare((a.published||a.added)||'')).map(v=>({
+  const seen=new Set();
+  return TRENDING.videos.filter(v=>!v.hidden).map(v=>({
     ...v, url:'https://www.youtube.com/watch?v='+v.videoId,
     thumb:v.thumb||'https://i.ytimg.com/vi/'+v.videoId+'/hqdefault.jpg',
     brand:v.brandId||'other'
   }));
 }
-function renderYT(filter='all'){
-  const grid = document.getElementById('ytGrid');
-  const all = archiveVideos();
-  const filtered = filter==='all' ? all : all.filter(v=>v.brand===filter || (filter==='ola'&&v.brand==='ola-electric') || (filter==='ather'&&v.brand==='ather-energy') || (filter==='tvs'&&v.brand==='tvs-motor') || (filter==='bajaj'&&v.brand==='bajaj-chetak') || (filter==='hero'&&v.brand==='hero-vida'));
-  grid.innerHTML = filtered.slice(0, ytShown).map(v=>`
-    <a href="${v.url}" target="_blank" rel="noopener noreferrer" class="yt-card" data-brand="${v.brand}" data-out="video">
-      <div class="yt-thumb">
-        <img translate="no" src="${v.thumb}" alt="${v.title}" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.videoId}/hqdefault.jpg'"/>
-        <div class="yt-play"><div class="yt-play-btn">▶</div></div>
-        ${v.published?`<div class="yt-duration">${fmtDay(v.published)}</div>`:""}
-      </div>
-      <div class="yt-body">
-        <div class="yt-creator" translate="no"><div class="yt-creator-name">${v.channel||'YouTube'}</div></div>
-        <div class="yt-title" translate="no">${v.title}</div>
-      </div>
-    </a>`).join('');
-  const more=document.getElementById('ytMore');
-  if(more) more.style.display = filtered.length > ytShown ? '' : 'none';
-}
-function moreYT(){ ytShown += 12; renderYT(activeYTFilter); }
+const VIDS=archiveVideos();
+let activeYTFilter='all', ytType='all', ytSort='views', ytShown=12;
+const brandName=id=>{const b=(typeof BRANDS_DB!=='undefined'?BRANDS_DB:[]).find(x=>x.id===id);return b?(b.shortName||b.short||b.name):id;};
 
-function filterYT(filter, btn){
-  activeYTFilter = filter; ytShown = 12;
-  document.querySelectorAll('#ytFilter .scooter-filter-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  renderYT(filter);
+function cardHTML(v,cls){
+  return `<a href="${v.url}" target="_blank" rel="noopener noreferrer" class="${cls}" data-brand="${v.brand}" data-out="video" data-vid="${v.videoId}" data-model="${v.modelId||''}">
+    <span class="tr-th"><img translate="no" src="${v.thumb}" alt="${esc(v.title)}" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.videoId}/hqdefault.jpg'"/><span class="tr-play">${ICN.play}</span>${v.durationSec?`<span class="tr-dur">${fmtDur(v.durationSec)}</span>`:''}</span>`;
+}
+function vlist(){
+  let l=VIDS.filter(v=>(activeYTFilter==='all'||v.brand===activeYTFilter)&&(ytType==='all'||v.type===ytType));
+  return l.sort(ytSort==='views'?(a,b)=>(b.views||0)-(a.views||0):(a,b)=>((b.published||b.added)||'').localeCompare((a.published||a.added)||''));
+}
+function renderYT(){
+  const all=vlist(), top=[...VIDS.filter(v=>activeYTFilter==='all'||v.brand===activeYTFilter)].sort((a,b)=>(b.views||0)-(a.views||0))[0];
+  document.getElementById('trFeat').innerHTML=top?cardHTML(top,'tr-feat yt-card-feat')+`<span class="tr-feat-b"><span class="tr-pills"><span class="tr-pill">Most watched</span>${TYPE[top.type]?`<span class="tr-pill">${TYPE[top.type]}</span>`:''}</span> <span class="tr-feat-t" translate="no">${top.title}</span> <span class="tr-by"><span translate="no">${top.channel||'YouTube'}</span>${top.views?' · '+fmtV(top.views):''}${top.published?' · '+fmtMon(top.published):''}</span> <span class="tr-watch">${ICN.play}Watch</span></span></a>`:'';
+  const list=all.filter(v=>v!==top);
+  document.getElementById('ytGrid').innerHTML=list.slice(0,ytShown).map(v=>cardHTML(v,'yt-card')+`<span class="yt-body"><span class="yt-title" translate="no">${v.title}</span> <span class="tr-by"><span translate="no">${v.channel||'YouTube'}</span>${v.views?' · '+fmtV(v.views):''}${v.published?' · '+fmtMon(v.published):''}</span>${TYPE[v.type]?`<span class="tr-pill">${TYPE[v.type]}</span>`:''}</span></a>`).join('');
+  document.getElementById('ytMore').style.display=list.length>ytShown?'':'none';
+}
+function moreYT(){ ytShown+=12; renderYT(); }
+function filterYT(filter,btn){
+  activeYTFilter=filter; ytShown=12;
+  document.querySelectorAll('#ytFilter .tr-bc').forEach(b=>b.classList.toggle('on',b===btn));
+  renderYT();
 }
 
-// ── Render Reddit ───────────────────────────────────────
+/* a tapped video plays at the top of the page, with the scooter it is about */
+function playVideo(vid){
+  const v=VIDS.find(x=>x.videoId===vid); if(!v) return;
+  const s=v.modelId&&SCOOTERS_DB.find(x=>x.id===v.modelId);
+  const next=vlist().filter(x=>x.videoId!==vid).slice(0,2);
+  const p=document.getElementById('trPlayer');
+  p.innerHTML=`<div><div class="tr-frame"><button type="button" class="tr-x" aria-label="Close video" onclick="closeVideo()">${ICN.x}</button><iframe src="https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0&playsinline=1" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <div><div class="tr-pt" translate="no">${v.title}</div><div class="tr-pt-by"><span translate="no">${v.channel||'YouTube'}</span>${v.views?' · '+fmtV(v.views):''} · <a href="${v.url}" target="_blank" rel="noopener noreferrer" data-out="video" data-brand="${v.brand}">plays from YouTube</a></div></div></div>
+    <div class="tr-side">${s?`<span class="tr-kick">In this video</span><div class="tr-inv"><a class="tr-inv-top" href="/scooters/${s.id}"><img src="${s.cardImg}" alt="${esc(s.name)}"/><span>${s.brand}<b translate="no">${s.name}</b><strong>${s.priceDisplay}</strong></span></a>
+      <div class="tr-inv-st"><span><b>${String(s.realRange||s.range||'').replace(/\s*km$/,'').replace(/[–—]/,' to ')}</b>km ${rrShort(s).toLowerCase()}</span> <span><b>${String(s.speed||'').replace(/\s*km\/h/,'')}</b>km/h</span> <span><b>${s.bootSpace||''}</b>boot</span></div>
+      <div class="tr-inv-a"><button type="button" class="rd-btn-green" onclick="swOpenLead('${s.brandSlug}','${s.id}')">Get best price</button><button type="button" class="tr-cmp" onclick="addToCompare('${s.id}',event)">+ Compare</button></div></div>`:''}
+      ${next.length?`<span class="tr-next">Up next</span><div class="yt-grid">${next.map(n=>cardHTML(n,'yt-card')+`<span class="yt-body"><span class="yt-title" translate="no">${n.title}</span> <span class="tr-by">${n.channel||'YouTube'}${n.views?' · '+fmtV(n.views):''}</span>${TYPE[n.type]?`<span class="tr-pill">${TYPE[n.type]}</span>`:''}</span></a>`).join('')}</div>`:''}</div>`;
+  p.hidden=false; document.getElementById('trFeat').hidden=true;
+  window.scrollTo({top:p.getBoundingClientRect().top+scrollY-90,behavior:'smooth'});
+  try{window.gtag&&gtag('event','video_play',{video_id:vid,model:v.modelId||'',brand:v.brand,place:'trending'});}catch(e){}
+}
+function closeVideo(){ const p=document.getElementById('trPlayer'); p.hidden=true; p.innerHTML=''; document.getElementById('trFeat').hidden=false; }
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[data-vid]');
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey) return;
+  e.preventDefault(); playVideo(a.dataset.vid); // outbound_click (link_type video) is still sent by outbound.js
+});
+
+// ── News and Read first: the articles archive, newest first ──
+const TOPIC={subsidy:'Subsidy',sales:'Sales',launch:'Launch',community:'Owners',review:'Review',news:'News',guide:'Guide',official:'Official'};
+const ARTS=[...TRENDING.articles].sort((a,b)=>((b.published||b.added)||'').localeCompare((a.published||a.added)||''));
+let newsTopic='all', newsShown=30;
+function renderNews(){
+  const items=ARTS.filter(p=>p.topic!=='community'&&(newsTopic==='all'||p.topic===newsTopic));
+  document.getElementById('newsList').innerHTML=items.map((p,i)=>`<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="tr-nrow reddit-card" data-out="article"${i>=newsShown?' hidden':''}>
+      <span><span class="tr-nmeta"><span class="tr-pill">${TOPIC[p.topic]||'News'}</span> <span translate="no">${p.source}</span>${p.published?`<span>· ${fmtDay(p.published)}</span>`:''}</span> <span class="tr-ntitle">${p.title}</span>  <span class="tr-ron">Read on <span translate="no">${p.source}</span></span></span><i class="tr-go">${ICN.out}</i></a>`).join('');
+  document.getElementById('newsMore').hidden=items.length<=newsShown;
+}
 function renderReddit(){
-  const list = document.getElementById('redditList');
-  const TOPIC = {subsidy:['Subsidy','#16a663',''],sales:['Sales','#2563eb',''],launch:['Launch','#f59e0b',''],community:['Owners','#ff4500',''],review:['Review','#7c3aed',''],news:['News','#0ea5e9',''],guide:['Guide','#0b7a45',''],official:['Official','#24292f','']};
-  const items=[...TRENDING.articles].sort((a,b)=>((b.published||b.added)||'').localeCompare((a.published||a.added)||''));
-  list.innerHTML = items.map(p=>{
-    const [label,col,icon]=TOPIC[p.topic]||TOPIC.news;
-    return `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="reddit-card" data-out="article">
-      <div class="reddit-top">
-        <div style="flex-shrink:0;width:40px;height:40px;border-radius:10px;background:${col}18;border:1px solid ${col}30;display:flex;align-items:center;justify-content:center;font-size:18px;margin-top:2px">${icon}</div>
-        <div class="reddit-content">
-          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px">
-            <span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:4px;background:${col};color:#fff">${label}</span>
-            <span style="font-size:11px;font-weight:700;color:${col}" translate="no">${p.source}</span>
-            ${p.published?`<span style="font-size:11px;color:var(--ink-4)">${fmtDay(p.published)}</span>`:''}
-          </div>
-          <div class="reddit-title">${p.title}</div>
-          <div style="margin-top:8px;font-size:11px;color:var(--ink-4)">↗ Read on ${p.source}</div>
-        </div>
-      </div>
-    </a>`;
-  }).join('');
+  document.getElementById('redditList').innerHTML=ARTS.filter(p=>p.topic==='community').map(p=>`<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="tr-rrow reddit-card" data-out="article"><i>${ICN.chat}</i><span>${p.title}<small translate="no">${p.source} · Owner threads</small></span>${ICN.out}</a>`).join('');
 }
 
-// ── Render Social ───────────────────────────────────────
-const PLATFORM_ICONS = {instagram:'',twitter:'',youtube:'▶',linkedin:''};
-const PLATFORM_CLASSES = {instagram:'sp-instagram',twitter:'sp-twitter',youtube:'sp-youtube',linkedin:'sp-linkedin'};
-
+// ── Brand socials: brands as story circles, one brand open at a time (all stay in the page) ──
+const NETS=[['instagram','Instagram'],['iqube','iQube Instagram'],['youtube','YouTube'],['x','X'],['facebook','Facebook'],['linkedin','LinkedIn']];
 function renderSocial(){
-  const container = document.getElementById('socialBrands');
-  const NETS = [['instagram','Instagram'],['iqube','iQube Instagram'],['youtube','YouTube'],['facebook','Facebook'],['x','X'],['linkedin','LinkedIn']];
-  const list = (typeof BRAND_SOCIALS!=='undefined' && BRAND_SOCIALS) || [];
-  container.innerHTML = list.map(b => `
-    <div class="soc-card">
-      <a class="soc-shot" href="${b.links.instagram||Object.values(b.links)[0]}" target="_blank" rel="noopener noreferrer" data-out="social" data-brand="${b.brandId}">
-        <img src="${b.img}" alt="${b.name} on Instagram" loading="lazy"/>
-      </a>
-      <div class="soc-body">
-        <div class="soc-head">${typeof brandLogoHTML==='function'?brandLogoHTML(b.brandId,32):''}<div><div class="soc-name" translate="no">${b.name}</div><div class="soc-handle" translate="no">${b.handle}</div></div></div>
-        <div class="soc-links">${NETS.filter(([k])=>b.links[k]).map(([k,label])=>`<a class="soc-pill soc-${k}" href="${b.links[k]}" target="_blank" rel="noopener noreferrer" data-out="social" data-brand="${b.brandId}" translate="no">${label}</a>`).join('')}</div>
-      </div>
-    </div>`).join('');
+  const list=(typeof BRAND_SOCIALS!=='undefined'&&BRAND_SOCIALS)||[];
+  const bare=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+  document.getElementById('socialStories').innerHTML=list.map((b,i)=>`<button type="button" class="tr-bc${i===0?' on':''}" data-b="${b.brandId}"><span>${brandLogoHTML(b.brandId,54)}</span> <small translate="no">${brandName(b.brandId)}</small></button>`).join('');
+  document.getElementById('socialBrands').innerHTML=list.map((b,i)=>{
+    const n=SCOOTERS_DB.filter(s=>s.brandSlug===b.brandId).length, main=b.links.instagram||Object.values(b.links)[0];
+    return `<div class="soc-card" data-b="${b.brandId}"${i?' hidden':''}>
+      <a class="soc-shot" href="${main}" target="_blank" rel="noopener noreferrer" data-out="social" data-brand="${b.brandId}"><img src="${b.img}" alt="${esc(b.name)} on Instagram" loading="lazy"/>
+        <span class="soc-head"><span>${brandLogoHTML(b.brandId,44)}</span> <span><span class="soc-name" translate="no">${b.name}</span><br><span class="soc-handle" translate="no">${b.handle}</span></span></span></a>
+      <div class="soc-links">
+        ${b.links.instagram?`<a class="soc-follow" style="margin:14px 16px 2px;align-self:flex-start" href="${b.links.instagram}" target="_blank" rel="noopener noreferrer" data-out="social" data-brand="${b.brandId}">${ICN.instagram}Follow</a>`:''}
+        ${NETS.filter(([k])=>b.links[k]).map(([k,label])=>`<a class="soc-row soc-pill soc-${k}" href="${b.links[k]}" target="_blank" rel="noopener noreferrer" data-out="social" data-brand="${b.brandId}"><i>${ICN[k]}</i><span translate="no">${label}<small>${bare(b.links[k])}</small></span>${ICN.out}</a>`).join('')}
+        ${n?`<a class="soc-row soc-models" href="/brands/${b.brandId}"><i>${ICN.compare}</i><span>${n} ${brandName(b.brandId)} models<small>Prices and specs on EScooterwale</small></span>${ICN.arrow}</a>`:''}
+      </div></div>`;}).join('');
+  document.getElementById('socialStories').addEventListener('click',e=>{const c=e.target.closest('.tr-bc');if(!c)return;
+    document.querySelectorAll('#socialStories .tr-bc').forEach(x=>x.classList.toggle('on',x===c));
+    document.querySelectorAll('#socialBrands .soc-card').forEach(x=>x.hidden=x.dataset.b!==c.dataset.b);});
 }
 
-// ── Tab Switching// ── Tab Switching// ── Tab Switching ───────────────────────────────────────
+// ── Tabs (also from the address: #news, #read, #socials) ──
 function switchTab(tab, btn){
-  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b===btn));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('on',b===btn));
   document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
-  btn.classList.add('active');
   document.getElementById('tab-'+tab).classList.add('active');
 }
 
-// ── Init ────────────────────────────────────────────────
+// ── Init ──
 document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('navMount').innerHTML = navHTML('trending');
   document.getElementById('footerMount').innerHTML = footerHTML();
   document.getElementById('compareTrayMount').innerHTML = compareTrayHTML();
-  renderYT('all');
+  const ver=TRENDING.videos.map(v=>v.verified).filter(Boolean).sort().pop();
+  document.getElementById('trMeta').textContent=`${VIDS.length.toLocaleString('en-IN')} videos${ver?' · checked '+fmtDay(ver).replace(/ \d{4}$/,''):''}`;
+  const withVids=[...new Set(VIDS.map(v=>v.brand))];
+  const brands=(typeof BRANDS_DB!=='undefined'?BRANDS_DB:[]).filter(b=>withVids.includes(b.id));
+  document.getElementById('ytFilter').innerHTML=`<button type="button" class="tr-bc on" onclick="filterYT('all',this)"><span>All</span> <small>All</small></button>`+brands.map(b=>`<button type="button" class="tr-bc" onclick="filterYT('${b.id}',this)"><span>${brandLogoHTML(b.id,54)}</span> <small translate="no">${brandName(b.id)}</small></button>`).join('');
+  document.getElementById('ytTypes').addEventListener('click',e=>{const t=e.target.closest('.tr-type');if(!t)return;document.querySelectorAll('.tr-type').forEach(x=>x.classList.toggle('on',x===t));ytType=t.dataset.t;ytShown=12;renderYT();});
+  document.getElementById('ytSort').addEventListener('change',e=>{ytSort=e.target.value;ytShown=12;renderYT();});
+  const tps=[...new Set(ARTS.filter(p=>p.topic!=='community').map(p=>p.topic))];
+  document.getElementById('newsTopics').innerHTML=`<button type="button" class="tr-topic on" data-t="all">All</button>`+tps.map(t=>`<button type="button" class="tr-topic" data-t="${t}">${TOPIC[t]||t}</button>`).join('');
+  document.getElementById('newsTopics').addEventListener('click',e=>{const t=e.target.closest('.tr-topic');if(!t)return;document.querySelectorAll('.tr-topic').forEach(x=>x.classList.toggle('on',x===t));newsTopic=t.dataset.t;newsShown=30;renderNews();});
+  document.getElementById('newsMore').addEventListener('click',()=>{newsShown+=30;renderNews();});
+  renderYT();
+  renderNews();
   renderReddit();
   renderSocial();
+  const h={'#news':'news','#read':'reddit','#socials':'social','#videos':'youtube'}[location.hash];
+  if(h) switchTab(h,document.querySelector(`.tab-btn[data-tab="${h}"]`));
 });
 </script>
 </body>

@@ -574,24 +574,12 @@ const band = (label, lo, hi) => {
   const cheapest = list[0], best = [...list].sort((a, b) => b.score - a.score)[0];
   return `  <h3>${label} <span style="font-weight:500;color:var(--ink-3);font-size:15px">(${list.length} models)</span></h3>
   <p>Cheapest is the <a href="/scooters/${cheapest.id}">${cheapest.brand} ${cheapest.name}</a> at ${inr(cheapest.price)}. Highest ScootScore in this band is the <a href="/scooters/${best.id}">${best.brand} ${best.name}</a> at ${best.score}/10, ${inr(best.price)}.</p>
-  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range (${s.realRangeEstimated ? 'estimated' : 'tested by us'}), ScootScore ${s.score}</li>`).join('')}</ul>`;
+  <ul>${list.map(s => `<li><a href="/scooters/${s.id}">${s.fullName}</a> — ${inr(s.price)} ex-showroom, ${s.realRange} real range, ScootScore ${s.score}</li>`).join('')}</ul>`;
 };
 
-page({
-  file: 'electric-scooter-price.html',
-  canon: '/electric-scooter-price',
-  // search terms that bring people here (Search Console, Oct 2026): ev scooter price, electric scooty price,
-  // electric scooter price in india, electric two wheeler price, cheapest / lowest price, charging scooty price
-  // Dec 2026 (Search Console: "electric scooter price" and "electric scooty price" at position 9 with 0.4% clicks):
-  // the month, the model count and the starting price in the title
-  title: `Electric Scooter Price List ${MONTH_YEAR}: All ${SCOOTERS_DB.length} Models from ${inr(byPrice[0].price)} | EScooterwale`,
-  desc: `Electric scooter (EV scooty) price list for India: all ${SCOOTERS_DB.length} models from ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom, with on-road price for your city, EMI, real range and subsidy. Updated every week.`,
-  eyebrow: 'Price List',
-  crumb: 'Electric scooter prices',
-  h1: `EV scooter price in India 2026: all ${SCOOTERS_DB.length} electric scooter and scooty prices`,
-  standfirst: `The price of every electric scooter (EV scooty) on sale in India: ex-showroom, estimated on-road, EMI, real-world range and the central subsidy. Prices run from ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)}.`,
-  readTime: '8 min read',
-  schema: { '@context': 'https://schema.org', '@graph': [
+// Redesign 2026: the price page has its own layout (tools/build-price.js, boards Price1 to Price6 and DPrice);
+// the schema stays here with the price data it is built from.
+const PRICE_SCHEMA = { '@context': 'https://schema.org', '@graph': [
     ORG,
     crumbs([{ name: 'Home', url: `${BASE}/` }, { name: 'Electric scooter prices' }]),
     article('/electric-scooter-price', `Electric scooter price in India 2026: all ${SCOOTERS_DB.length} models`,
@@ -630,91 +618,8 @@ page({
       ['What is the lowest price electric scooter?',
        `The lowest price electric scooter we track is the ${byPrice[0].fullName} at ${inr(byPrice[0].price)}. The lowest priced full-speed scooter (above 25 km/h) is the ${fullSpeed[0].fullName} at ${inr(fullSpeed[0].price)}.`]
     ])
-  ]},
-  body: `
-  ${priceGlanceHTML()}
-  ${under1LakhHTML()}
-
-  <div class="callout-box green">
-    <h4>The short answer</h4>
-    <p style="margin:0;font-size:15px">EV scooter prices in India run from <strong>${inr(byPrice[0].price)}</strong> (${byPrice[0].fullName}) to <strong>${inr(byPrice[byPrice.length-1].price)}</strong> (${byPrice[byPrice.length-1].fullName}) ex-showroom. The lowest price full-speed electric scooter is the ${fullSpeed[0].fullName} at ${inr(fullSpeed[0].price)}. The mainstream band is ₹90,000 to ₹1.5 lakh. On-road adds roughly 8 to 10%, less than for petrol scooters because registration fees are waived nationwide and many states also waive road tax. Most eligible scooters get <strong>₹5,000 off</strong> via PM E-DRIVE.</p>
-  </div>
-
-  <h2>Full price list, cheapest first</h2>
-  <p>All ${SCOOTERS_DB.length} models we track, with ex-showroom price, our estimated on-road price in the cheapest of our cities (pick a city on any model page for yours), the starting EMI, battery size, our measured or estimated real-world range, and the central subsidy each attracts.</p>
-  <div style="overflow-x:auto">
-  <table class="subsidy-table">
-    <thead><tr><th>Model</th><th>Ex-showroom</th><th>On-road from (est.)</th><th>EMI from</th><th>Battery</th><th>Real range</th><th>Subsidy</th></tr></thead>
-    <tbody>
-${priceRows}
-    </tbody>
-  </table>
-  </div>
-  <p style="font-size:13px;color:var(--ink-4)">On-road prices are estimates and vary by state depending on road tax and insurance. Real-world range is our own figure and is consistently lower than the manufacturer IDC claim. See the <a href="/guide-real-range">real range test</a> for how we measure it.</p>
-
-  ${cityOnroadHTML()}
-
-  <h2>Prices by budget</h2>
-${band('Under ₹80,000', 0, 80000)}
-${band('₹80,000 to ₹1 lakh', 80000, 100000)}
-${band('₹1 lakh to ₹1.25 lakh', 100000, 125000)}
-${band('₹1.25 lakh to ₹1.5 lakh', 125000, 150000)}
-${band('Above ₹1.5 lakh', 150000, 99999999)}
-
-  <div class="callout-box">
-    <h4>The price you pay is not the price advertised</h4>
-    <p style="margin:0;font-size:14px">Three things move the number between the advertisement and your invoice. <strong>The central subsidy</strong> takes ₹5,000 off most eligible scooters at the point of sale. <strong>State subsidies</strong> can take up to ₹30,000 more off in Delhi, ₹10,000 in Maharashtra, Madhya Pradesh and Bihar, and nothing at all in most other states. <strong>Road tax</strong> is waived in most states, which is why the on-road gap is smaller than for petrol. Our <a href="/guide-subsidy">subsidy guide</a> has the verified state-by-state position.</p>
-  </div>
-
-  <h2>Common questions</h2>
-
-  <h3>What is the price of an electric scooter in India?</h3>
-  <p>From ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom across the ${SCOOTERS_DB.length} models we track. The mainstream band is ₹90,000 to ₹1.5 lakh, where most buyers end up.</p>
-
-  <h3>Which is the cheapest electric scooter in India?</h3>
-  <p>The <a href="/scooters/${byPrice[0].id}">${byPrice[0].brand} ${byPrice[0].name}</a> at ${inr(byPrice[0].price)} ex-showroom, with a ${byPrice[0].battery} pack and around ${byPrice[0].realRange} of real range. Bear in mind that the cheapest models are often low-speed, which changes what you can legally do with them.</p>
-
-  <h3>What is the difference between ex-showroom and on-road price?</h3>
-  <p>Ex-showroom includes GST but excludes registration, insurance and local levies. On-road adds those. For EVs the gap is smaller than for petrol because registration fees are waived nationwide and many states waive road tax too.</p>
-
-  <h3>What is the price of an EV scooty or electric two wheeler?</h3>
-  <p>The same as an electric scooter: ${inr(byPrice[0].price)} to ${inr(byPrice[byPrice.length-1].price)} ex-showroom. ${SCOOTERS_DB.filter(s => s.price < 100000).length} models cost under ₹1 lakh (<a href="/best/under-1-lakh">best electric scooters under ₹1 lakh</a>) and ${SCOOTERS_DB.filter(s => s.price < 150000).length} under ₹1.5 lakh (<a href="/best/under-1-5l">under ₹1.5 lakh</a>).</p>
-
-  <h3>How much does a charging (battery) scooty cost?</h3>
-  <p>A battery or charging scooty is just another name for an electric scooter. The price depends mostly on battery size: around ${inr(Math.min(...SCOOTERS_DB.filter(s => parseFloat(s.battery) <= 2).map(s => s.price)))} upward with a pack of 2 kWh or less and ${inr(Math.min(...SCOOTERS_DB.filter(s => parseFloat(s.battery) >= 3.5).map(s => s.price)))} upward for 3.5 kWh or more. A bigger battery buys more real range, not more speed.</p>
-
-  <h3>Are electric scooter prices coming down?</h3>
-  <p>Not obviously. The central subsidy halved in April 2025, which raised effective prices by up to ₹5,000, and several state subsidies have expired. Falling cell costs have mostly gone into bigger batteries rather than lower prices.</p>
-
-  <div class="guide-nav">
-    <a href="/listings" class="guide-nav-card">
-      <div class="gnc-label">← Browse</div>
-      <div class="gnc-title">All ${SCOOTERS_DB.length} scooters with filters</div>
-    </a>
-    <a href="/emi" class="guide-nav-card" style="text-align:right">
-      <div class="gnc-label">Next →</div>
-      <div class="gnc-title">Work out your monthly EMI</div>
-    </a>
-  </div>`,
-  sidebar: `
-  <div class="sidebar-card" style="background:var(--ink);border-color:rgba(22,166,99,.2)">
-    <h4 style="color:#fff">Price range</h4>
-    <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Cheapest</span><strong style="color:#16c964">${inr(byPrice[0].price)}</strong></div>
-    <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Most expensive</span><strong style="color:#fff">${inr(byPrice[byPrice.length-1].price)}</strong></div>
-    <div style="display:flex;justify-content:space-between;padding:8px 0">
-      <span style="font-size:13px;color:rgba(255,255,255,.6)">Models tracked</span><strong style="color:#fff">${SCOOTERS_DB.length}</strong></div>
-  </div>
-  <div class="sidebar-card">
-    <h4>Filter by budget</h4>
-    <a href="/best/under-1-lakh" class="toc-link">Under ₹1 lakh</a>
-    <a href="/best/under-1-5l" class="toc-link">Under ₹1.5 lakh</a>
-    <a href="/best/best-range" class="toc-link">Best range</a>
-    <a href="/best/daily-commute" class="toc-link">Best for commuting</a>
-  </div>
-  ${SIDEBAR_SUBSIDY}`
-});
+  ]};
+require('./tools/build-price.js')({ G, DD, priceGlanceHTML, SCOOTERS_DB, byPrice, fullSpeed, ineligible, priceRows, band, cityOnroadHTML, under1L, under1LFull, best1L, cheap1L, popular, UPDATED, MONTH_YEAR, SIDEBAR_SUBSIDY, schema: PRICE_SCHEMA });
 
 /* ═══════════════════════════════════════════════════════════
    5. BATTERY CHEMISTRY — which scooter uses LFP vs NMC
@@ -750,7 +655,7 @@ page({
   file: 'guide-battery-chemistry.html',
   canon: '/guide-battery-chemistry',
   title: `Which Electric Scooters Use LFP vs NMC Batteries in India? All ${withChem.length} Models | EScooterwale`,
-  desc: 'Battery cell chemistry for every electric scooter sold in India. Which use LFP, which use NMC, which brands refuse to say, and which have removable packs. Verified 24 August 2026.',
+  desc: 'Battery cell chemistry for every electric scooter sold in India. Which use LFP, which use NMC, which brands refuse to say, and which have removable packs. Updated 24 August 2026.',
   eyebrow: 'Battery Guide',
   crumb: 'LFP vs NMC by model',
   h1: 'Which electric scooters use LFP batteries, and which use NMC?',
@@ -811,7 +716,7 @@ ${chemRows}
   <ul>${brandList(nmc)}</ul>
 
   <h2>The brands that will not tell you</h2>
-  <p>This is the honest part of the page, and the reason it exists. <strong>${undisclosed.length} of ${withChem.length} models</strong> come from manufacturers who do not publish cell chemistry anywhere in their public specifications.</p>
+  <p>This is the key part of the page, and the reason it exists. <strong>${undisclosed.length} of ${withChem.length} models</strong> come from manufacturers who do not publish cell chemistry anywhere in their public specifications.</p>
   <ul>${brandList(undisclosed)}</ul>
   <p>Bajaj is the most notable. Its FAQs say only "advanced chemistry Lithium Ion cells sourced from reputed manufacturers". Plenty of websites will confidently tell you the Chetak uses NMC. That claim traces back to aggregator sites copying each other, not to Bajaj, so we will not repeat it. Hero Vida and Pure EV are the same. If chemistry matters to your purchase, ask the dealer to put the answer in writing on the invoice.</p>
 
@@ -859,7 +764,7 @@ ${chemRows}
     </a>
     <a href="/guide-real-range" class="guide-nav-card" style="text-align:right">
       <div class="gnc-label">Next →</div>
-      <div class="gnc-title">Real range test: 8 scooters measured</div>
+      <div class="gnc-title">Real range: claimed vs what you get</div>
     </a>
   </div>`,
   sidebar: `
@@ -879,7 +784,7 @@ ${chemRows}
   <div class="sidebar-card">
     <h4>Battery guides</h4>
     <a href="/guide-battery-types" class="toc-link">LFP vs NMC explained</a>
-    <a href="/guide-real-range" class="toc-link">Real range test results</a>
+    <a href="/guide-real-range" class="toc-link">Real range, claimed vs what you get</a>
     <a href="/guide-service-network" class="toc-link">Service network guide</a>
     <a href="/electric-scooter-price" class="toc-link">All ${SCOOTERS_DB.length} scooter prices</a>
   </div>
@@ -891,19 +796,132 @@ ${chemRows}
   </div>`
 });
 
-// homepage "Electric scooter price by brand" links, written into the page so crawlers that do not
-// run scripts see them too (components.js fills the same box in the browser when it is empty)
-{ const fs = require('fs'), D = require('./data.js'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+/* ═══════════════════════════════════════════════════════════
+   REAL RANGE (redesign 2026: no "we tested" premise; every figure is the
+   claimed range and the real range worked out from it, from data.js)
+   ═══════════════════════════════════════════════════════════ */
+{
+  const km = v => (String(v || '').match(/\d+/g) || []).map(Number);
+  const claimed = s => km(s.range)[0] || 0;
+  const rLo = s => km(s.realRange)[0] || 0, rHi = s => { const k = km(s.realRange); return k[k.length - 1] || 0; };
+  const mid = s => (rLo(s) + rHi(s)) / 2;
+  const ok = SCOOTERS_DB.filter(s => claimed(s) && rLo(s));
+  const pct = s => Math.round(mid(s) / claimed(s) * 100);
+  const avgPct = Math.round(ok.reduce((a, s) => a + mid(s) / claimed(s), 0) / ok.length * 100);
+  const byPct = [...ok].sort((a, b) => pct(b) - pct(a));
+  const popular = [...ok].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 8).sort((a, b) => rHi(b) - rHi(a));
+  const maxC = Math.max(...popular.map(claimed));
+  const bar = (label, w, v, cls) => `<div class="rr-row"><span>${label}</span><i><b class="${cls}" style="width:${Math.round(w)}%"></b></i><em>${v}</em></div>`;
+  const cards = popular.map((s, i) => `  <div class="rr-card">
+    <div class="rr-card-h"><span class="rr-rank">${i + 1}</span><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></div>
+    ${bar('Claimed', claimed(s) / maxC * 100, s.range, 'rr-c')}
+    ${bar('Real range', rHi(s) / maxC * 100, sp(s.realRange), 'rr-r')}
+    <p>${s.verdict || ''}</p>
+  </div>`).join('\n');
+  const need = [[40, 'under 40 km'], [70, '40 to 70 km'], [100, '70 to 100 km']].map(([d, l]) => {
+    const n = Math.ceil(d * 1.4), list = ok.filter(s => rLo(s) >= n).sort((a, b) => a.price - b.price);
+    return `<li><strong>Daily ride ${l}:</strong> look for a real range of ${n} km or more, which keeps a 40% buffer. ${list.length} of the ${SCOOTERS_DB.length} models do that; the cheapest are ${list.slice(0, 3).map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${sp(s.realRange)}, ${inr(s.price)})`).join(', ')}.</li>`;
+  }).join('\n      ');
+  const all = [...ok].sort((a, b) => rHi(b) - rHi(a));
+  page({
+    file: 'guide-real-range.html',
+    canon: '/guide-real-range',
+    title: 'Electric Scooter Real Range: Claimed vs Real, Every Model | EScooterwale',
+    desc: `Claimed range and real range for all ${SCOOTERS_DB.length} electric scooters in India. On average the real range is about ${avgPct}% of the claimed (IDC) range.`,
+    eyebrow: 'Range',
+    crumb: 'Real range',
+    h1: 'Real range of electric scooters: claimed range vs what you get',
+    standfirst: 'Brands quote the IDC range, a test cycle at low speed with one light rider. The real range on this site is worked out from that claimed range for everyday riding, so you can plan a daily ride with room to spare.',
+    readTime: '6 min read',
+    answer: { big: `${avgPct}%`, label: 'of the claimed range,<br>on average', text: `<p>Take the claimed range and plan on about ${avgPct}% of it in daily riding. Riding mode, a pillion, speed and heat move it up or down.</p>`, btn: { label: 'Compare two scooters', href: '/compare' } },
+    facts: [['Models', '', String(SCOOTERS_DB.length)], ['Average real range', 'share of the claimed range', `${avgPct}%`],
+      ['Closest to its claim', byPct[0].fullName, `${pct(byPct[0])}%`], ['Furthest from its claim', byPct[byPct.length - 1].fullName, `${pct(byPct[byPct.length - 1])}%`],
+      ['Longest real range', all[0].fullName, sp(all[0].realRange)]],
+    body: `
+  <h2>How the real range is worked out</h2>
+  <p>Every brand quotes an IDC range. The Indian Driving Cycle is a lab test at low speed with one light rider, so it reads high. The real range shown on every model page here starts from that claimed figure and is worked out for everyday riding: normal mode, city traffic, one rider.</p>
+  <div class="callout-box">
+    <h4>What these numbers mean</h4>
+    <p>The real range is a starting point for a normal mode ride with one rider in city traffic. Eco mode adds range. A pillion, sport mode, sustained high speed and very hot days take range away. Your own number will vary; use these figures to compare models on the same basis.</p>
+  </div>
+
+  <h2>Popular scooters: claimed range vs real range</h2>
+  <p>The ${popular.length} most viewed models on the site, ranked by real range. Figures from each model page, updated ${MONTH_YEAR}.</p>
+  <div class="rr-cards">
+${cards}
+  </div>
+
+  <h2>What the gap between claimed and real range tells you</h2>
+  <p>Across all ${ok.length} models, the real range is on average <strong>${avgPct}% of the claimed range</strong>. So a scooter claiming 150 km is worth about ${Math.round(150 * avgPct / 100)} km in daily riding.</p>
+  <p>The gap is not the same for every brand. Closest to its claim: ${byPct.slice(0, 3).map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${pct(s)}%)`).join(', ')}. Furthest from its claim: ${byPct.slice(-3).reverse().map(s => `<a href="/scooters/${s.id}">${s.fullName}</a> (${pct(s)}%)`).join(', ')}.</p>
+
+  <h2>How much real range you need</h2>
+  <ul>
+      ${need}
+  </ul>
+  <p>Riding 100 km or more a day? See the <a href="/guide-100-km-daily">100 km a day guide</a>.</p>
+
+  <h2>Every model: claimed range and real range</h2>
+  <div style="overflow-x:auto"><table class="subsidy-table"><thead><tr><th>Model</th><th>Claimed range</th><th>Real range</th><th>Real vs claimed</th><th>Ex-showroom</th></tr></thead><tbody>
+${all.map(s => `<tr><td><a href="/scooters/${s.id}" translate="no">${s.fullName}</a></td><td>${s.range}</td><td class="amt">${sp(s.realRange)}</td><td>${pct(s)}%</td><td>${inr(s.nationalPrice || s.price)}</td></tr>`).join('\n')}
+  </tbody></table></div>
+
+  <h2>Common questions</h2>
+  <h3>What is the real range of an electric scooter?</h3>
+  <p>The range you can plan on in daily riding. On this site it is worked out from the claimed (IDC) range and is on average about ${avgPct}% of it.</p>
+  <h3>Which electric scooter has the longest real range?</h3>
+  <p>The <a href="/scooters/${all[0].id}">${all[0].fullName}</a>, at ${sp(all[0].realRange)} against ${all[0].range} claimed.</p>
+  <h3>Why is the claimed range so much higher?</h3>
+  <p>The IDC test runs at low speed with one light rider and no stops for traffic. Real roads mean higher speeds, a pillion now and then, hills and heat, all of which use more charge.</p>
+
+  <div class="guide-nav">
+    <a href="/guide-battery-types" class="guide-nav-card">
+      <div class="gnc-label">Previous guide</div>
+      <div class="gnc-title">LFP vs NMC battery types</div>
+    </a>
+    <a href="/compare" class="guide-nav-card" style="text-align:right">
+      <div class="gnc-label">Next</div>
+      <div class="gnc-title">Compare any two scooters</div>
+    </a>
+  </div>`,
+    sidebar: `
+  <div class="sidebar-card">
+    <h4>Other guides</h4>
+    <a href="/guide-subsidy" class="toc-link">PM E-DRIVE subsidy</a>
+    <a href="/guide-service-network" class="toc-link">Service network guide</a>
+    <a href="/guide-battery-types" class="toc-link">LFP vs NMC battery</a>
+    <a href="/emi" class="toc-link">EMI calculator</a>
+  </div>
+  <div class="sidebar-card">
+    <h4>Compare head-to-head</h4>
+    <a href="/compare" class="toc-link">Compare scooters</a>
+  </div>`
+  });
+}
+
+// "Electric scooter price by brand" links, written into the page so crawlers that do not run scripts
+// see them too (components.js fills the same box in the browser when it is empty). Redesign 2026: this
+// block moved from the homepage to /know-before-you-buy with the rest of the old lower homepage.
+{ const fs = require('fs'), D = require('./data.js'), f = 'know-before-you-buy.html', h0 = fs.readFileSync(f, 'utf8');
   const name = b => ({ 'bajaj-chetak': 'Bajaj Chetak' })[b.id] || b.shortName || b.name;
   const rows = D.BRANDS_DB.map(b => { const ms = D.SCOOTERS_DB.filter(x => x.brandSlug === b.id); return ms.length ? { b, n: ms.length, lo: Math.min(...ms.map(x => x.nationalPrice || x.price)) } : null; }).filter(Boolean).sort((x, y) => y.n - x.n);
   const html = `<section class="sw-brand-prices"><h2>Electric scooter price by brand</h2><div class="sw-bp-row">${rows.map(r => `<a class="sw-bp" href="/brands/${r.b.id}"><b>${name(r.b)} electric scooter price</b><span>from ${inr(r.lo)}</span></a>`).join('')}</div></section>`;
   const h1 = h0.replace(/<div id="swBrandPriceLinks">[\s\S]*?<\/div><!--\/swBrandPriceLinks-->|<div id="swBrandPriceLinks"><\/div>/, `<div id="swBrandPriceLinks">${html}</div><!--/swBrandPriceLinks-->`);
   if (h1 !== h0) fs.writeFileSync(f, h1); }
 
-// homepage price table, under ₹1 lakh block and on-road prices by city, written into the page
-{ const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+// price table, under ₹1 lakh block and on-road prices by city (the same three blocks are on
+// /electric-scooter-price); redesign 2026: on /know-before-you-buy, the homepage shows "Prices today" below
+{ const fs = require('fs'), f = 'know-before-you-buy.html', h0 = fs.readFileSync(f, 'utf8');
   const html = `<div class="container">${priceGlanceHTML()}${under1LakhHTML()}${cityOnroadHTML()}</div>`;
   const h1 = h0.replace(/<div id="swHomePrices">[\s\S]*?<\/div><!--\/swHomePrices-->|<div id="swHomePrices"><\/div>/, `<div id="swHomePrices">${html}</div><!--/swHomePrices-->`);
+  if (h1 !== h0) fs.writeFileSync(f, h1); }
+
+// homepage "Prices today" (redesign 2026): the five cheapest scooters with real range, ex-showroom and on-road,
+// written into the page so crawlers see the prices too; the page script only switches ex-showroom / on-road
+{ const fs = require('fs'), f = 'index.html', h0 = fs.readFileSync(f, 'utf8');
+  const five = byPrice.slice(0, 5);
+  const html = `<div class="rd-plist">${five.map((s, i) => `<a class="rd-prow" href="/scooters/${s.id}"><span class="rd-pimg"><img src="${s.cardImg}" alt="${s.fullName}" width="96" height="72" loading="lazy" decoding="async"/><b>${i + 1}</b></span><span class="rd-pname"><span translate="no">${s.fullName}</span><small>${sp(s.realRange)}</small></span><span class="rd-pval"><b data-ex="${inr(s.nationalPrice || s.price)}" data-or="${inr(s.onRoad)}">${inr(s.nationalPrice || s.price)}</b><small class="rd-pkind">ex-showroom</small></span></a>`).join('')}</div>`;
+  const h1 = h0.replace(/<div id="rdPrices">[\s\S]*?<\/div><!--\/rdPrices-->|<div id="rdPrices"><\/div>/, `<div id="rdPrices">${html}</div><!--/rdPrices-->`);
   if (h1 !== h0) fs.writeFileSync(f, h1); }
 
 // homepage title: the month and the starting price follow the data every build

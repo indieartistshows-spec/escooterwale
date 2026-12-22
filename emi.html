@@ -31,106 +31,148 @@
 <meta name="description" content="Work out the EMI on any electric scooter in India. Change the price, down payment, tenure and interest rate, and compare loan cost for Ola, Ather, TVS and Bajaj."/>
 <meta name="keywords" content="electric scooter emi calculator, ev scooter loan emi, ola s1 pro emi, ather 450x emi monthly, ev bike loan calculator india"/>
 <link rel="canonical" href="https://www.escooterwale.in/emi"/>
-<link rel="stylesheet" href="/min/styles.css?v=a9c596ae"/>
+<link rel="stylesheet" href="/min/styles.css?v=04e841d6"/>
 <style>
-.emi-hero{background:var(--ink);padding:44px 0 36px}
-.emi-main-card,.emi-result-hero{overflow-x:hidden}
-.emi-hero h1{color:#fff;margin-bottom:8px}
-.emi-hero p{color:rgba(255,255,255,.55);font-size:15px}
-.emi-layout{display:grid;grid-template-columns:1fr 380px;gap:28px;padding:32px 0 64px;align-items:start}
-.emi-main-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r-xl);padding:32px;box-shadow:var(--sh)}
-.emi-section-title{font-size:18px;font-weight:800;margin-bottom:24px}
-.emi-row{margin-bottom:24px}
-.emi-label-row{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:var(--ink-2);margin-bottom:10px}
-.emi-label-row .val{color:var(--g);font-size:17px;font-weight:800}
-input[type=range]{width:100%;accent-color:var(--g);height:6px;border-radius:99px;cursor:pointer;margin:4px 0}
-.emi-result-hero{
-  background:linear-gradient(135deg,var(--ink) 0%,#1c2333 100%);
-  border-radius:var(--r-lg);padding:28px;text-align:center;
-  color:#fff;margin-top:24px;
-  border:1px solid rgba(22,166,99,.25)
-}
-.emi-result-label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.45);margin-bottom:6px}
-.emi-result-big{font-size:52px;font-weight:800;color:var(--g);line-height:1}
-.emi-result-mo{font-size:16px;color:rgba(255,255,255,.5);margin-top:2px}
-.emi-breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1)}
-.emi-breakdown-item{text-align:center}
-.emi-bd-val{font-size:18px;font-weight:800;color:#fff}
-.emi-bd-label{font-size:11px;color:rgba(255,255,255,.4);margin-top:2px;text-transform:uppercase;letter-spacing:.05em}
-.presets-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.preset-btn{padding:7px 14px;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--surf);font-size:13px;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--f)}
-.preset-btn:hover,.preset-btn.active{background:var(--g-tint);border-color:var(--g);color:var(--g-dim)}
-.insurance-row{display:flex;gap:16px;margin-top:16px}
-.insurance-item{flex:1;background:var(--surf-2);border-radius:var(--r-sm);padding:14px;border:1px solid var(--border)}
-.ins-label{font-size:11px;color:var(--ink-3);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
-.ins-val{font-size:16px;font-weight:800}
-.compare-emi-scooters{margin-top:32px}
-.emi-scooter-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--border);gap:12px}
-.emi-sc-img{width:80px;height:52px;border-radius:var(--r-sm);overflow:hidden;flex-shrink:0;background:var(--surf-2)}
-.emi-sc-img img{width:100%;height:100%;object-fit:cover}
-.emi-sc-info{flex:1}
-.emi-sc-name{font-size:14px;font-weight:700}
-.emi-sc-price{font-size:12px;color:var(--ink-3);margin-top:2px}
-.emi-sc-emi{font-size:18px;font-weight:800;color:var(--g);white-space:nowrap}
-.emi-sc-emi-note{font-size:10px;color:var(--ink-4);text-align:right;margin-top:1px}
-/* ── 900px: stack layout ── */
-@media(max-width:900px){
-  .emi-layout{grid-template-columns:1fr}
-  .insurance-row{flex-direction:column;gap:10px}
-  /* right panel: drop sticky, natural flow */
-  .emi-layout > div[style*="sticky"]{position:static!important;top:auto!important}
-}
-
-/* ── 768px: full mobile treatment ── */
-@media(max-width:768px){
-  /* Hero */
-  .emi-hero{padding:28px 0 22px}
-  .emi-hero h1{font-size:22px;line-height:1.2}
-  .emi-hero p{font-size:13px}
-
-  /* Card padding */
-  .emi-main-card{padding:20px 16px}
-
-  /* Section title */
-  .emi-section-title{font-size:16px;margin-bottom:18px}
-
-  /* Slider label rows — prevent overflow */
-  .emi-label-row{font-size:13px;flex-wrap:wrap;gap:4px}
-  .emi-label-row .val{font-size:15px}
-
-  /* Result hero */
-  .emi-result-hero{padding:20px 16px}
-  .emi-result-big{font-size:36px}
-  .emi-result-mo{font-size:13px}
-  .emi-result-label{font-size:11px}
-
-  /* Breakdown 3-col — tighter */
-  .emi-breakdown{gap:6px;margin-top:16px;padding-top:16px}
-  .emi-bd-val{font-size:13px;word-break:break-all}
-  .emi-bd-label{font-size:9px;letter-spacing:.03em}
-
-  /* Insurance row */
-  .insurance-row{gap:8px}
-  .insurance-item{padding:12px}
-  .ins-label{font-size:10px}
-  .ins-val{font-size:14px}
-
-  /* Preset buttons */
-  .presets-row{gap:6px}
-  .preset-btn{font-size:12px;padding:6px 10px}
-
-  /* Scooter compare rows */
-  .emi-scooter-row{gap:8px;padding:12px 0;flex-wrap:wrap}
-  .emi-sc-img{width:60px;height:40px}
-  .emi-sc-name{font-size:13px}
-  .emi-sc-price{font-size:11px}
-  .emi-sc-emi{font-size:15px}
-  .emi-sc-emi-note{font-size:10px}
-  /* Hide Details button on mobile — saves it from overflowing */
-  .emi-scooter-row .btn{display:none}
-
-  /* Right panel cards */
-  .card.card-pad{padding:16px}
+/* EMI calculator (redesign 2026, boards Emi1..Emi7 and DEmi): mobile first, desktop from 901px */
+body.rd-emi{font-family:var(--rd-f);background:var(--surf-2);overflow:visible}/* visible: the step pills stay pinned while you scroll */
+body.rd-emi .page-wrap{overflow-x:clip}
+.emi-main{display:flex;flex-direction:column;gap:14px;padding-top:14px}
+.emi-crumb{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--ink-3)}.emi-crumb a{color:var(--ink-3)}
+.emi-kick{font-size:12px;letter-spacing:.08em;color:var(--ink-3);text-transform:uppercase;display:none}
+.emi-main h1{font:600 29px/1.14 var(--rd-f);letter-spacing:-.03em;color:var(--ink);margin:0}
+.emi-sub{font-size:14px;line-height:1.5;color:var(--ink-3);margin-top:-6px}
+.emi-steps{position:sticky;top:calc(var(--nav-h) + 6px);z-index:20;background:rgba(246,248,250,.94);border-radius:22px;display:flex;gap:5px;order:-1;margin:0 -4px;padding:4px}
+.emi-steps a{flex:1;min-width:0;height:34px;padding:0 6px;border-radius:17px;background:#fff;box-shadow:var(--rd-btn-sh);color:var(--ink-3);display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:12px;white-space:nowrap;text-decoration:none}
+.emi-steps i{width:13px;height:13px;border-radius:7px;border:1.5px solid var(--ink-5);flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.emi-steps a.on{background:var(--ink);box-shadow:var(--rd-black);color:#fff}.emi-steps a.on i{width:6px;height:6px;border:0;background:#fff}
+.emi-steps a.done{background:var(--ink);box-shadow:var(--rd-black);color:var(--g)}.emi-steps a.done i{width:16px;height:16px;border-radius:8px;border:0;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/10px no-repeat}
+.emi-grid{display:flex;flex-direction:column;gap:12px}
+.emi-col{display:contents}
+.emi-quick{order:1;display:flex;flex-direction:column;gap:8px;scroll-margin-top:130px}
+.emi-quick>span{font-size:13px;color:var(--ink-3)}
+.emi-presets{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px 8px}.emi-presets::-webkit-scrollbar{display:none}
+.emi-presets .rd-chip.on{background:var(--ink);color:#fff;box-shadow:var(--rd-black)}
+.emi-more-chip{display:none}
+.emi-result{order:2;border-radius:30px;background:radial-gradient(80% 60% at 100% 100%,rgba(22,166,99,.55),rgba(22,166,99,0) 70%),radial-gradient(70% 60% at 0% 0%,rgba(22,166,99,.22),rgba(22,166,99,0) 60%),var(--ink);color:#fff;padding:20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:130px}
+.emi-rtop{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--ink-5)}
+.emi-rsc{display:flex;align-items:center;gap:8px;font-size:13px;min-width:0}.emi-rsc[hidden]{display:none}
+.emi-rsc img{width:40px;height:32px;border-radius:10px;background:#fff;object-fit:cover;flex-shrink:0}
+.emi-big{display:flex;align-items:flex-end;gap:8px;margin-top:-4px}
+.emi-big b{font:600 60px/56px var(--rd-d)}.emi-big span{font-size:14px;color:var(--ink-5);padding-bottom:6px}
+.emi-rchips{display:flex;gap:6px;flex-wrap:wrap}.emi-rchips span{height:26px;padding:0 10px;border-radius:13px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.12);display:inline-flex;align-items:center;font-size:12px;color:var(--ink-5)}
+.emi-rsum{display:none}
+.emi-card{background:#fff;border-radius:26px;box-shadow:var(--rd-sh);padding:16px;display:flex;flex-direction:column;gap:14px}
+.emi-card-t{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:500;color:var(--ink)}.emi-card-t small{font-size:13px;font-weight:400;color:var(--ink-3)}
+.emi-loan{order:3;scroll-margin-top:130px}.emi-ten{order:4}
+.emi-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.emi-tiles>span{border-radius:18px;background:var(--surf-2);padding:12px 14px;display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink-3)}
+.emi-tiles b{font:600 26px/28px var(--rd-d);color:var(--ink)}.emi-tiles b.g{color:var(--g-dim)}.emi-tiles small{font:400 12px var(--rd-f);color:var(--ink-3)}
+.emi-sl{display:flex;flex-direction:column;gap:8px}
+.emi-sl-h{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--ink-3)}.emi-sl-h b{font-size:15px;font-weight:600;color:var(--g-dim)}
+.emi-sl-e{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--ink-3)}
+.emi-sel{display:none}
+input.emi-range{-webkit-appearance:none;appearance:none;width:100%;height:26px;margin:0;background:transparent;cursor:pointer;--p:50%;--base:var(--surf-3)}
+input.emi-range::-webkit-slider-runnable-track{height:12px;border-radius:6px;background:repeating-linear-gradient(-45deg,rgba(255,255,255,.28) 0 2px,transparent 2px 5px) 0 0/var(--p) 100% no-repeat,linear-gradient(#16a663,#16a663) 0 0/var(--p) 100% no-repeat,var(--base)}
+input.emi-range::-moz-range-track{height:12px;border-radius:6px;background:var(--base)}
+input.emi-range::-moz-range-progress{height:12px;border-radius:6px;background:var(--g)}
+input.emi-range::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-7px;border-radius:13px;border:2px solid #fff;box-shadow:0 4px 12px rgba(13,17,23,.3);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center/12px no-repeat,radial-gradient(circle at 35% 30%,#16a663,#0e7a49)}
+input.emi-range::-moz-range-thumb{width:22px;height:22px;border-radius:13px;border:2px solid #fff;background:#0e7a49}
+input.emi-range:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:8px}
+.emi-result .emi-sl-h{color:var(--ink-4);font-size:12px}.emi-result .emi-sl-h b{display:none}
+.emi-result input.emi-range{--base:rgba(255,255,255,.14);height:30px}
+.emi-result input.emi-range::-webkit-slider-runnable-track{height:16px;border-radius:8px}
+.emi-result input.emi-range::-webkit-slider-thumb{width:30px;height:30px;border-radius:15px}
+.emi-result .emi-sl-e{font-size:12px;color:var(--ink-5)}
+.emi-result .emi-sel{display:flex;height:30px;padding:0 12px;border-radius:15px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);align-items:center;color:var(--g);font-size:13px}
+.emi-tens{display:flex;gap:6px}
+.emi-tens button{flex:1;height:40px;border-radius:20px;border:0;background:var(--surf-2);color:var(--ink);font:400 14px var(--rd-f);cursor:pointer}
+.emi-tens button.on{background:var(--g);box-shadow:var(--rd-green);color:#fff;font-weight:500}
+.emi-pay{order:5;display:flex;flex-direction:column;gap:12px;scroll-margin-top:130px}
+.emi-h2{font:600 25px/1.2 var(--rd-f);letter-spacing:-.02em;color:var(--ink);margin:0}
+.emi-bar{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:3px}.emi-bar span{background:var(--g)}.emi-bar i{flex:1;background:var(--ink)}
+.emi-key{display:flex;gap:16px;font-size:12px;color:var(--ink-3)}.emi-key span{display:flex;align-items:center;gap:6px}.emi-key i{width:10px;height:10px;border-radius:5px;background:var(--g)}.emi-key span+span i{background:var(--ink)}
+.emi-rows{display:flex;flex-direction:column}
+.emi-row{padding:11px 0;border-bottom:1px solid var(--surf-3);display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:var(--ink-3)}
+.emi-row:last-child{border-bottom:0}.emi-row b{font-size:15px;font-weight:500;color:var(--ink);text-align:right;white-space:nowrap}
+.emi-row.strong{color:var(--ink)}.emi-row.strong b{font-weight:600}
+.emi-row small{display:block;font-size:12px;color:var(--ink-3)}
+.emi-lead{order:6}
+.emi-lead .lead-box-wrap{margin:0}
+.emi-lead .lead-box{display:flex;flex-direction:column;gap:12px;padding-top:0}
+.emi-lead .cl-fields-3{grid-template-columns:1fr 1fr}.emi-lead .cl-fields-3 .cl-field:first-child{grid-column:1/-1}
+.emi-sec{padding-top:36px;display:flex;flex-direction:column;gap:12px}
+.emi-two{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.emi-two>div{display:flex;flex-direction:column;gap:12px;min-width:0}
+.emi-note{font-size:12px;color:var(--ink-3);margin-top:-4px}
+.emi-tt{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:baseline;font-size:14px;padding:11px 0;border-bottom:1px solid var(--surf-3)}
+.emi-tt span+span{text-align:right}.emi-tt span:nth-child(2){font-weight:500}.emi-tt span:nth-child(3){color:var(--ink-3)}.emi-tt span:first-child{color:var(--ink-3)}
+.emi-tt.hd{font-size:12px;color:var(--ink-3);padding:4px 0 8px}.emi-tt.hd span{font-weight:400;color:var(--ink-3)}
+.emi-tt:last-child{border-bottom:0}
+.emi-tt.on{background:var(--g-tint);border-radius:14px;margin:0 -10px;padding:11px 10px;border-bottom:0}.emi-tt.on span:first-child{color:var(--g-dim)}
+.emi-hdr{display:flex;flex-direction:column;gap:4px}
+.emi-hdr a{display:none}
+.emi-list{background:#fff;border-radius:24px;box-shadow:var(--rd-sh);padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr)}
+.emi-sr{padding:12px 0;border-bottom:1px solid var(--surf-3);display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.emi-sr:last-child{border-bottom:0}
+.emi-list.short .emi-sr:nth-child(n+6){display:none}
+.emi-sr-img{width:64px;height:52px;flex-shrink:0;border-radius:14px;background:var(--surf-2);overflow:hidden}.emi-sr-img img{width:100%;height:100%;object-fit:cover}
+.emi-sr-n{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:15px}.emi-sr-n span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.emi-sr-n small{font-size:12px;color:var(--ink-3)}
+.emi-sr-e{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:16px;font-weight:600;white-space:nowrap}.emi-sr-e small{font-size:12px;font-weight:400;color:var(--ink-3)}.emi-sr-e em{font-style:normal;font-size:11px;font-weight:400;color:var(--ink-3)}
+.emi-all{height:48px;border-radius:24px;background:#fff;box-shadow:var(--rd-btn-sh);border:0;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:8px;font:500 15px var(--rd-f);cursor:pointer;width:100%}
+.emi-all svg,.emi-hdr a svg,.emi-guide svg,.emi-apply a svg{width:16px;height:16px}
+.emi-tips{background:#fff;border-radius:24px;box-shadow:var(--rd-sh);padding:2px 18px}
+.emi-tip{padding:13px 0;border-bottom:1px solid var(--surf-3);display:flex;gap:14px;font-size:14px;line-height:21px;color:var(--ink-2)}
+.emi-tip:last-child{border-bottom:0}
+.emi-tip>i{width:28px;height:28px;flex-shrink:0;border-radius:14px;background:var(--g-tint);color:var(--g-dim);display:flex;align-items:center;justify-content:center;font:600 13px var(--rd-f);font-style:normal}
+.emi-tip a{color:var(--g-dim);text-decoration:underline}.emi-tip strong{font-weight:600;color:var(--ink)}
+.emi-guide{background:#fff;border-radius:20px;box-shadow:var(--rd-sh);padding:14px 16px;display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.emi-guide>i{width:36px;height:36px;border-radius:18px;background:var(--surf-2);display:flex;align-items:center;justify-content:center}
+.emi-guide span{flex:1;display:flex;flex-direction:column;gap:1px;font-size:15px}.emi-guide small{font-size:12px;color:var(--ink-3)}
+.emi-save{background:#fff;border-radius:24px;box-shadow:var(--rd-sh);padding:6px 18px 16px;display:flex;flex-direction:column}
+.emi-save .emi-mint{margin-top:8px;border-radius:16px;background:var(--g-tint);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--g-dim);font-size:15px}
+.emi-save .emi-mint b{font:600 20px var(--rd-d);white-space:nowrap}
+.emi-save p{font-size:13px;line-height:1.5;color:var(--ink-3);margin-top:12px}.emi-save p strong{color:var(--ink)}
+.emi-apply{border-radius:26px;background:radial-gradient(120% 90% at 100% 0%,rgba(22,166,99,.35),rgba(22,166,99,0) 60%),var(--ink);color:#fff;padding:20px;display:flex;flex-direction:column;gap:12px}
+.emi-apply h2{font:600 22px/1.2 var(--rd-f);color:#fff;margin:0}.emi-apply p{font-size:14px;line-height:1.5;color:var(--ink-5)}
+.emi-apply a{height:48px;border-radius:24px;background:var(--g);box-shadow:var(--rd-green);color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font:600 15px var(--rd-f);text-decoration:none}
+@media(min-width:901px){
+ .emi-main{gap:14px;padding-top:28px}
+ .emi-kick{display:block;margin-top:8px}
+ .emi-main h1{font-size:46px}
+ .emi-sub{font-size:15px;margin-top:-8px}
+ .emi-steps{order:0;position:static;margin:4px 0;align-self:flex-start;padding:0}
+ .emi-steps a{flex:none;padding:0 16px}
+ .emi-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:8px}
+ .emi-col{display:flex;flex-direction:column;gap:12px}
+ .emi-quick{background:#fff;border-radius:26px;box-shadow:var(--rd-sh);padding:20px 24px}
+ .emi-presets{flex-wrap:wrap;overflow:visible;margin:0;padding:0}
+ .emi-presets .rd-chip{height:36px;font-size:13px}
+ .emi-presets.short .rd-chip:nth-child(n+6):not(.emi-more-chip){display:none}
+ .emi-more-chip{display:inline-flex}
+ .emi-presets:not(.short) .emi-more-chip{display:none}
+ .emi-card{padding:22px 24px;gap:18px}
+ .emi-loan .emi-card-t,.emi-loan .emi-tiles{display:none}
+ .emi-result{padding:26px 28px}
+ .emi-big b{font-size:72px;line-height:66px}
+ .emi-rsum{display:flex;flex-direction:column;gap:12px}
+ .emi-rsum .emi-bar{background:none}.emi-rsum .emi-bar i{background:#fff}
+ .emi-rtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .emi-rtiles span{border-radius:14px;background:rgba(255,255,255,.08);padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--ink-4)}
+ .emi-rtiles b{font-size:16px;font-weight:600;color:#fff}
+ .emi-pay{display:none}
+ .emi-sec{padding-top:64px;gap:16px}
+ .emi-h2{font-size:34px}
+ .emi-two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+ .emi-hdr{flex-direction:row;justify-content:space-between;align-items:flex-end}
+ .emi-hdr a{display:inline-flex;align-items:center;gap:6px;font:500 14px var(--rd-f);color:var(--ink);white-space:nowrap}
+ .emi-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:none;box-shadow:none;padding:0}
+ .emi-sr{background:#fff;border-radius:22px;box-shadow:var(--rd-sh);padding:12px 18px 12px 12px;border:0}
+ .emi-list.short .emi-sr:nth-child(6){display:flex}
+ .emi-all{max-width:320px;margin:0 auto}
+ .emi-tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:none;box-shadow:none;padding:0}
+ .emi-tip{background:#fff;border-radius:22px;box-shadow:var(--rd-sh);padding:18px;border:0}
+ .emi-guide{display:none}
+ .emi-two.emi-end{grid-template-columns:1fr 1fr;align-items:stretch}
+ .emi-apply{justify-content:center;padding:32px}.emi-apply h2{font-size:28px}.emi-apply a{height:54px}
 }
 </style>
 <!--hreflang-->
@@ -146,138 +188,167 @@ input[type=range]{width:100%;accent-color:var(--g);height:6px;border-radius:99px
 <link rel="alternate" hreflang="x-default" href="https://www.escooterwale.in/emi"/>
 <!--/hreflang-->
 </head>
-<body>
+<body class="rd-emi">
 <div id="navMount"></div>
 <div class="page-wrap">
 
-<div class="emi-hero">
-  <div class="container">
-    <div class="eyebrow mb-12">Finance your EV</div>
-    <h1>Electric scooter EMI calculator</h1>
-    <p>Calculate your exact monthly payment. Adjust for any scooter, down payment, tenure and bank rate.</p>
+<main class="container emi-main">
+  <nav class="emi-crumb" aria-label="Breadcrumb"><a href="/">Home</a><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span>EMI calculator</span></nav>
+  <div class="emi-kick">Finance your EV</div>
+  <h1>Electric scooter EMI calculator</h1>
+  <p class="emi-sub">Work out your monthly payment for any scooter, down payment, tenure and bank rate.</p>
+  <!-- steps jump down the page and tick as you go -->
+  <div class="emi-steps" id="emiSteps" role="navigation" aria-label="Steps">
+    <a href="#emiQuick" data-t="emiQuick"><i></i>Scooter</a><a href="#emiLoan" data-t="emiLoan"><i></i>Loan</a><a href="#emiPay" data-t="emiPay"><i></i>Total</a><a href="#emiOnroad" data-t="emiOnroad"><i></i>On-road</a>
   </div>
-</div>
 
-<div class="breadcrumb"><div class="container"><div class="breadcrumb-inner"><a href="/">Home</a><span class="bc-sep">›</span><span>EMI Calculator</span></div></div></div>
-
-<div class="container">
-<div class="emi-layout">
-
-<div>
-  <div class="emi-main-card">
-    <div class="emi-section-title">EMI calculator</div>
-
-    <p style="font-size:13px;color:var(--ink-3);margin-bottom:20px">Quick load a scooter:</p>
-    <div class="presets-row" id="presetsRow"></div>
-
-    <div class="emi-row">
-      <div class="emi-label-row">Scooter price (ex-showroom) <span class="val" id="priceVal">₹1,39,999</span></div>
-      <input type="range" id="slPrice" min="50000" max="300000" step="5000" value="139999" oninput="calc()"/>
-      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--ink-4);margin-top:4px"><span>₹50,000</span><span>₹3,00,000</span></div>
-    </div>
-
-    <div class="emi-row">
-      <div class="emi-label-row">Down payment <span class="val" id="downVal">₹20,000</span></div>
-      <input type="range" id="slDown" min="0" max="150000" step="5000" value="20000" oninput="calc()"/>
-      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--ink-4);margin-top:4px"><span>₹0</span><span>₹1,50,000</span></div>
-    </div>
-
-    <div class="emi-row">
-      <div class="emi-label-row">Loan tenure <span class="val" id="tenureVal">36 months</span></div>
-      <input type="range" id="slTenure" min="12" max="60" step="6" value="36" oninput="calc()"/>
-      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--ink-4);margin-top:4px"><span>12 mo</span><span>60 mo</span></div>
-    </div>
-
-    <div class="emi-row">
-      <div class="emi-label-row">Interest rate (p.a.) <span class="val" id="rateVal">9.5%</span></div>
-      <input type="range" id="slRate" min="6" max="18" step="0.5" value="9.5" oninput="calc()"/>
-      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--ink-4);margin-top:4px"><span>6%</span><span>18%</span></div>
-    </div>
-
-    <div class="emi-result-hero">
-      <div class="emi-result-label">Monthly EMI</div>
-      <div class="emi-result-big" id="emiResult">₹3,820</div>
-      <div class="emi-result-mo">per month</div>
-      <div class="emi-breakdown">
-        <div class="emi-breakdown-item"><div class="emi-bd-val" id="bdLoan">₹1,19,999</div><div class="emi-bd-label">Loan amount</div></div>
-        <div class="emi-breakdown-item"><div class="emi-bd-val" id="bdInterest">₹17,521</div><div class="emi-bd-label">Total interest</div></div>
-        <div class="emi-breakdown-item"><div class="emi-bd-val" id="bdTotal">₹1,37,520</div><div class="emi-bd-label">Total payable</div></div>
+  <div class="emi-grid">
+    <div class="emi-col">
+      <div class="emi-quick" id="emiQuick">
+        <span>Quick load a scooter</span>
+        <div class="emi-presets short" id="presetsRow"></div>
+      </div>
+      <div class="emi-card emi-loan" id="emiLoan">
+        <div class="emi-card-t">Loan vs monthly EMI</div>
+        <div class="emi-tiles"><span>Loan amount<b id="tLoan">₹1,19,999</b></span> <span>Monthly EMI<b class="g"><span id="tEmi">₹3,820</span> <small>/mo</small></b></span></div>
+        <div id="emiPriceSlotD"></div>
+        <div class="emi-sl">
+          <div class="emi-sl-h">Down payment <b id="downVal">₹20,000</b></div>
+          <input type="range" class="emi-range" id="slDown" min="0" max="150000" step="5000" value="20000" oninput="calc()" aria-label="Down payment"/>
+          <div class="emi-sl-e"><span>₹0</span> <span>₹1,50,000</span></div>
+        </div>
+        <div class="emi-sl">
+          <div class="emi-sl-h">Interest rate (p.a.) <b id="rateVal">9.5%</b></div>
+          <input type="range" class="emi-range" id="slRate" min="6" max="18" step="0.5" value="9.5" oninput="calc()" aria-label="Interest rate"/>
+          <div class="emi-sl-e"><span>6%</span> <span>18%</span></div>
+        </div>
+      </div>
+      <div class="emi-card emi-ten">
+        <div class="emi-card-t">Loan tenure <small id="tenureVal">36 months</small></div>
+        <input type="hidden" id="slTenure" value="36"/>
+        <div class="emi-tens" id="emiTens" role="group" aria-label="Loan tenure in months"><button type="button" data-n="12">12</button><button type="button" data-n="24">24</button><button type="button" data-n="36" class="on">36</button><button type="button" data-n="48">48</button><button type="button" data-n="60">60</button></div>
       </div>
     </div>
-
-    <div class="insurance-row mt-20">
-      <div class="insurance-item"><div class="ins-label">5-year insurance (est.)</div><div class="ins-val" id="insEst">₹12,000</div></div>
-      <div class="insurance-item"><div class="ins-label">Registration charges (est.)</div><div class="ins-val" id="regEst">₹4,200</div></div>
-      <div class="insurance-item"><div class="ins-label">On-road total (est.)</div><div class="ins-val" id="onRoadEst">₹1,56,199</div></div>
+    <div class="emi-col">
+      <div class="emi-result" id="emiResultCard">
+        <div class="emi-rtop"><span>Monthly EMI</span> <span class="emi-rsc" id="emiRsc" hidden><img id="emiRscImg" src="" alt="" width="40" height="32"/><span id="emiRscName" translate="no"></span></span></div>
+        <div class="emi-big"><b id="emiResult">₹3,820</b> <span>/mo</span></div>
+        <div class="emi-rchips"><span id="chDown">₹20,000 down</span> <span id="chTen">36 months</span> <span id="chRate">9.5% p.a.</span></div>
+        <div id="emiPriceSlotM">
+          <div class="emi-sl" id="emiPriceBox">
+            <div class="emi-sl-h">Scooter price (ex-showroom) <b id="priceVal">₹1,39,999</b></div>
+            <input type="range" class="emi-range" id="slPrice" min="50000" max="300000" step="5000" value="139999" oninput="calc()" aria-label="Scooter price"/>
+            <div class="emi-sl-e"><span>₹50,000 min</span> <span class="emi-sel">Selected: <span id="priceSel">₹1,39,999</span></span> <span>₹3,00,000 max</span></div>
+          </div>
+        </div>
+        <div class="emi-rsum">
+          <div class="emi-bar"><span class="emiBarLoan"></span><i></i></div>
+          <div class="emi-rtiles"><span>Loan amount<b id="rLoan"></b></span> <span>Total interest<b id="rInt"></b></span> <span>Total payable<b id="rTot"></b></span></div>
+        </div>
+      </div>
+      <section class="emi-pay" id="emiPay">
+        <h2 class="emi-h2">What you pay over <span id="payN">36</span> months</h2>
+        <div class="emi-card">
+          <div class="emi-bar"><span class="emiBarLoan"></span><i></i></div>
+          <div class="emi-key"><span><i></i>Loan</span> <span><i></i>Interest</span></div>
+          <div class="emi-rows">
+            <div class="emi-row">Loan amount <b id="bdLoan">₹1,19,999</b></div>
+            <div class="emi-row">Total interest <b id="bdInterest">₹17,521</b></div>
+            <div class="emi-row strong">Total payable <b id="bdTotal">₹1,37,520</b></div>
+          </div>
+        </div>
+      </section>
+      <!-- lead form (new on this page, key "emi"): loan offers and the on-road price -->
+      <div class="emi-lead" id="swLeadMount" data-lead-kind="emi"></div>
     </div>
   </div>
+
+  <section class="emi-sec emi-two" id="emiOnroad">
+    <div>
+      <h2 class="emi-h2">On-road estimate</h2>
+      <div class="emi-card" style="padding-top:6px;padding-bottom:6px;gap:0">
+        <div class="emi-rows">
+          <div class="emi-row"><span>5-year insurance<small>Estimate</small></span><b id="insEst">₹12,000</b></div>
+          <div class="emi-row"><span>Registration charges<small>Estimate</small></span><b id="regEst">₹4,200</b></div>
+          <div class="emi-row strong"><span>On-road total<small>Estimate</small></span><b id="onRoadEst">₹1,56,199</b></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="emi-hdr"><div><h2 class="emi-h2">Shorter or longer loan?</h2><p class="emi-note" id="tenNote" style="margin-top:4px"></p></div></div>
+      <div class="emi-card" style="padding-top:10px;padding-bottom:10px;gap:0">
+        <div id="emiTenTable"></div>
+      </div>
+    </div>
+  </section>
 
   <!-- SCOOTER EMI COMPARISON -->
-  <div class="emi-main-card" style="margin-top:24px">
-    <div class="emi-section-title">Compare EMIs — all scooters</div>
-    <p style="font-size:13px;color:var(--ink-3);margin-bottom:16px">Based on ₹20,000 down · 36 months · 9.5% p.a.</p>
-    <div id="emiCompareList"></div>
-  </div>
-</div>
+  <section class="emi-sec" id="emiCompare">
+    <div class="emi-hdr"><div><h2 class="emi-h2">Compare EMIs, all scooters</h2><p class="emi-note" style="margin-top:4px">Based on ₹20,000 down · 36 months · 9.5% p.a.</p></div><a href="#emiCompare" onclick="emiShowAll();return false">All <span data-sw="models">78</span> scooters<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="rd-chips" id="emiBands"><button type="button" class="rd-chip rd-chip-on" data-b="all">Lowest EMI</button><button type="button" class="rd-chip" data-b="u1">Under ₹1 lakh</button><button type="button" class="rd-chip" data-b="u15">₹1 to 1.5 lakh</button><button type="button" class="rd-chip" data-b="o15">Above ₹1.5 lakh</button></div>
+    <div class="emi-list short" id="emiCompareList"></div>
+    <button type="button" class="emi-all" id="emiAllBtn" onclick="emiShowAll()"><span id="emiAllTx">All scooters</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </section>
 
-<!-- RIGHT PANEL -->
-<div style="position:sticky;top:80px;display:flex;flex-direction:column;gap:16px">
-  <div class="card card-pad">
-    <div class="label-sm mb-12">Key EMI tips</div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <div class="trust-item"><span style="font-size:13px;line-height:1.5">Put down <strong>20–30%</strong> to significantly reduce monthly EMI and total interest.</span></div>
-      <div class="trust-item"><span style="font-size:13px;line-height:1.5">24-month tenure has higher EMI but saves ₹8,000–12,000 in interest vs 48 months.</span></div>
-      <div class="trust-item"><span style="font-size:13px;line-height:1.5">EV-specific loans from HDFC, SBI, and Bajaj Finance offer 7.5–9% rates — lower than standard auto loans.</span></div>
-      <div class="trust-item"><span style="font-size:13px;line-height:1.5">PM E-DRIVE subsidy of up to <strong id="emiSubCap">₹5,000</strong> (<span id="emiSubRate">₹2,500</span> per kWh) is taken off the ex-showroom price at the dealer, before EMI is worked out. <a href="/guide-subsidy-history">Earlier subsidy: FAME and FAME-III</a></span></div>
-      <div class="trust-item"><span style="font-size:13px;line-height:1.5">Pre-approved loans from banks may offer better rates than in-house dealer financing.</span></div>
+  <section class="emi-sec">
+    <div class="emi-hdr"><h2 class="emi-h2">Key EMI tips</h2><a href="/guide-emi-down-payment">EMI and down payment guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="emi-tips">
+      <div class="emi-tip"><i>1</i><span>Put down <strong>20 to 30%</strong> to significantly reduce monthly EMI and total interest.</span></div>
+      <div class="emi-tip"><i>2</i><span>24-month tenure has higher EMI but saves ₹8,000 to ₹12,000 in interest vs 48 months.</span></div>
+      <div class="emi-tip"><i>3</i><span>EV-specific loans from HDFC, SBI, and Bajaj Finance offer 7.5 to 9% rates, lower than standard auto loans.</span></div>
+      <div class="emi-tip"><i>4</i><span>PM E-DRIVE subsidy of up to <strong id="emiSubCap">₹5,000</strong> (<span id="emiSubRate">₹2,500</span> per kWh) is taken off the ex-showroom price at the dealer, before EMI is worked out. <a href="/guide-subsidy-history">Earlier subsidy: FAME and FAME-III</a></span></div>
+      <div class="emi-tip"><i>5</i><span>Pre-approved loans from banks may offer better rates than in-house dealer financing.</span></div>
     </div>
-  </div>
+    <a class="emi-guide" href="/guide-emi-down-payment"><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></i><span>EMI and down payment guide<small>The full read</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  </section>
 
-  <div class="card card-pad">
-    <div class="label-sm mb-12">EV vs Petrol savings</div>
-    <div class="spec-table-wrap">
-      <table style="width:100%;border-collapse:collapse;font-size:13px">
-        <tr style="background:var(--surf-2)"><td style="padding:8px 10px;font-weight:700">50 km/day × 30 days</td><td style="padding:8px 10px;text-align:right;font-weight:700"></td></tr>
-        <tr><td style="padding:8px 10px;color:var(--ink-3);border-bottom:1px solid var(--border)">Petrol cost/mo</td><td style="padding:8px 10px;border-bottom:1px solid var(--border);text-align:right;color:var(--red);font-weight:600">₹4,200–5,400</td></tr>
-        <tr><td style="padding:8px 10px;color:var(--ink-3);border-bottom:1px solid var(--border)">EV electricity/mo</td><td style="padding:8px 10px;border-bottom:1px solid var(--border);text-align:right;color:var(--g);font-weight:600">₹450–750</td></tr>
-        <tr style="background:var(--g-tint)"><td style="padding:10px;font-weight:700">Monthly savings</td><td style="padding:10px;text-align:right;font-weight:800;color:var(--g-dim);font-size:16px">₹3,450–4,650</td></tr>
-      </table>
+  <section class="emi-sec emi-two emi-end">
+    <div>
+      <div><h2 class="emi-h2">EV vs petrol savings</h2><p class="emi-note" style="margin-top:4px">50 km a day, 30 days a month</p></div>
+      <div class="emi-save">
+        <div class="emi-row">Petrol cost a month <b>₹4,200 to ₹5,400</b></div>
+        <div class="emi-row">EV electricity a month <b>₹450 to ₹750</b></div>
+        <div class="emi-mint">Monthly savings <b>₹3,450 to ₹4,650</b></div>
+        <p>At ₹3,500 a month saved, a ₹1.4 lakh scooter pays for itself in <strong>40 months</strong> against petrol.</p>
+      </div>
     </div>
-    <p style="font-size:12px;color:var(--ink-3);margin-top:10px;line-height:1.6">At ₹3,500/month savings, a ₹1.4L scooter pays for itself in <strong>40 months</strong> vs petrol.</p>
-  </div>
-
-  <div class="card card-pad" style="text-align:center">
-    
-    <h4 class="mb-8">Ready to apply for a loan?</h4>
-    <p style="font-size:13px;color:var(--ink-3);margin-bottom:14px">Compare rates from HDFC, SBI, Bajaj Finance, ICICI and more.</p>
-    <a href="/electric-scooter-price" style="text-decoration:none"><button class="btn btn-primary btn-full">See on-road prices for every model →</button></a>
-  </div>
-</div>
-
-</div><!-- /emi-layout -->
-</div><!-- /container -->
+    <div class="emi-apply">
+      <h2>Ready to apply for a loan?</h2>
+      <p>Compare rates from HDFC, SBI, Bajaj Finance, ICICI and more.</p>
+      <a href="/electric-scooter-price">On-road prices for every model<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+</main>
 
 <div id="footerMount"></div>
 </div>
 
-<script src="/min/data.js?v=8ee36d2a"></script>
+<script src="/min/data.js?v=03f3482e"></script>
 <script src="/min/seo.js?v=796725cb"></script>
 <script src="/min/outbound.js?v=373ff4f8"></script>
-<script src="/min/components.js?v=ea7f37e9"></script>
+<script src="/min/components.js?v=8ae414c0"></script>
 <script>
 document.getElementById('navMount').innerHTML=navHTML('emi');
 document.getElementById('footerMount').innerHTML=footerHTML();
+const $e=id=>document.getElementById(id);
 // subsidy tip follows data/subsidy.json
-if(typeof SUBSIDY!=='undefined'&&SUBSIDY.central){const c=SUBSIDY.central,r=n=>'₹'+Number(n).toLocaleString('en-IN');document.getElementById('emiSubCap').textContent=r(c.cap);document.getElementById('emiSubRate').textContent=r(c.ratePerKwh);}
+if(typeof SUBSIDY!=='undefined'&&SUBSIDY.central){const c=SUBSIDY.central,r=n=>'₹'+Number(n).toLocaleString('en-IN');$e('emiSubCap').textContent=r(c.cap);$e('emiSubRate').textContent=r(c.ratePerKwh);}
 
-// Presets
-document.getElementById('presetsRow').innerHTML=SCOOTERS_DB.map(s=>`
-  <button class="preset-btn" onclick="loadPreset(${s.price},'${s.priceDisplay}',this)">${s.name}</button>`).join('');
+// lead box words for this page (same form, key "emi")
+document.addEventListener('DOMContentLoaded',()=>{const lb=document.querySelector('#swLeadMount [data-lead-form]');if(lb){const h=lb.querySelector('.cl-form .cl-h');if(h)h.textContent='Get loan offers and the on-road price';const b=$e('clSubmit');if(b)b.textContent='Get my offers';}});
+
+// Presets: every scooter on the site, most viewed first
+const MV=((typeof MOST_VIEWED!=='undefined'&&MOST_VIEWED.models)||[]).map(m=>m.id);
+const PRESETS=[...SCOOTERS_DB].sort((a,b)=>{const ia=MV.indexOf(a.id),ib=MV.indexOf(b.id);return (ia<0?999:ia)-(ib<0?999:ib);});
+let curPreset=null;
+$e('presetsRow').innerHTML=PRESETS.map(s=>`<button type="button" class="rd-chip preset-btn" data-id="${s.id}" onclick="loadPreset(${s.price},'${s.priceDisplay}',this)" translate="no">${s.name}</button>`).join('')+
+  `<button type="button" class="rd-chip emi-more-chip" onclick="this.parentElement.classList.remove('short')">All ${SCOOTERS_DB.length}</button>`;
 
 window.loadPreset=function(price,disp,btn){
-  document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('slPrice').value=price;
+  document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('on','active'));
+  btn.classList.add('on','active');
+  curPreset=SCOOTERS_DB.find(s=>s.id===btn.dataset.id)||null;
+  $e('slPrice').value=price;
   calc();
 };
 
@@ -287,46 +358,74 @@ function calcEMI(p,r,n){
   const rm=r/100/12;
   return p*rm*Math.pow(1+rm,n)/(Math.pow(1+rm,n)-1);
 }
+const fill=el=>el.style.setProperty('--p',((el.value-el.min)/(el.max-el.min)*100)+'%');
 
 window.calc=function(){
-  const price=+document.getElementById('slPrice').value;
-  const down=+document.getElementById('slDown').value;
-  const tenure=+document.getElementById('slTenure').value;
-  const rate=+document.getElementById('slRate').value;
-  document.getElementById('priceVal').textContent=fmt(price);
-  document.getElementById('downVal').textContent=fmt(down);
-  document.getElementById('tenureVal').textContent=tenure+' months';
-  document.getElementById('rateVal').textContent=rate.toFixed(1)+'%';
+  const price=+$e('slPrice').value;
+  const down=+$e('slDown').value;
+  const tenure=+$e('slTenure').value;
+  const rate=+$e('slRate').value;
+  if(curPreset&&curPreset.price!==price) curPreset=null, document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('on','active'));
+  ['slPrice','slDown','slRate'].forEach(id=>fill($e(id)));
+  $e('priceVal').textContent=fmt(price); $e('priceSel').textContent=fmt(price);
+  $e('downVal').textContent=fmt(down);
+  $e('tenureVal').textContent=tenure+' months';
+  $e('rateVal').textContent=rate.toFixed(1)+'%';
   const loan=Math.max(0,price-down);
   const emi=Math.round(calcEMI(loan,rate,tenure));
   const totalPay=emi*tenure;
   const interest=totalPay-loan;
-  document.getElementById('emiResult').textContent=fmt(emi);
-  document.getElementById('bdLoan').textContent=fmt(loan);
-  document.getElementById('bdInterest').textContent=fmt(interest);
-  document.getElementById('bdTotal').textContent=fmt(totalPay);
-  document.getElementById('insEst').textContent=fmt(price*0.085);
-  document.getElementById('regEst').textContent=fmt(price*0.03);
-  document.getElementById('onRoadEst').textContent=fmt(price+price*0.085+price*0.03);
+  $e('emiResult').textContent=fmt(emi); $e('tEmi').textContent=fmt(emi);
+  $e('bdLoan').textContent=fmt(loan); $e('tLoan').textContent=fmt(loan); $e('rLoan').textContent=fmt(loan);
+  $e('bdInterest').textContent=fmt(interest); $e('rInt').textContent=fmt(interest);
+  $e('bdTotal').textContent=fmt(totalPay); $e('rTot').textContent=fmt(totalPay);
+  $e('insEst').textContent=fmt(price*0.085);
+  $e('regEst').textContent=fmt(price*0.03);
+  $e('onRoadEst').textContent=fmt(price+price*0.085+price*0.03);
+  $e('chDown').textContent=fmt(down)+' down'; $e('chTen').textContent=tenure+' months'; $e('chRate').textContent=rate+'% p.a.'; $e('payN').textContent=tenure;
+  document.querySelectorAll('.emiBarLoan').forEach(b=>b.style.width=(totalPay>0?loan/totalPay*100:100)+'%');
+  document.querySelectorAll('#emiTens button').forEach(b=>b.classList.toggle('on',+b.dataset.n===tenure));
+  const rsc=$e('emiRsc'); rsc.hidden=!curPreset;
+  if(curPreset){ $e('emiRscImg').src=curPreset.cardImg; $e('emiRscName').textContent=curPreset.fullName||curPreset.name; }
+  // the same EMI worked out for 12 to 60 months
+  $e('emiTenTable').innerHTML='<div class="emi-tt hd"><span>Tenure</span> <span>EMI</span> <span>Interest</span></div>'+[12,24,36,48,60].map(n=>{const e=Math.round(calcEMI(loan,rate,n));return `<div class="emi-tt${n===tenure?' on':''}"><span>${n} months</span> <span>${fmt(e)}</span> <span>${fmt(e*n-loan)}</span></div>`}).join('');
+  $e('tenNote').textContent=(curPreset?(curPreset.name+', '):'')+fmt(down)+' down, '+rate+'% p.a.';
 };
+document.querySelectorAll('#emiTens button').forEach(b=>b.addEventListener('click',()=>{ $e('slTenure').value=b.dataset.n; calc(); }));
 
-// EMI compare list
-document.getElementById('emiCompareList').innerHTML=SCOOTERS_DB.map(s=>{
-  const loan=s.price-20000;
-  const emi=Math.round(calcEMI(loan,9.5,36));
-  return `<div class="emi-scooter-row">
-    <div class="emi-sc-img"><img src="${s.cardImg}" alt="${s.name}" loading="lazy" onerror="this.parentElement.style.background='var(--surf-3)'"/></div>
-    <div class="emi-sc-info">
-      <div class="emi-sc-name">${s.fullName||(s.brand+" "+s.name)}</div>
-      <div class="emi-sc-price">${s.priceDisplay} ex-showroom</div>
-    </div>
-    <div>
-      <div class="emi-sc-emi">${fmt(emi)}/mo</div>
-      <div class="emi-sc-emi-note">36 mo · 9.5%</div>
-    </div>
-    <a href="/scooters/${s.id}"><button class="btn btn-ghost btn-sm">Details</button></a>
-  </div>`;
-}).join('');
+// EMI compare list (same basis as before: ₹20,000 down, 36 months, 9.5%)
+const CMP=SCOOTERS_DB.map(s=>({s,emi:Math.round(calcEMI(s.price-20000,9.5,36))})).sort((a,b)=>a.emi-b.emi);
+let band='all';
+function renderCompare(){
+  const list=CMP.filter(({s})=>band==='all'||(band==='u1'&&s.price<100000)||(band==='u15'&&s.price>=100000&&s.price<=150000)||(band==='o15'&&s.price>150000));
+  $e('emiCompareList').innerHTML=list.map(({s,emi})=>`<a class="emi-sr" href="/scooters/${s.id}">
+    <span class="emi-sr-img"><img src="${s.cardImg}" alt="${s.name}" loading="lazy" width="64" height="52"/></span>
+    <span class="emi-sr-n"><span translate="no">${s.fullName||(s.brand+" "+s.name)}</span> <small>${s.priceDisplay} ex-showroom</small></span>
+    <span class="emi-sr-e"><span>${fmt(emi)}<small>/mo</small></span><em>36 mo · 9.5%</em></span>
+  </a>`).join('');
+  $e('emiAllTx').textContent=band==='all'?`All ${list.length} scooters`:`All ${list.length}`;
+  $e('emiAllBtn').hidden=!$e('emiCompareList').classList.contains('short')||list.length<=5;
+}
+window.emiShowAll=function(){ $e('emiCompareList').classList.remove('short'); $e('emiAllBtn').hidden=true; };
+document.querySelectorAll('#emiBands .rd-chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('#emiBands .rd-chip').forEach(x=>x.classList.remove('rd-chip-on'));c.classList.add('rd-chip-on');band=c.dataset.b;renderCompare();}));
+renderCompare();
+
+// the price slider sits in the EMI card on phones, with the loan sliders on desktop
+const mq=matchMedia('(min-width:901px)');
+function placePrice(){ (mq.matches?$e('emiPriceSlotD'):$e('emiPriceSlotM')).appendChild($e('emiPriceBox')); }
+placePrice(); mq.addEventListener&&mq.addEventListener('change',placePrice);
+
+// steps: tick as you pass each part of the calculator
+(function(){
+  const links=[...document.querySelectorAll('#emiSteps a')];
+  const tgt=a=>{const t=$e(a.dataset.t);return t&&t.offsetParent!==null?t:$e('emiResultCard');};
+  links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=tgt(a);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-140,behavior:'smooth'});}));
+  function upd(){
+    let cur=0; links.forEach((a,i)=>{ if(tgt(a).getBoundingClientRect().top<innerHeight*0.45) cur=i; });
+    links.forEach((a,i)=>{a.classList.toggle('done',i<cur);a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',upd,{passive:true}); upd();
+})();
 
 calc();
 </script>

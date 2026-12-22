@@ -4,13 +4,15 @@
    Test rows go to the Sheet's "Tests" tab, with copies in "Tests: Match quiz" and
    "Tests: Homepage form" (the test versions of the per-form tabs). Writes reports/lead-test.json. */
 const fs = require('fs');
+// LEAD_TEST_BASE: test another deployment (a preview) instead of the live site
+const BASE = (process.env.LEAD_TEST_BASE || 'https://www.escooterwale.in').replace(/\/$/, '');
 const { chromium } = require('playwright');
 (async () => {
   const out = { ranAt: new Date().toISOString() };
   const b = await chromium.launch();
   try {
     const p = await (await b.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36' })).newPage();
-    await p.goto('https://www.escooterwale.in/match', { waitUntil: 'networkidle', timeout: 60000 });
+    await p.goto(BASE + '/match', { waitUntil: 'networkidle', timeout: 60000 });
     await p.waitForTimeout(4000);
     out.page = await p.title();
     out.result = await p.evaluate(async () => {
@@ -26,7 +28,12 @@ const { chromium } = require('playwright');
   // the name and mobile forms as a visitor uses them: fill the form on the live page and press
   // Submit. The request is marked as a test on its way out, so the row lands in Tests, not Leads.
   out.pageForms = {};
-  for (const [label, url] of [['city', 'https://www.escooterwale.in/cities/delhi'], ['scooter', 'https://www.escooterwale.in/scooters/ather-energy-450x-3point7-kwh'], ['home', 'https://www.escooterwale.in/'], ['city-hindi', 'https://www.escooterwale.in/hi/cities/patna']]) {
+  // every page form, one per Sheet tab (the 2026 redesign added emi, compare, article, launches, price, demand)
+  const FORMS = [['city', '/cities/delhi'], ['scooter', '/scooters/ather-energy-450x-3point7-kwh'], ['home', '/'], ['city-hindi', '/hi/cities/patna'],
+    ['brand', '/brands/ather-energy'], ['listings', '/listings'], ['best', '/best/family'], ['guide', '/guide-subsidy'], ['emi', '/emi'],
+    ['compare', '/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh'], ['article', '/articles/ev-running-costs'],
+    ['launches', '/launches'], ['price', '/electric-scooter-price'], ['demand', '/demand-mein-hai']];
+  for (const [label, path] of FORMS) { const url = BASE + path;
     const r = { url };
     try {
       const ctx = await b.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36' });
@@ -37,7 +44,9 @@ const { chromium } = require('playwright');
       });
       await p.goto(url, { waitUntil: 'networkidle', timeout: 60000 }); await p.waitForTimeout(3000);
       r.formOnPage = await p.$('#clForm') !== null;
-      await p.fill('#clName', 'Form Test ' + label); await p.fill('#clMobile', '9999999997'); await p.check('#clConsent');
+      await p.fill('#clName', 'Form Test ' + label); await p.fill('#clMobile', '9999999997'); if (await p.$('#clConsent')) await p.check('#clConsent');
+      if (await p.$('#clCity') && await p.isVisible('#clCity')) { const o = await p.$$eval('#clCity option', os => os.map(x => x.value).filter(Boolean)); if (o[0]) await p.selectOption('#clCity', o[0]); }
+      await p.evaluate(() => document.getElementById('clForm').scrollIntoView());
       await p.waitForTimeout(3200); // the API ignores forms sent faster than a person types
       await p.click('#clSubmit'); await p.waitForTimeout(8000);
       r.thanksShown = await p.isVisible('#clDone'); r.errorShown = await p.evaluate(() => [...document.querySelectorAll('.cl-err')].filter(e => !e.hidden).map(e => e.id));

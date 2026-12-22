@@ -22,9 +22,9 @@ const ORG = {
   url: `${BASE}/`,
   logo: { '@type': 'ImageObject', url: `${BASE}/images/escooterwale_logo.png` },
   image: `${BASE}/og-image.jpg`,
-  description: `Independent electric scooter comparison and review platform for India. Real-world range testing, ScootScore ratings and buyer guides across ${SCOOTERS_DB.length} models from ${BRANDS_DB.length} brands.`,
+  description: `Electric scooter comparison and review platform for India. Real-world range, ScootScore ratings and buyer guides across ${SCOOTERS_DB.length} models from ${BRANDS_DB.length} brands.`,
   areaServed: { '@type': 'Country', name: 'India' },
-  knowsAbout: ['Electric scooters','Electric two-wheelers','EV range testing','PM e-Drive subsidy','Indian EV market']
+  knowsAbout: ['Electric scooters','Electric two-wheelers','Electric scooter real range','PM e-Drive subsidy','Indian EV market']
   // TODO Abhishek: add "sameAs": ["https://instagram.com/...","https://youtube.com/..."] once profiles are live
 };
 
@@ -106,7 +106,7 @@ inject('listings.html', [ORG, WEBSITE,
           additionalProperty: [
             { '@type': 'PropertyValue', name: 'Battery capacity', value: s.battery },
             { '@type': 'PropertyValue', name: 'Claimed range (IDC)', value: s.range },
-            { '@type': 'PropertyValue', name: 'Real-world range', value: s.realRange, description: s.realRangeEstimated ? 'Estimated by EScooterwale from the claimed range, not yet tested' : 'Tested by EScooterwale' },
+            { '@type': 'PropertyValue', name: 'Real-world range', value: s.realRange, description: 'Worked out from the claimed range' },
             { '@type': 'PropertyValue', name: 'Top speed', value: s.speed },
             { '@type': 'PropertyValue', name: 'Charging time', value: s.charging },
             { '@type': 'PropertyValue', name: 'Kerb weight', value: s.weight },
@@ -140,57 +140,22 @@ inject('listings.html', [ORG, WEBSITE,
   }
 ]);
 
-/* ── 3. Real range test: Article + Dataset ───────────────── */
-const RANGE_ROWS = [
-  ['TVS iQube ST 5.3 kWh', 212, 165], ['Ola Electric S1 Pro+ 5.2 kWh', 320, 155],
-  ['Pure EV ETrance+ 4.5 kWh', 171, 148], ['Ola Electric S1 Pro 4 kWh', 176, 140],
-  ['Ather Energy 450X 3.7 kWh', 161, 125], ['Hero Vida V2 Pro 3.94 kWh', 143, 118],
-  ['Bajaj Chetak 3503 3.5 kWh', 153, 116], ['Ampere Nexus ST 3 kWh', 136, 112]
-];
+/* ── 3. Real range guide: Article ───────────────────────── */
 inject('guide-real-range.html', [ORG, WEBSITE,
-  crumbs([{ name: 'Home', url: `${BASE}/` }, { name: 'Guides', url: `${BASE}/listings` }, { name: 'Real range test results' }]),
+  crumbs([{ name: 'Home', url: `${BASE}/` }, { name: 'Guides', url: `${BASE}/trending` }, { name: 'Real range' }]),
   {
     '@type': ['Article', 'TechArticle'],
     '@id': `${BASE}/guide-real-range#article`,
-    headline: 'Real range test: 8 scooters, same Mumbai route, honest results',
-    description: 'Eight popular Indian electric scooters ridden to zero on the same 10 km Mumbai loop. IDC claimed range versus measured real-world range, with full test conditions.',
+    headline: 'Real range of electric scooters: claimed range vs what you get',
+    description: `Claimed (IDC) range and real range, worked out from the claimed range, for all ${SCOOTERS_DB.length} electric scooters on sale in India.`,
     url: `${BASE}/guide-real-range`,
     datePublished: '2026-03-01',
-    dateModified: '2026-03-01',
-    author: { '@type': 'Organization', name: 'EScooterwale Test Team', url: `${BASE}/` },
+    dateModified: new Date().toISOString().slice(0, 10),
+    author: { '@type': 'Organization', name: 'EScooterwale Editorial', url: `${BASE}/` },
     publisher: { '@id': ORG_ID },
     isPartOf: { '@id': SITE_ID },
     inLanguage: 'en-IN',
-    articleSection: 'EV range testing',
-    about: { '@type': 'Thing', name: 'Electric scooter real-world range in India' }
-  },
-  {
-    '@type': 'Dataset',
-    '@id': `${BASE}/guide-real-range#dataset`,
-    name: 'EScooterwale Real Range Test 2026 — 8 Indian electric scooters',
-    description: 'Measured real-world range for eight electric scooters sold in India, tested on an identical 10 km Mumbai urban loop from 100% to 0% state of charge. Single 72 kg rider, Normal/City mode, mixed morning traffic, 28-32°C. Average IDC-to-real efficiency across the set was 77.4%.',
-    url: `${BASE}/guide-real-range`,
-    license: `${BASE}/guide-real-range`,
-    creator: { '@type': 'Organization', name: 'EScooterwale Test Team', '@id': ORG_ID },
-    publisher: { '@id': ORG_ID },
-    datePublished: '2026-03-01',
-    temporalCoverage: '2026-03',
-    spatialCoverage: { '@type': 'Place', name: 'Mumbai, Maharashtra, India' },
-    measurementTechnique: 'Full-discharge road test on a fixed 10 km urban loop, single 72 kg rider, Normal/City riding mode, mixed morning traffic, ambient 28-32°C, 100% to 0% state of charge',
-    keywords: ['electric scooter range','real world range','IDC range','India EV','range test'],
-    variableMeasured: [
-      { '@type': 'PropertyValue', name: 'IDC claimed range', unitCode: 'KMT', description: 'Manufacturer claimed range under the Indian Driving Cycle' },
-      { '@type': 'PropertyValue', name: 'Real-world range', unitCode: 'KMT', description: 'Measured range to zero state of charge on the test loop' },
-      { '@type': 'PropertyValue', name: 'IDC-to-real efficiency', unitText: 'percent', value: 77.4, description: 'Measured range as a percentage of the IDC claim, averaged across all 8 scooters' }
-    ],
-    hasPart: RANGE_ROWS.map(([name, idc, real]) => ({
-      '@type': 'Observation',
-      name: `${name} range test result`,
-      measuredProperty: 'Real-world range',
-      measuredValue: real,
-      unitCode: 'KMT',
-      description: `${name}: ${idc} km IDC claimed, ${real} km measured real-world range (${Math.round(real / idc * 1000) / 10}% of claim).`
-    }))
+    about: { '@type': 'Thing', name: 'Electric scooter real range in India' }
   }
 ]);
 

@@ -22,6 +22,7 @@
    /best/<cat>/index.html          6 category pages
    /compare/<a>-vs-<b>/index.html  top comparison pages
    /articles/<id>/index.html       3 article pages
+   /articles/index.html            the list of articles and news
 
    Identity is passed to the page via window.__SW_* which the
    templates read before falling back to the query string.
@@ -32,7 +33,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 const { SCOOTERS_ALL: SCOOTERS_DB, BRANDS_DB, CITIES_DB } = require('./data.js'); // every model page, discontinued ones too
 
-const ORIGIN = 'http://127.0.0.1:8877';   // local static server for the source files
+const ORIGIN = process.env.PRERENDER_ORIGIN || 'http://127.0.0.1:8877';   // local static server for the source files
 const BASE = 'https://www.escooterwale.in';
 const BEST_CATS = ['daily-commute', 'under-1-lakh', 'under-1-5l', 'family', 'best-range', 'tier2-cities'];
 const ARTICLES = ['ola-s1-pro-review', 'fame-3-guide', 'ev-running-costs'];
@@ -166,6 +167,15 @@ async function renderOne(page, { url, inject, outDir, canonical }) {
     canonical: `${BASE}/articles/${a}`
   }));
 
+  // the list of every article and news item (/articles, redesign 2026)
+  jobs.push({
+    label: 'article list',
+    url: `${ORIGIN}/article.html?list=1`,
+    inject: 'window.__SW_ART_LIST__=true;',
+    outDir: 'articles',
+    canonical: `${BASE}/articles`
+  });
+
   PAIRS.forEach(([a, b]) => {
     const slug = `${a.id}-vs-${b.id}`;
     jobs.push({
@@ -177,6 +187,9 @@ async function renderOne(page, { url, inject, outDir, canonical }) {
     });
   });
 
+  // --only=<label start> renders just those pages (e.g. --only=article), for checking one template
+  const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
+  if (only) jobs.splice(0, jobs.length, ...jobs.filter(j => j.label.startsWith(only)));
   console.log(`pre-rendering ${jobs.length} pages\n`);
   let done = 0, failed = 0;
   const CONCURRENCY = 6;

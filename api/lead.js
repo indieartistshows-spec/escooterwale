@@ -19,14 +19,16 @@ const TAB = 'Leads', TEST_TAB = 'Tests';
 // one tab per form, next to the master "Leads" tab
 const FORM_TABS = { quiz: 'Match quiz', home: 'Homepage form', city: 'City page form', scooter: 'Scooter page form',
   guide: 'Guide page form', best: 'Best page form', onroad: 'On-road price button',
-  brand: 'Brand page form', listings: 'All scooters page form' };
+  brand: 'Brand page form', listings: 'All scooters page form',
+  emi: 'EMI page form', article: 'Article page form', launches: 'Launches page form', compare: 'Compare page form', price: 'Price list page form', trending: 'Trending page form', demand: 'Demand page form' };
 const formKey = f => (FORM_TABS[f] ? f : 'quiz');
 const formTab = (f, test) => (test ? TEST_TAB + ': ' : '') + FORM_TABS[formKey(f)];
 // which form an existing master row came from, read from the stage note in "Other answers" (column O)
 const STAGE_FORM = { 'homepage form': 'home', 'city page form': 'city', 'scooter page form': 'scooter',
   'guide page form': 'guide', 'best page form': 'best', 'on-road price button': 'onroad',
-  'brand page form': 'brand', 'all scooters page form': 'listings' };
-const STAGE_OF = { city: 'city page form', scooter: 'scooter page form', home: 'homepage form', guide: 'guide page form', best: 'best page form', onroad: 'on-road price button', brand: 'brand page form', listings: 'all scooters page form' };
+  'brand page form': 'brand', 'all scooters page form': 'listings',
+  'emi page form': 'emi', 'article page form': 'article', 'launches page form': 'launches', 'compare page form': 'compare', 'price list page form': 'price', 'trending page form': 'trending', 'demand page form': 'demand' };
+const STAGE_OF = { city: 'city page form', scooter: 'scooter page form', home: 'homepage form', guide: 'guide page form', best: 'best page form', onroad: 'on-road price button', brand: 'brand page form', listings: 'all scooters page form', emi: 'emi page form', article: 'article page form', launches: 'launches page form', compare: 'compare page form', price: 'price list page form', trending: 'trending page form', demand: 'demand page form' };
 const rowForm = r => { try { return STAGE_FORM[JSON.parse(r[14] || '{}').stage] || 'quiz'; } catch (e) { return 'quiz'; } };
 const HEADER = ['Submitted (IST)', 'Name', 'Mobile', 'Email', 'Pincode', 'City', 'State', 'Shortlist', 'Skipped (reason)',
   'Budget', 'Daily km', 'Riders', 'Charging', 'Priority', 'Other answers', 'Consent', 'Consent text', 'Language',
