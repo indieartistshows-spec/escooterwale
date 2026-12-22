@@ -566,7 +566,8 @@ document.getElementById('cmpTool').addEventListener('click',e=>{
   }
 });
 q.addEventListener('focus',showResults); q.addEventListener('input',showResults);
-document.addEventListener('click',e=>{ if(!res.hidden&&!e.target.closest('#cmpTool')){ res.hidden=true; drawSlots(); } });
+const cmpTool=document.getElementById('cmpTool');
+document.addEventListener('click',e=>{ if(!res.hidden&&!e.composedPath().includes(cmpTool)){ res.hidden=true; drawSlots(); } });
 go.addEventListener('click',()=>runCompare());
 
 function runCompare(opts){
