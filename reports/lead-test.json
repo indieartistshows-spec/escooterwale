@@ -1,40 +1,260 @@
 {
- "ranAt": "2026-12-01T12:58:38.160Z",
+ "ranAt": "2026-12-22T10:09:02.174Z",
  "page": "Match with your Dream EV Scooter | EScooterwale",
  "result": {
   "contact": {
    "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-01T12:58:47.242Z_b56557\",\"range\":\"Tests!A14:W14\",\"duplicate\":false,\"copy\":{\"tab\":\"Tests: Match quiz\",\"added\":1,\"range\":\"'Tests: Match quiz'!A7:W7\"}}"
+   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:09:10.185Z_8f6b7e\",\"range\":\"Tests!A16:W16\",\"duplicate\":false,\"copy\":{\"tab\":\"Tests: Match quiz\",\"added\":1,\"range\":\"'Tests: Match quiz'!A8:W8\"}}"
   },
   "final": {
    "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-01T12:58:47.242Z_b56557\",\"updated\":true,\"copy\":{\"tab\":\"Tests: Match quiz\",\"updated\":true}}"
+   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:09:10.185Z_8f6b7e\",\"updated\":true,\"copy\":{\"tab\":\"Tests: Match quiz\",\"updated\":true}}"
   },
   "home": {
    "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-01T12:58:49.822Z_f6e557\",\"range\":\"Tests!A15:W15\",\"duplicate\":false,\"copy\":{\"tab\":\"Tests: Homepage form\",\"added\":1,\"range\":\"'Tests: Homepage form'!A5:W5\"}}"
+   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:09:13.043Z_f2b710\",\"range\":\"Tests!A17:W17\",\"duplicate\":false,\"copy\":{\"tab\":\"Tests: Homepage form\",\"added\":1,\"range\":\"'Tests: Homepage form'!A6:W6\"}}"
   }
  },
  "pageForms": {
   "city": {
    "url": "https://www.escooterwale.in/cities/delhi",
    "formOnPage": true,
-   "error": "page.check: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#clConsent')\n"
+   "sent": {
+    "form": "city",
+    "city": "Delhi",
+    "shortlist": [],
+    "page": "/cities/delhi"
+   },
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:09:28.660Z_e951cd\",\"range\":\"Tests!A18:W18\",\"duplicate\":false,\"copy\":{\"tab\":\"Tests: City page form\",\"added\":1,\"range\":\"'Tests: City page form'!A4:W4\"}}",
+   "thanksShown": true,
+   "errorShown": [],
+   "pageErrors": []
   },
   "scooter": {
    "url": "https://www.escooterwale.in/scooters/ather-energy-450x-3point7-kwh",
    "formOnPage": true,
-   "error": "page.check: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#clConsent')\n"
+   "sent": {
+    "form": "scooter",
+    "city": "Mumbai",
+    "shortlist": [
+     "ather-energy-450x-3point7-kwh"
+    ],
+    "page": "/scooters/ather-energy-450x-3point7-kwh"
+   },
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:09:44.836Z_736733\",\"range\":\"Tests!A19:W19\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Scooter page form\",\"added\":1,\"range\":\"'Tests: Scooter page form'!A4:W4\"}}",
+   "thanksShown": true,
+   "errorShown": [],
+   "pageErrors": []
   },
   "home": {
    "url": "https://www.escooterwale.in/",
    "formOnPage": true,
-   "error": "page.check: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#clConsent')\n"
+   "sent": {
+    "form": "home",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
   },
   "city-hindi": {
    "url": "https://www.escooterwale.in/hi/cities/patna",
    "formOnPage": true,
-   "error": "page.check: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#clConsent')\n"
+   "sent": {
+    "form": "city",
+    "city": "Patna",
+    "shortlist": [],
+    "page": "/hi/cities/patna"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "brand": {
+   "url": "https://www.escooterwale.in/brands/ather-energy",
+   "formOnPage": true,
+   "sent": {
+    "form": "brand",
+    "city": "Mumbai",
+    "shortlist": [
+     "ather-energy-rizta-z-3point7-kwh"
+    ],
+    "page": "/brands/ather-energy"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "listings": {
+   "url": "https://www.escooterwale.in/listings",
+   "formOnPage": true,
+   "sent": {
+    "form": "listings",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/listings"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "best": {
+   "url": "https://www.escooterwale.in/best/family",
+   "formOnPage": true,
+   "sent": {
+    "form": "best",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/best/family"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "guide": {
+   "url": "https://www.escooterwale.in/guide-subsidy",
+   "formOnPage": true,
+   "sent": {
+    "form": "guide",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/guide-subsidy"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "emi": {
+   "url": "https://www.escooterwale.in/emi",
+   "formOnPage": true,
+   "sent": {
+    "form": "emi",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/emi"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "compare": {
+   "url": "https://www.escooterwale.in/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh",
+   "formOnPage": true,
+   "sent": {
+    "form": "compare",
+    "city": "Mumbai",
+    "shortlist": [
+     "ather-energy-450x-3point7-kwh"
+    ],
+    "page": "/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "article": {
+   "url": "https://www.escooterwale.in/articles/ev-running-costs",
+   "formOnPage": true,
+   "sent": {
+    "form": "article",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/articles/ev-running-costs"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "launches": {
+   "url": "https://www.escooterwale.in/launches",
+   "formOnPage": true,
+   "sent": {
+    "form": "launches",
+    "city": "",
+    "shortlist": [],
+    "page": "/launches"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "price": {
+   "url": "https://www.escooterwale.in/electric-scooter-price",
+   "formOnPage": true,
+   "sent": {
+    "form": "price",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/electric-scooter-price"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
+  },
+  "demand": {
+   "url": "https://www.escooterwale.in/demand-mein-hai",
+   "formOnPage": true,
+   "sent": {
+    "form": "demand",
+    "city": "Mumbai",
+    "shortlist": [],
+    "page": "/demand-mein-hai"
+   },
+   "status": 429,
+   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
+   "thanksShown": false,
+   "errorShown": [
+    "clErrSave"
+   ],
+   "pageErrors": []
   }
  }
 }
