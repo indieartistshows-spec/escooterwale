@@ -163,7 +163,8 @@ module.exports = async (req, res) => {
   if (!/^[6-9]\d{9}$/.test(mobile)) bad.push('mobile');
   if (email && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) bad.push('email'); // optional
   // the city, scooter and homepage forms ask only for name and mobile; the quiz also asks for a pincode
-  const cityForm = ['city', 'scooter', 'home', 'guide', 'best', 'onroad', 'brand', 'listings'].includes(b.form);
+  // every page form (all keys of STAGE_OF, the 2026 redesign added emi, article, launches, compare, price, trending, demand)
+  const cityForm = typeof b.form === 'string' && Object.prototype.hasOwnProperty.call(STAGE_OF, b.form);
   if (!(cityForm && !pincode) && !/^[1-9]\d{5}$/.test(pincode)) bad.push('pincode');
   if (b.consent !== true) bad.push('consent');
   if (bad.length) return res.status(400).json({ ok: false, error: 'invalid', fields: bad });
