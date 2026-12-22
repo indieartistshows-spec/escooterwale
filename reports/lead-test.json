@@ -1,87 +1,7 @@
 {
- "ranAt": "2026-12-22T10:16:04.395Z",
- "page": "Match with your Dream EV Scooter | EScooterwale",
- "result": {
-  "contact": {
-   "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:16:13.631Z_172602\",\"range\":\"Tests!A20:W20\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Match quiz\",\"added\":1,\"range\":\"'Tests: Match quiz'!A9:W9\"}}"
-  },
-  "final": {
-   "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:16:13.631Z_172602\",\"updated\":true,\"copy\":{\"tab\":\"Tests: Match quiz\",\"updated\":true}}"
-  },
-  "home": {
-   "status": 200,
-   "body": "{\"ok\":true,\"id\":\"2026-12-22T10:16:16.384Z_a15f4f\",\"range\":\"Tests!A21:W21\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Homepage form\",\"added\":1,\"range\":\"'Tests: Homepage form'!A7:W7\"}}"
-  }
- },
+ "ranAt": "2026-12-22T10:32:17.056Z",
+ "error": "skipped: LEAD_TEST_ONLY set",
  "pageForms": {
-  "city": {
-   "url": "https://www.escooterwale.in/cities/delhi",
-   "formOnPage": true,
-   "sent": {
-    "form": "city",
-    "city": "Delhi",
-    "shortlist": [],
-    "page": "/cities/delhi"
-   },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:16:26.429Z_07e040\",\"range\":\"Tests!A22:W22\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: City page form\",\"added\":1,\"range\":\"'Tests: City page form'!A5:W5\"}}",
-   "thanksShown": true,
-   "errorShown": [],
-   "pageErrors": []
-  },
-  "scooter": {
-   "url": "https://www.escooterwale.in/scooters/ather-energy-450x-3point7-kwh",
-   "formOnPage": true,
-   "sent": {
-    "form": "scooter",
-    "city": "Mumbai",
-    "shortlist": [
-     "ather-energy-450x-3point7-kwh"
-    ],
-    "page": "/scooters/ather-energy-450x-3point7-kwh"
-   },
-   "status": 200,
-   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:16:41.883Z_6a0eb0\",\"range\":\"Tests!A23:W23\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Scooter page form\",\"added\":1,\"range\":\"'Tests: Scooter page form'!A5:W5\"}}",
-   "thanksShown": true,
-   "errorShown": [],
-   "pageErrors": []
-  },
-  "home": {
-   "url": "https://www.escooterwale.in/",
-   "formOnPage": true,
-   "sent": {
-    "form": "home",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "city-hindi": {
-   "url": "https://www.escooterwale.in/hi/cities/patna",
-   "formOnPage": true,
-   "sent": {
-    "form": "city",
-    "city": "Patna",
-    "shortlist": [],
-    "page": "/hi/cities/patna"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
   "brand": {
    "url": "https://www.escooterwale.in/brands/ather-energy",
    "formOnPage": true,
@@ -93,12 +13,10 @@
     ],
     "page": "/brands/ather-energy"
    },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:28.738Z_e1be21\",\"range\":\"Tests!A24:W24\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Brand page form\",\"added\":1,\"range\":\"'Tests: Brand page form'!A2:W2\"}}",
+   "thanksShown": true,
+   "errorShown": [],
    "pageErrors": []
   },
   "listings": {
@@ -110,12 +28,10 @@
     "shortlist": [],
     "page": "/listings"
    },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:43.261Z_a58510\",\"range\":\"Tests!A25:W25\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: All scooters page form\",\"added\":1,\"range\":\"'Tests: All scooters page form'!A2:W2\"}}",
+   "thanksShown": true,
+   "errorShown": [],
    "pageErrors": []
   },
   "best": {
@@ -127,12 +43,10 @@
     "shortlist": [],
     "page": "/best/family"
    },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:32:58.913Z_59c5e3\",\"range\":\"Tests!A26:W26\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Best page form\",\"added\":1,\"range\":\"'Tests: Best page form'!A2:W2\"}}",
+   "thanksShown": true,
+   "errorShown": [],
    "pageErrors": []
   },
   "guide": {
@@ -144,116 +58,10 @@
     "shortlist": [],
     "page": "/guide-subsidy"
    },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "emi": {
-   "url": "https://www.escooterwale.in/emi",
-   "formOnPage": true,
-   "sent": {
-    "form": "emi",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/emi"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "compare": {
-   "url": "https://www.escooterwale.in/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh",
-   "formOnPage": true,
-   "sent": {
-    "form": "compare",
-    "city": "Mumbai",
-    "shortlist": [
-     "ather-energy-450x-3point7-kwh"
-    ],
-    "page": "/compare/ather-energy-450x-3point7-kwh-vs-ampere-magnus-g-max-3point0-kwh"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "article": {
-   "url": "https://www.escooterwale.in/articles/ev-running-costs",
-   "formOnPage": true,
-   "sent": {
-    "form": "article",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/articles/ev-running-costs"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "launches": {
-   "url": "https://www.escooterwale.in/launches",
-   "formOnPage": true,
-   "sent": {
-    "form": "launches",
-    "city": "",
-    "shortlist": [],
-    "page": "/launches"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "price": {
-   "url": "https://www.escooterwale.in/electric-scooter-price",
-   "formOnPage": true,
-   "sent": {
-    "form": "price",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/electric-scooter-price"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
-   "pageErrors": []
-  },
-  "demand": {
-   "url": "https://www.escooterwale.in/demand-mein-hai",
-   "formOnPage": true,
-   "sent": {
-    "form": "demand",
-    "city": "Mumbai",
-    "shortlist": [],
-    "page": "/demand-mein-hai"
-   },
-   "status": 429,
-   "reply": "{\"ok\":false,\"error\":\"Too many tries. Please wait a few minutes.\"}",
-   "thanksShown": false,
-   "errorShown": [
-    "clErrSave"
-   ],
+   "status": 200,
+   "reply": "{\"ok\":true,\"id\":\"2026-12-22T10:33:14.450Z_3a2b2d\",\"range\":\"Tests!A27:W27\",\"duplicate\":true,\"copy\":{\"tab\":\"Tests: Guide page form\",\"added\":1,\"range\":\"'Tests: Guide page form'!A2:W2\"}}",
+   "thanksShown": true,
+   "errorShown": [],
    "pageErrors": []
   }
  }
