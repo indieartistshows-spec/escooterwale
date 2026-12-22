@@ -147,6 +147,8 @@ svg{flex-shrink:0}
 /* the picker pop up (logic unchanged) */
 .dp-pop{position:absolute;top:calc(100% + 8px);left:0;z-index:20;background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 44px rgba(13,17,23,.18);display:flex;width:max-content;max-width:calc(100vw - 32px);color:var(--ink)}
 .dp-pop[hidden]{display:none}
+/* above phones the picker opens as a fixed panel inside the window, so it never runs off the right edge (GK, 22 Dec) */
+@media (min-width:641px){.dp-pop{position:fixed;top:96px;right:24px;left:auto;max-width:calc(100vw - 48px);max-height:calc(100vh - 120px);overflow:auto}}
 .dp-pre{border-right:1px solid var(--line);padding:12px 0;min-width:170px;display:flex;flex-direction:column}
 .dp-pre button{text-align:left;padding:8px 18px;font-size:14px;color:var(--ink2)}
 .dp-pre button:hover{background:var(--ground)}
