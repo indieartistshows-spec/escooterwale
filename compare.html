@@ -323,7 +323,7 @@ function drawSlots(){ drawSlot('a'); drawSlot('b'); go.disabled=!(selA.value&&se
 function showResults(){
   const t=q.value.trim().toLowerCase(), taken=[selA.value,selB.value];
   const words=t.split(/\s+/).filter(Boolean);
-  const list=(t?SCOOTERS_DB.filter(s=>{const h=(s.fullName+' '+s.brand).toLowerCase();return words.every(w=>h.includes(w));}):[...SCOOTERS_DB].sort((x,y)=>(y.views||0)-(x.views||0))).filter(s=>!taken.includes(s.id)).slice(0,8);
+  const list=(t?SCOOTERS_DB.filter(s=>{const h=(s.fullName+' '+s.brand).toLowerCase();return words.every(w=>h.includes(w));}):[...SCOOTERS_DB].sort((x,y)=>(y.views||0)-(x.views||0))).filter(s=>!taken.includes(s.id)); // every scooter, most viewed first; the list scrolls
   res.innerHTML=list.length?list.map(s=>`<button type="button" role="option" data-pick="${s.id}"><img src="${s.cardImg}" alt="" loading="lazy"/><span><b translate="no">${esc(s.fullName)}</b><small>${s.priceDisplay} · ${esc(sp(s.realRange))}</small></span></button>`).join(''):'<p>No scooter matches that.</p>';
   res.hidden=false; drawSlots();
 }
