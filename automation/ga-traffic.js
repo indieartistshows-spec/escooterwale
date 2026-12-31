@@ -41,6 +41,12 @@ function jwt(sa) {
     out.topPages[name] = flat(await run({ dateRanges: [{ startDate, endDate: 'yesterday' }], dimensions: [{ name: 'pagePath' }],
       metrics: ['screenPageViews', 'activeUsers', 'engagementRate'].map(name => ({ name })), limit: 50,
       orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }] }));
+  // homepage banners: bannerN_view and bannerN_click by page, for click rate per banner slot
+  out.banners = {};
+  for (const [name, startDate] of [['sinceOct19', '2026-10-19'], ['last28', '28daysAgo'], ['last7', '7daysAgo']])
+    out.banners[name] = flat(await run({ dateRanges: [{ startDate, endDate: 'yesterday' }], dimensions: [{ name: 'eventName' }, { name: 'pagePath' }],
+      metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], limit: 500,
+      dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { matchType: 'PARTIAL_REGEXP', value: '^banner[0-9]+_(view|click)$' } } } }));
   fs.mkdirSync('reports', { recursive: true });
   fs.writeFileSync('reports/ga-traffic.json', JSON.stringify(out, null, 1));
   console.log('done');
