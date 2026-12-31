@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-31T12:50:25.102Z",
+ "ranAt": "2026-12-31T12:59:05.183Z",
  "reports": {
   "today": {
    "byCountry": [
@@ -19576,6 +19576,8173 @@
    {
     "eventName": "banner5_view",
     "pagePath": "/te/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   }
+  ],
+  "dec2026": [
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "eventCount": 458,
+    "totalUsers": 393
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "eventCount": 294,
+    "totalUsers": 273
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "eventCount": 216,
+    "totalUsers": 206
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "eventCount": 176,
+    "totalUsers": 171
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "eventCount": 141,
+    "totalUsers": 131
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 32,
+    "totalUsers": 28
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "eventCount": 31,
+    "totalUsers": 29
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "eventCount": 30,
+    "totalUsers": 29
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "eventCount": 26,
+    "totalUsers": 25
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 23,
+    "totalUsers": 20
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "eventCount": 23,
+    "totalUsers": 22
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "eventCount": 22,
+    "totalUsers": 21
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 22,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "eventCount": 22,
+    "totalUsers": 19
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "eventCount": 22,
+    "totalUsers": 20
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 21,
+    "totalUsers": 19
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 18,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "eventCount": 18,
+    "totalUsers": 17
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "eventCount": 17,
+    "totalUsers": 17
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 16,
+    "totalUsers": 15
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "eventCount": 16,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 15,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "eventCount": 15,
+    "totalUsers": 13
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "eventCount": 14,
+    "totalUsers": 13
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "eventCount": 14,
+    "totalUsers": 14
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "eventCount": 13,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "eventCount": 13,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 13,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "eventCount": 13,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 12,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 12,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "eventCount": 12,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 12,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 11,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 11,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "eventCount": 11,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 10,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "eventCount": 10,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "eventCount": 10,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 9,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "eventCount": 9,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 9,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/delhi",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "eventCount": 9,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/patna",
+    "eventCount": 7,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta/cities/chennai",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/kn",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/",
+    "eventCount": 6,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/patna",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/kn",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 6,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/patna",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/patna",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 6,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/delhi",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/patna",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/indore",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/kn",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhopal",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/lucknow",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/te/cities/hyderabad",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/patna",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/patna",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/kn",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/chennai",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/kn",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn/cities/kolkata",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/surat",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/indore",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/te/cities/hyderabad",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/indore",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/pune",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/surat",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/nagpur",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/chennai",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/surat",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/pune",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/surat",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta/cities/chennai",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/te/cities/hyderabad",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/chennai",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/indore",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/pune",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/surat",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhopal",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/indore",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/lucknow",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/pune",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/pune",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chandigarh",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/indore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/or/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/indore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/kolkata",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/patna",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/surat",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/hi/cities/delhi",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chandigarh",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/or/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/indore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/patna",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/pune",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/mr",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn/cities/kolkata",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chandigarh",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/bhopal",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/or/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/ahmedabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/indore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/jaipur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/pune",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn/cities/kolkata",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/bhopal",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/or/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta/cities/chennai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/te/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/bangalore",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/hi/cities/jaipur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn/cities/kolkata",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu/city",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/bhopal",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/mumbai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr/cities/nagpur",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr/cities/pune",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/or/cities/lucknow",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta/cities/chennai",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/te/cities/hyderabad",
+    "eventCount": 1,
+    "totalUsers": 1
+   }
+  ],
+  "byDay": [
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261222",
+    "eventCount": 31,
+    "totalUsers": 24
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 29,
+    "totalUsers": 27
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261217",
+    "eventCount": 27,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261230",
+    "eventCount": 22,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 22,
+    "totalUsers": 21
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261222",
+    "eventCount": 21,
+    "totalUsers": 19
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 20,
+    "totalUsers": 19
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261207",
+    "eventCount": 20,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 20,
+    "totalUsers": 15
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261214",
+    "eventCount": 20,
+    "totalUsers": 17
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261213",
+    "eventCount": 19,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261208",
+    "eventCount": 18,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261228",
+    "eventCount": 18,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261228",
+    "eventCount": 18,
+    "totalUsers": 18
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261211",
+    "eventCount": 17,
+    "totalUsers": 17
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261219",
+    "eventCount": 17,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261215",
+    "eventCount": 16,
+    "totalUsers": 16
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261226",
+    "eventCount": 16,
+    "totalUsers": 14
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 15,
+    "totalUsers": 15
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261230",
+    "eventCount": 15,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 15,
+    "totalUsers": 15
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261228",
+    "eventCount": 15,
+    "totalUsers": 15
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 14,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261207",
+    "eventCount": 14,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261217",
+    "eventCount": 14,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261219",
+    "eventCount": 14,
+    "totalUsers": 13
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261230",
+    "eventCount": 14,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261209",
+    "eventCount": 13,
+    "totalUsers": 13
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261221",
+    "eventCount": 13,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261214",
+    "eventCount": 13,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 13,
+    "totalUsers": 13
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261210",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261220",
+    "eventCount": 12,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 12,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261213",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261207",
+    "eventCount": 12,
+    "totalUsers": 12
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261216",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261209",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261215",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261219",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261222",
+    "eventCount": 11,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261228",
+    "eventCount": 11,
+    "totalUsers": 11
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 11,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261204",
+    "eventCount": 10,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261208",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261226",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261213",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261222",
+    "eventCount": 10,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 10,
+    "totalUsers": 10
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261223",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261211",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261209",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261217",
+    "eventCount": 9,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261207",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261230",
+    "eventCount": 9,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261207",
+    "eventCount": 9,
+    "totalUsers": 9
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261222",
+    "eventCount": 9,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261224",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261210",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261220",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261213",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261214",
+    "eventCount": 8,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261217",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261219",
+    "eventCount": 8,
+    "totalUsers": 8
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261222",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261222",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261223",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261211",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261220",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261211",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261220",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261213",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261217",
+    "eventCount": 7,
+    "totalUsers": 7
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261221",
+    "eventCount": 7,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261224",
+    "eventCount": 6,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 6,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 6,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261226",
+    "eventCount": 6,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261204",
+    "eventCount": 6,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261216",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261208",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261223",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 6,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261226",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261214",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261214",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261219",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261220",
+    "eventCount": 6,
+    "totalUsers": 6
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261226",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261223",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261229",
+    "eventCount": 5,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261226",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261208",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261213",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/",
+    "date": "20261205",
+    "eventCount": 5,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261224",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261213",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261210",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261215",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261216",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261208",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261215",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261223",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261223",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261226",
+    "eventCount": 5,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261228",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261222",
+    "eventCount": 5,
+    "totalUsers": 5
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261230",
+    "eventCount": 4,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261222",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261230",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261227",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261228",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261229",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261230",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261211",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261219",
+    "eventCount": 4,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261223",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/",
+    "date": "20261221",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261227",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261229",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261208",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261204",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261208",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261213",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261209",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261210",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261216",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261209",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261215",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 4,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261208",
+    "eventCount": 4,
+    "totalUsers": 4
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261217",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261223",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261225",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261225",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261227",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261206",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261212",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261214",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261216",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261210",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261231",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261206",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261210",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261231",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/",
+    "date": "20261221",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261227",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261219",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261204",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261221",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261227",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261213",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261208",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261210",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261216",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261217",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261224",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261229",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 3,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261213",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261223",
+    "eventCount": 3,
+    "totalUsers": 3
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261205",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261213",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261215",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261219",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261221",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261222",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261209",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261214",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261219",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/kn",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/kn",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261207",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261205",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261213",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261219",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261222",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/patna",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261209",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261211",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261214",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261216",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/kn",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/kn",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261206",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261216",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/kn",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/kn",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261217",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261206",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261208",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261219",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/kn",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/kn",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261207",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261204",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261211",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 2,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261230",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261231",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261206",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261214",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261226",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/kn",
+    "date": "20261227",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/kn",
+    "date": "20261229",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "date": "20261207",
+    "eventCount": 2,
+    "totalUsers": 2
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "date": "20261206",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_click",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261210",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chandigarh",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/indore",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/patna",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/pune",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/cities/surat",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/city",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261207",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261210",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/gu/city",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/bhubaneswar",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/indore",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/kn",
+    "date": "20261217",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/kn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/nagpur",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/nagpur",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/or/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261204",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261206",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261216",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261221",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner1_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/kolkata",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/cities/surat",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_click",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/bn",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chandigarh",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/indore",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/patna",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/pune",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/cities/surat",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261207",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261210",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261214",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/gu/city",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261219",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/kn",
+    "date": "20261217",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/kn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr",
+    "date": "20261215",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/or/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261204",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261207",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261221",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner2_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/nagpur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/patna",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_click",
+    "pagePath": "/mr",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261219",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chandigarh",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/patna",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/pune",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/cities/surat",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261207",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261209",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261210",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/gu/city",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261214",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/kn",
+    "date": "20261217",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/nagpur",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/or/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261204",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261207",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261221",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner3_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/chennai",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/indore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_click",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/bhubaneswar",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/cities/surat",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261209",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/gu/city",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261216",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/nagpur",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/or/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261204",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner4_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/bangalore",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/cities/mumbai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_click",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261210",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261218",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/bn/cities/kolkata",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/ahmedabad",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bangalore",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/delhi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/hyderabad",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/jaipur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/kolkata",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/lucknow",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/nagpur",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/patna",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/pune",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/cities/surat",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261205",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261209",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261211",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/gu/city",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261216",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261219",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261220",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/bhopal",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/bhubaneswar",
+    "date": "20261222",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/delhi",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/jaipur",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/lucknow",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/mumbai",
+    "date": "20261229",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/patna",
+    "date": "20261225",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/pune",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/hi/cities/surat",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr",
+    "date": "20261212",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr",
+    "date": "20261223",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr/cities/nagpur",
+    "date": "20261226",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/mr/cities/pune",
+    "date": "20261227",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/or/cities/bhubaneswar",
+    "date": "20261231",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/or/cities/lucknow",
+    "date": "20261228",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "date": "20261204",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "date": "20261208",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "date": "20261213",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta",
+    "date": "20261224",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/ta/cities/chennai",
+    "date": "20261230",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "eventName": "banner5_view",
+    "pagePath": "/te/cities/hyderabad",
+    "date": "20261230",
     "eventCount": 1,
     "totalUsers": 1
    }
