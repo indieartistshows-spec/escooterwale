@@ -43,9 +43,9 @@ function jwt(sa) {
       orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }] }));
   // homepage banners: bannerN_view and bannerN_click by page, for click rate per banner slot
   out.banners = {};
-  for (const [name, startDate] of [['sinceOct19', '2026-10-19'], ['last28', '28daysAgo'], ['last7', '7daysAgo']])
-    out.banners[name] = flat(await run({ dateRanges: [{ startDate, endDate: 'yesterday' }], dimensions: [{ name: 'eventName' }, { name: 'pagePath' }],
-      metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], limit: 500,
+  for (const [name, startDate, endDate = 'yesterday'] of [['sinceOct19', '2026-10-19'], ['last28', '28daysAgo'], ['last7', '7daysAgo'], ['dec2026', '2026-12-01', '2026-12-31'], ['byDay', '2026-12-01', 'today']])
+    out.banners[name] = flat(await run({ dateRanges: [{ startDate, endDate }], dimensions: [{ name: 'eventName' }, { name: 'pagePath' }, ...(name === 'byDay' ? [{ name: 'date' }] : [])],
+      metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], limit: 5000,
       dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { matchType: 'PARTIAL_REGEXP', value: '^banner[0-9]+_(view|click)$' } } } }));
   fs.mkdirSync('reports', { recursive: true });
   fs.writeFileSync('reports/ga-traffic.json', JSON.stringify(out, null, 1));
