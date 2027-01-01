@@ -196,6 +196,68 @@
      "units": 1373
     }
    ]
+  },
+  {
+   "month": "2026-12",
+   "monthLabel": "December 2026",
+   "source": "VAHAN registrations (published monthly figures)",
+   "sourceUrl": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+   "reportUrl": "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+   "note": "Electric two-wheelers, all states on VAHAN. Telangana registers outside VAHAN and is not included.",
+   "total": 185288,
+   "checked": "2027-01-01",
+   "brands": [
+    {
+     "name": "TVS",
+     "brandId": "tvs-motor",
+     "units": 48285
+    },
+    {
+     "name": "Bajaj Chetak",
+     "brandId": "bajaj-chetak",
+     "units": 38632
+    },
+    {
+     "name": "Ather",
+     "brandId": "ather-energy",
+     "units": 33031
+    },
+    {
+     "name": "Hero Vida",
+     "brandId": "hero-vida",
+     "units": 21087
+    },
+    {
+     "name": "Ampere",
+     "brandId": "ampere",
+     "units": 8622
+    },
+    {
+     "name": "BGauss",
+     "brandId": "bgauss",
+     "units": 6647
+    },
+    {
+     "name": "River",
+     "brandId": null,
+     "units": 6110
+    },
+    {
+     "name": "Ola Electric",
+     "brandId": "ola-electric",
+     "units": 6085
+    },
+    {
+     "name": "Motovolt",
+     "brandId": null,
+     "units": 1768
+    },
+    {
+     "name": "E-Sprinto",
+     "brandId": null,
+     "units": 1700
+    }
+   ]
   }
  ]
 }
