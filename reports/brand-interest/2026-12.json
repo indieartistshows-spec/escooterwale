@@ -1,0 +1,402 @@
+{
+ "month": "2026-12",
+ "label": "December 2026",
+ "from": "2026-12-01",
+ "to": "2026-12-31",
+ "totalViews": 4890,
+ "brands": [
+  {
+   "brandId": "ather-energy",
+   "name": "Ather Energy",
+   "views": 1168,
+   "viewers": 936,
+   "models": {
+    "Rizta Z 3.5 kWh": 318,
+    "450X 3.5 kWh": 273,
+    "Rizta S 2.9 kWh": 229,
+    "Konarc S 100 2.1 kWh": 80,
+    "Konarc S 161 3.5 kWh": 78,
+    "Konarc S 125 2.7 kWh": 58,
+    "450 Apex 3.5 kWh": 42,
+    "450S 2.9 kWh": 42,
+    "Rizta Z 2.9 kWh": 19,
+    "Rizta S 3.5 kWh": 17,
+    "450S 3.5 kWh": 7,
+    "450X 2.9 kWh": 5
+   },
+   "shortlisted": 28,
+   "skipped": 44,
+   "brandSiteClicks": 80,
+   "testRideDealerClicks": 3,
+   "compareViews": 575,
+   "rivals": {
+    "Ola Electric": 149,
+    "Hero Vida": 43,
+    "TVS Motor": 64,
+    "Ampere": 27,
+    "Bajaj Chetak": 34
+   },
+   "rank": 1,
+   "share": 23.9
+  },
+  {
+   "brandId": "bajaj-chetak",
+   "name": "Bajaj Chetak",
+   "views": 862,
+   "viewers": 704,
+   "models": {
+    "Chetak C3501 3.5 kWh": 256,
+    "Chetak C3503 3.5 kWh": 255,
+    "Chetak C2501 2.5 kWh": 132,
+    "Chetak C3001 3.0 kWh": 125,
+    "Chetak C3502 3.5 kWh": 94
+   },
+   "shortlisted": 18,
+   "skipped": 41,
+   "brandSiteClicks": 44,
+   "testRideDealerClicks": 6,
+   "compareViews": 163,
+   "rivals": {
+    "TVS Motor": 42,
+    "Ampere": 15,
+    "Hero Vida": 22,
+    "Ather Energy": 34,
+    "Ola Electric": 18
+   },
+   "rank": 2,
+   "share": 17.6
+  },
+  {
+   "brandId": "tvs-motor",
+   "name": "TVS Motor",
+   "views": 702,
+   "viewers": 565,
+   "models": {
+    "iQube ST 5.3 kWh": 312,
+    "iQube 3.5 kWh": 118,
+    "Orbiter V2 3.1 kWh": 80,
+    "iQube 2.3 kWh": 62,
+    "iQube 3.1 kWh": 55,
+    "Orbiter V1 1.8 kWh": 32,
+    "X 4.44 kWh": 20,
+    "iQube S 4.7 kWh": 18,
+    "iQube ST 3.5 kWh": 5
+   },
+   "shortlisted": 14,
+   "skipped": 26,
+   "brandSiteClicks": 31,
+   "testRideDealerClicks": 2,
+   "compareViews": 185,
+   "rivals": {
+    "Ather Energy": 64,
+    "Hero Vida": 27,
+    "Bajaj Chetak": 42,
+    "Ola Electric": 19,
+    "Ampere": 9
+   },
+   "rank": 3,
+   "share": 14.4
+  },
+  {
+   "brandId": "ola-electric",
+   "name": "Ola Electric",
+   "views": 640,
+   "viewers": 513,
+   "models": {
+    "S1 X 3 kWh": 154,
+    "S1 Pro 4 kWh": 142,
+    "S1 X 2 kWh": 102,
+    "S1 X+ 4 kWh": 90,
+    "S1 Pro+ 5.2 kWh": 75,
+    "S1 X 4 kWh": 38,
+    "S1 Pro 3 kWh": 30,
+    "S1 Pro+ 4 kWh": 9
+   },
+   "shortlisted": 12,
+   "skipped": 45,
+   "brandSiteClicks": 20,
+   "testRideDealerClicks": 6,
+   "compareViews": 283,
+   "rivals": {
+    "Ather Energy": 149,
+    "TVS Motor": 19,
+    "Hero Vida": 6,
+    "Bajaj Chetak": 18,
+    "Ampere": 7
+   },
+   "rank": 4,
+   "share": 13.1
+  },
+  {
+   "brandId": "hero-vida",
+   "name": "Hero Vida",
+   "views": 462,
+   "viewers": 366,
+   "models": {
+    "VX2 Plus 3.4 kWh": 186,
+    "V2 Pro 3.94 kWh": 96,
+    "VX2 Plus 4.4 kWh": 78,
+    "VX2 Go 2.2 kWh": 44,
+    "VX2 Go FB 3.1 kWh": 32,
+    "VX2 Go 3.4 kWh": 26
+   },
+   "shortlisted": 5,
+   "skipped": 20,
+   "brandSiteClicks": 23,
+   "testRideDealerClicks": 0,
+   "compareViews": 114,
+   "rivals": {
+    "Ather Energy": 43,
+    "TVS Motor": 27,
+    "Bajaj Chetak": 22,
+    "Ampere": 16,
+    "Ola Electric": 6
+   },
+   "rank": 5,
+   "share": 9.4
+  },
+  {
+   "brandId": "ampere",
+   "name": "Ampere",
+   "views": 442,
+   "viewers": 325,
+   "models": {
+    "Magnus G Max 3 kWh": 255,
+    "Magnus Neo 2.3 kWh": 76,
+    "Nexus EX+ 3 kWh": 51,
+    "Reo Vyb 1.44 kWh": 44,
+    "Nexus ST 3 kWh": 8,
+    "Reo 1.3 kWh": 8
+   },
+   "shortlisted": 28,
+   "skipped": 38,
+   "brandSiteClicks": 37,
+   "testRideDealerClicks": 3,
+   "compareViews": 74,
+   "rivals": {
+    "Ather Energy": 27,
+    "Bajaj Chetak": 15,
+    "Hero Vida": 16,
+    "TVS Motor": 9,
+    "Ola Electric": 7
+   },
+   "rank": 6,
+   "share": 9
+  },
+  {
+   "brandId": "okinawa",
+   "name": "Okinawa",
+   "views": 146,
+   "viewers": 132,
+   "models": {
+    "R30 1.25 kWh": 73,
+    "Lite 1.25 kWh": 31,
+    "OKHI-90 3.6 kWh": 14,
+    "PraisePro 2.08 kWh": 12,
+    "Ridge+ 1.7 kWh": 11,
+    "iPraise+ 3.6 kWh": 5
+   },
+   "shortlisted": 2,
+   "skipped": 7,
+   "brandSiteClicks": 3,
+   "testRideDealerClicks": 1,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 7,
+   "share": 3
+  },
+  {
+   "brandId": "pure-ev",
+   "name": "Pure EV",
+   "views": 120,
+   "viewers": 103,
+   "models": {
+    "ePluto 7G 2.4 kWh": 46,
+    "ePluto 7G CX 1.8 kWh": 12,
+    "Etron Plus 3.0 kWh": 12,
+    "ePluto 7G PRO 3.0 kWh": 10,
+    "eTrance Neo SX 1.8 kWh": 10,
+    "ePluto 7G MAX 3.5 kWh": 9,
+    "eTrance Neo+ 3.0 kWh": 9,
+    "ETrance+ 4.5 kWh": 8,
+    "eTrance Neo 2.4 kWh": 4
+   },
+   "shortlisted": 4,
+   "skipped": 23,
+   "brandSiteClicks": 1,
+   "testRideDealerClicks": 1,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 8,
+   "share": 2.5
+  },
+  {
+   "brandId": "okaya-ev",
+   "name": "OPG Mobility (Okaya)",
+   "views": 87,
+   "viewers": 79,
+   "models": {
+    "Freedum LI 1.44 kWh": 39,
+    "Faast F2F 2.19 kWh": 37,
+    "Faast F4 4.4 kWh": 11
+   },
+   "shortlisted": 1,
+   "skipped": 5,
+   "brandSiteClicks": 1,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 9,
+   "share": 1.8
+  },
+  {
+   "brandId": "simple-energy",
+   "name": "Simple Energy",
+   "views": 76,
+   "viewers": 66,
+   "models": {
+    "Ultra 6.5 kWh": 39,
+    "WaveS 2.2 kWh": 19,
+    "One 5 kWh": 18
+   },
+   "shortlisted": 2,
+   "skipped": 6,
+   "brandSiteClicks": 2,
+   "testRideDealerClicks": 1,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 10,
+   "share": 1.6
+  },
+  {
+   "brandId": "bgauss",
+   "name": "BGauss",
+   "views": 53,
+   "viewers": 46,
+   "models": {
+    "C12i EX 2.0 kWh": 17,
+    "RUV 350 MAX 3.0 kWh": 9,
+    "OoWah EX 2.3 kWh": 7,
+    "C12 MaxR 3.8 kWh": 6,
+    "MAX C12 2.7 kWh": 6,
+    "D15i 3.0 kWh": 4,
+    "OoWah MAX Plus 3.0 kWh": 4
+   },
+   "shortlisted": 0,
+   "skipped": 1,
+   "brandSiteClicks": 7,
+   "testRideDealerClicks": 1,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 11,
+   "share": 1.1
+  },
+  {
+   "brandId": "lectrix",
+   "name": "Lectrix",
+   "views": 37,
+   "viewers": 31,
+   "models": {
+    "NDuro 3.0 3 kWh": 24,
+    "LXS 2.0 2.3 kWh": 13
+   },
+   "shortlisted": 1,
+   "skipped": 3,
+   "brandSiteClicks": 3,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 12,
+   "share": 0.8
+  },
+  {
+   "brandId": "vlf",
+   "name": "VLF",
+   "views": 30,
+   "viewers": 28,
+   "models": {
+    "Strada Max 4.32 kWh": 28,
+    "Strada City 2.16 kWh": 2
+   },
+   "shortlisted": 1,
+   "skipped": 8,
+   "brandSiteClicks": 1,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 13,
+   "share": 0.6
+  },
+  {
+   "brandId": "honda",
+   "name": "Honda",
+   "views": 27,
+   "viewers": 25,
+   "models": {
+    "QC1 1.5 kWh": 27
+   },
+   "shortlisted": 0,
+   "skipped": 0,
+   "brandSiteClicks": 0,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 14,
+   "share": 0.6
+  },
+  {
+   "brandId": "kinetic-watts-volts",
+   "name": "Kinetic",
+   "views": 18,
+   "viewers": 15,
+   "models": {
+    "DX 2.6 kWh": 11,
+    "DX+ 2.6 kWh": 7
+   },
+   "shortlisted": 0,
+   "skipped": 0,
+   "brandSiteClicks": 0,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 15,
+   "share": 0.4
+  },
+  {
+   "brandId": "bounce-infinity",
+   "name": "Bounce Infinity",
+   "views": 11,
+   "viewers": 11,
+   "models": {
+    "Infinity E1+ 1.9 kWh": 7,
+    "Infinity E1 2.5 kWh": 4
+   },
+   "shortlisted": 0,
+   "skipped": 0,
+   "brandSiteClicks": 0,
+   "testRideDealerClicks": 1,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 16,
+   "share": 0.2
+  },
+  {
+   "brandId": "suzuki",
+   "name": "Suzuki",
+   "views": 9,
+   "viewers": 9,
+   "models": {
+    "e-Access 3.07 kWh": 9
+   },
+   "shortlisted": 0,
+   "skipped": 0,
+   "brandSiteClicks": 1,
+   "testRideDealerClicks": 0,
+   "compareViews": 0,
+   "rivals": {},
+   "rank": 17,
+   "share": 0.2
+  }
+ ],
+ "notes": []
+}
