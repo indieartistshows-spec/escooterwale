@@ -2,6 +2,67 @@
  "_note": "VAHAN electric two-wheeler registrations by month, as published in data/ev-sales.json at the time. Kept by automation/brand-manager.js for the brand manager page.",
  "months": [
   {
+   "month": "2026-12",
+   "label": "December 2026",
+   "total": 185288,
+   "source": "VAHAN registrations (published monthly figures)",
+   "sourceUrl": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+   "reportUrl": "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+   "note": "Electric two-wheelers, all states on VAHAN. Telangana registers outside VAHAN and is not included.",
+   "brands": [
+    {
+     "name": "TVS",
+     "brandId": "tvs-motor",
+     "units": 48285
+    },
+    {
+     "name": "Bajaj Chetak",
+     "brandId": "bajaj-chetak",
+     "units": 38632
+    },
+    {
+     "name": "Ather",
+     "brandId": "ather-energy",
+     "units": 33031
+    },
+    {
+     "name": "Hero Vida",
+     "brandId": "hero-vida",
+     "units": 21087
+    },
+    {
+     "name": "Ampere",
+     "brandId": "ampere",
+     "units": 8622
+    },
+    {
+     "name": "BGauss",
+     "brandId": "bgauss",
+     "units": 6647
+    },
+    {
+     "name": "River",
+     "brandId": null,
+     "units": 6110
+    },
+    {
+     "name": "Ola Electric",
+     "brandId": "ola-electric",
+     "units": 6085
+    },
+    {
+     "name": "Motovolt",
+     "brandId": null,
+     "units": 1768
+    },
+    {
+     "name": "E-Sprinto",
+     "brandId": null,
+     "units": 1700
+    }
+   ]
+  },
+  {
    "month": "2026-11",
    "label": "November 2026",
    "total": 223556,
